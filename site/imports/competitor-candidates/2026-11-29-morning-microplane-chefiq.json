@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "created": "2026-11-29",
+  "batch": "2026-11-29 morning",
+  "marketplace": "US",
+  "candidate_count": 2,
+  "status": "research_draft",
+  "methodology": {
+    "source_policy": "Public search-indexed information only. No individual source pages read where access rules were unestablished; a robots-blocked PCMag result was not accessed or used. No Amazon scraping, Special Link clicks, purchases or paid credits/API.",
+    "dedup": {
+      "main_files": [
+        "site/products.json",
+        "site/imports/sitestripe.json"
+      ],
+      "draft_files": [
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "note": "Research ledger paths absent on main; read actual PR 62/63 head versions.",
+      "open_prs": [
+        128,
+        127,
+        126,
+        125,
+        124,
+        123,
+        122,
+        121,
+        120,
+        119,
+        118,
+        117,
+        116,
+        115,
+        114,
+        113,
+        112,
+        111,
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        104,
+        103,
+        102,
+        101,
+        100,
+        99,
+        98,
+        95,
+        94,
+        93,
+        90,
+        89,
+        88,
+        86,
+        85,
+        84,
+        80,
+        74,
+        73,
+        72,
+        70,
+        67,
+        64,
+        63,
+        62,
+        61,
+        59,
+        57
+      ],
+      "prior_desk_asins": 92,
+      "result": "Neither ASIN nor exact model family matched catalog/imports, all 52 open PR snapshots/diffs or Desk priorAsins. Generic Deiss rasp is not Microplane; draft content must distinguish texture/identity rather than repeat its copy."
+    },
+    "scoring_weights": {
+      "demand": 0.25,
+      "audience_fit": 0.25,
+      "purchase_intent": 0.2,
+      "content_gap": 0.15,
+      "affiliate_editorial_suitability": 0.15
+    },
+    "demand_limits": "Dated third-party category rank observations only; publisher collection authorization not independently audited. No sales estimates, sales velocity or guaranteed conversion inferred. Competitor prose, reviews, ratings, prices, claims and images not retained.",
+    "unknowns": "Missing publication/update dates, current seller/offer, exact-ASIN independent tests and sales/ratings/review data are unknown. Manufacturer family support is separate from Amazon listing verification.",
+    "publication": "Both remain research drafts outside live catalog and approved SiteStripe ledger. No tagged links generated. Destinations and final media pending. No deployment, merge or social posting."
+  },
+  "candidates": [
+    {
+      "name": "Microplane Premium Classic Series Lemon Zester",
+      "asin": "B00151WA06",
+      "model": "46020; manufacturer retail SKU 46020-1PK",
+      "variant": {
+        "color": "Black",
+        "pack_count": "One zester; manufacturer retail SKU and secondary record support single-tool configuration; current Amazon package unverified",
+        "support": "Manufacturer retail page identifies SKU 46020-1PK. Manufacturer catalog maps 46020 to black and UPC 098399460208; DEI Equipment associates that UPC with B00151WA06. Historical catalog case-pack counts are not treated as the consumer pack."
+      },
+      "category": "Zesters and fine graters",
+      "keyword": "Microplane Premium Classic black lemon zester",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289754-kitchen-utensils-and-gadgets/",
+          "updated": "2026-11-29",
+          "published": null,
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "November 29, 2026 US Kitchen Utensils & Gadgets snapshot places B00151WA06 at #20, up 11 positions from #31 in the previous daily snapshot. Seven consecutive snapshots indicated. Dated third-party rank, not units sold."
+        },
+        {
+          "publisher": "Microplane",
+          "url": "https://microplane.com/products/premium-classic-series-lemon-zester?variant=43715679715506",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Manufacturer page identifies retail SKU 46020-1PK, a soft-touch handle and protective cover. Page update date unknown. Performance promises and customer reviews not adopted."
+        },
+        {
+          "publisher": "Microplane",
+          "url": "https://central.microplane.com/wp-content/uploads/2021/Microplane_2021_Catalog-WEB.pdf",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Historical manufacturer catalog identifies model 46020 as black, UPC 098399460208. Used for model/color identity only; wholesale case quantities do not confirm a current Amazon consumer pack."
+        },
+        {
+          "publisher": "DEI Equipment",
+          "url": "https://deiequipment.com/microplane-black-stainless-steel-premium-handheld-grater-zester-446020.html",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Public product record exposes ASIN B00151WA06 and UPC 098399460208. Distributor SKU 446020 differs from manufacturer model 46020; UPC bridge supports provisional identity, not current Amazon offer verification."
+        },
+        {
+          "publisher": "Serious Eats",
+          "url": "https://www.seriouseats.com/best-cooking-tools-beginners-editor-picks-11908558",
+          "updated": null,
+          "published": "2026-02-19",
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "February 19, 2026 editorial roundup includes a Microplane Premium Zester; exact tested model, color and ASIN not confirmed."
+        }
+      ],
+      "purpose": "Produce fine citrus zest or small hard-cheese garnishes rather than coarse shreds.",
+      "audience_fit": "Home cooks and bakers seeking a narrow finishing tool for lemon recipes, pasta toppings and small ingredient prep; distinct from the generic Deiss rasp already in the catalog.",
+      "buying_objections": [
+        "A fine rasp is a different job from a coarse box grater; buyers preparing large volumes of shreds may need another tool.",
+        "The exposed grating surface needs covered drawer storage and thoughtful cleaning.",
+        "Manufacturer model 46020, distributor SKU 446020 and older Classic 40020 should not be interchanged.",
+        "Confirm included cover and current retail pack before publishing a package inventory."
+      ],
+      "score": {
+        "demand": 4,
+        "audience_fit": 4.4,
+        "purchase_intent": 4.1,
+        "content_gap": 3.7,
+        "affiliate_editorial_suitability": 4.1,
+        "weighted_total": 4.09,
+        "rationale": "Recent category rank and dated editorial inclusion support research. Fit and buyer intent are editorial judgments; catalog has a generic rasp, so content gap is moderate. No measured search volume or exact-ASIN test asserted.",
+        "scale": "0–5"
+      },
+      "pinterest": {
+        "title": "Lemon Zester or Cheese Grater? Choose the Texture You Need",
+        "description": "Planning lemon bakes or a pasta-night garnish? Compare a fine rasp with a coarse grater, then check handle style, cleaning and covered storage. Save these questions before choosing your next kitchen tool. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/microplane-premium-classic-black-lemon-zester/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Baking Tools & Kitchen Prep",
+        "image_brief": "Create an original 1000×1500 illustration of a generic fine rasp, a lemon and two clearly illustrative garnish textures. Add 'Similar item shown' visibly. No copied Microplane trade dress, competitor images or Amazon imagery. Avoid implying measured output or a product demonstration. Final asset and commercial rights review pending.",
+        "status": "draft"
+      },
+      "angle": "Fine zest versus coarse shreds: a three-minute kitchen planning comparison showing how recipe texture, cleaning and covered drawer storage guide a rasp choice.",
+      "micrositeUrl": "https://gadget.kitchenfindsfavorites.com/",
+      "publication_holds": [
+        "Authorized Amazon confirmation of ASIN, black Premium Classic model, single-tool pack, included cover, seller and current offer.",
+        "Original or licensed final image/footage with documented commercial rights, plus matching site destination confirmation."
+      ],
+      "status": "needs_amazon_verification",
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null
+    },
+    {
+      "name": "CHEF iQ Sense Smart Wireless Meat Thermometer, 2 Probes, Gen 3",
+      "asin": "B0DZFNQXGL",
+      "model": "CQ60-2C-Z1-E in secondary device record",
+      "variant": {
+        "generation": "Gen 3 / 2025 model in secondary ASIN record",
+        "pack_count": "Two probes and hub in secondary product records; current Amazon package unverified",
+        "color": "Black in secondary record; exact manufacturer Dark Smoke match remains unconfirmed",
+        "support": "Manufacturer confirms the Gen 3 family and offers two-probe configurations. The accessible search-indexed manufacturer two-probe variant is Sea Salt CQ60-2C-Z3-E, not the secondary Amazon candidate's Z1 code; do not substitute colors or claim exact manufacturer SKU confirmation."
+      },
+      "category": "Wireless cooking thermometers",
+      "keyword": "CHEF iQ Sense Gen 3 two probe wireless thermometer",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289754-kitchen-utensils-and-gadgets/",
+          "updated": "2026-11-29",
+          "published": null,
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "November 29, 2026 US Kitchen Utensils & Gadgets snapshot records B0DZFNQXGL at #16, versus #99 on November 22 in the weekly comparison. Daily rank fell from #13 on November 28 to #16 on November 29. Dated rank observations, not sales or guaranteed momentum."
+        },
+        {
+          "publisher": "CHEF iQ",
+          "url": "https://chefiq.com/products/iq-sense?country=US&currency=USD&variant=41320128413771",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Manufacturer page supports a two-probe Gen 3 family option and Wi-Fi/Bluetooth hub/app workflow. This indexed selection is Sea Salt CQ60-2C-Z3-E; it does not verify the candidate's Z1 color or current Amazon bundle."
+        },
+        {
+          "publisher": "CHEF iQ",
+          "url": "https://chefiq.com/pages/new-iq-sense-faq",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Official FAQ describes the hub/app workflow and distinguishes generations. Its battery duration and wording differ from product/secondary pages; numeric battery, temperature, connectivity-distance and cleaning claims are withheld pending exact manual review."
+        },
+        {
+          "publisher": "Device.report",
+          "url": "https://device.report/chef-iq/cq60-2c-z1-e",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Secondary device record exposes ASIN B0DZFNQXGL and CQ60-2C-Z1-E, labeled two-probe Gen 3. Used as provisional ASIN/model bridge only; publication/update date unknown."
+        },
+        {
+          "publisher": "Manualsee",
+          "url": "https://manualsee.com/product/chef-iq-smart-wireless-meat-thermometer-with-two-probes-gen3_431",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Secondary public product URL names two-probe Gen 3 and record associates CQ60-2C-Z1-E with B0DZFNQXGL. Included-components and numeric performance claims remain unverified; no images or claims copied."
+        }
+      ],
+      "purpose": "Monitor cooking temperatures through probes, a hub and companion app.",
+      "audience_fit": "Home cooks comparing app-connected monitoring for two items with simpler instant-read tools; strongest fit when tracking over time matters more than a quick spot check.",
+      "buying_objections": [
+        "A hub, charging routine and companion app add setup steps and dependencies.",
+        "Remote monitoring depends on connectivity; unlimited range should not be treated as a guaranteed real-world result.",
+        "The exact two-probe pack and Z1 versus Z3 color/model need confirmation.",
+        "Conflicting battery-duration, temperature-limit and care statements should be resolved through the exact US manual before any demonstration or detailed claim."
+      ],
+      "score": {
+        "demand": 4,
+        "audience_fit": 4,
+        "purchase_intent": 4.1,
+        "content_gap": 4,
+        "affiliate_editorial_suitability": 3.1,
+        "weighted_total": 3.89,
+        "rationale": "Strong weekly category rank movement is tempered by a daily decline and unresolved exact variant/manual details. No exact two-probe Gen 3 independent test established. Fit, intent and content gap are comparative editorial judgments.",
+        "scale": "0–5"
+      },
+      "pinterest": {
+        "title": "Wireless Cooking Thermometer: Plan Your Two-Probe Setup",
+        "description": "Comparing wireless cooking thermometers? Think through two-probe needs, charging, app setup and kitchen connectivity before choosing a system. Save this planning guide for your next appliance upgrade. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/chef-iq-sense-gen-3-two-probe-thermometer/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Smart Kitchen Tools",
+        "image_brief": "Create an original 1000×1500 conceptual illustration of two generic probes, a charging hub and a simple phone connectivity diagram. Clearly label 'Similar item shown'. No copied CHEF iQ interface, product likeness, Amazon/competitor imagery, numeric performance or food-safety claims. Final image and commercial rights review pending.",
+        "status": "draft"
+      },
+      "angle": "One probe or two? Compare a wireless hub-and-app workflow with a simple spot-check tool around setup, charging, monitoring needs and kitchen connectivity, without claiming a performance test.",
+      "micrositeUrl": "https://gadget.kitchenfindsfavorites.com/",
+      "publication_holds": [
+        "Authorized Amazon confirmation of CQ60-2C-Z1-E, exact color, two-probe package, seller and current offer.",
+        "Exact US manual reconciliation for battery, temperature, connectivity and care; no numerical or safety claims until resolved.",
+        "Original/licensed final media and matching site destination confirmation."
+      ],
+      "status": "needs_amazon_verification",
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null
+    }
+  ],
+  "strongest_video": {
+    "asin": "B00151WA06",
+    "duration_seconds": 180,
+    "title": "Fine Zest or Coarse Shreds? Pick the Tool for the Recipe",
+    "status": "production_plan_only",
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "timeline": [
+      {
+        "seconds": "0–20",
+        "brief": "Open with an original lemon-and-pasta illustration and the question: 'Does your recipe need a fine garnish or coarse shreds?' Show affiliate disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "brief": "Use original generic texture illustrations to explain fine zest versus coarse shreds. Identify these as examples, not measured Microplane results."
+      },
+      {
+        "seconds": "55–90",
+        "brief": "Map recipe tasks to tool types: a small citrus garnish, a hard-cheese finish and a bowl of coarse shreds. Keep the focus on choosing a tool."
+      },
+      {
+        "seconds": "90–125",
+        "brief": "Compare narrow rasp and box-grater storage using generic props. Show a covered blade-storage concept without implying a verified current retail bundle."
+      },
+      {
+        "seconds": "125–155",
+        "brief": "Discuss handle preference, cleaning access and whether the kitchen already has a useful fine grater. Avoid 'faster', 'safer' or sharpness superiority claims."
+      },
+      {
+        "seconds": "155–177",
+        "brief": "Close with a balanced fit: a fine rasp suits small finishing tasks; larger shreds call for a different surface. Reference the KFF guide only after destination confirmation."
+      },
+      {
+        "seconds": "177–180",
+        "brief": "Three-second KFF end card, with verified website/social links in final production."
+      }
+    ],
+    "asset_plan": "Original generic food/texture illustrations and licensed footage only, with commercial permission retained. Label generic equipment 'Similar item shown'. Actual product footage and any outcome claims need model verification and genuine documented use; no implied KFF testing."
+  }
+}
