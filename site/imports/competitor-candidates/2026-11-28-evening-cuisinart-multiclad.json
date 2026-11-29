@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "created": "2026-11-28",
+  "batch": "2026-11-28 evening",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft",
+  "methodology": {
+    "source_policy": "Public search-indexed information only; no direct individual pages inspected where access rules were unestablished. No Amazon scraping, Special Link clicks, purchases or paid credits/API used.",
+    "dedup": {
+      "main_files": [
+        "site/products.json",
+        "site/imports/sitestripe.json"
+      ],
+      "draft_files": [
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "note": "Research ledgers absent on main; read actual PR 62/63 head versions.",
+      "open_pr_numbers": [
+        127,
+        126,
+        125,
+        124,
+        123,
+        122,
+        121,
+        120,
+        119,
+        118,
+        117,
+        116,
+        115,
+        114,
+        113,
+        112,
+        111,
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        104,
+        103,
+        102,
+        101,
+        100,
+        99,
+        98,
+        95,
+        94,
+        93,
+        90,
+        89,
+        88,
+        86,
+        85,
+        84,
+        80,
+        74,
+        73,
+        72,
+        70,
+        67,
+        64,
+        63,
+        62,
+        61,
+        59,
+        57
+      ],
+      "prior_desk_asins": 91,
+      "result": "No ASIN, MultiClad name or MCP/MCPS model match in full catalog/import files and all 51 open PR snapshots/diffs; no Desk ASIN match."
+    },
+    "scoring_weights": {
+      "demand": 0.25,
+      "audience_fit": 0.25,
+      "purchase_intent": 0.2,
+      "content_gap": 0.15,
+      "affiliate_editorial_suitability": 0.15
+    },
+    "unknown_data": "Unavailable dates, sales estimates, exact-ASIN tests, ratings, review counts and current seller/offer remain null or unverified.",
+    "publication_gate": "Candidate remains outside approved SiteStripe ledger and live catalog. No tagged link generated. Destination pending; no final media created. No merge, deployment or social publication."
+  },
+  "candidates": [
+    {
+      "name": "Cuisinart MultiClad Pro Triple Ply Stainless Cookware 12 Piece Set",
+      "asin": "B009JXPS6U",
+      "model": "MCPS-12N",
+      "variant": {
+        "finish": "Stainless steel / silver",
+        "configuration": "One 12-piece cookware set; exact component inventory and lid count pending authorized Amazon confirmation",
+        "identity_evidence": "Official Cuisinart page names MCPS-12N. A secondary device record and public Slickdeals Amazon product link associate MCPS-12N with B009JXPS6U. Older MCP-12N references and mixed UPC metadata do not verify the current generation."
+      },
+      "category": "Stainless steel cookware sets",
+      "keyword": "Cuisinart MultiClad Pro 12 piece stainless steel cookware set",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "updated": "2026-11-28",
+          "published": null,
+          "accessed": "2026-11-28",
+          "access_method": "Public search-indexed evidence only; individual-page access rules not established",
+          "evidence": "November 28, 2026 published US Cookware snapshot records B009JXPS6U at #78, up 22 positions from #100 in the November 27 daily snapshot. Third-party rank observation, not unit sales or a current offer."
+        },
+        {
+          "publisher": "Cuisinart",
+          "url": "https://www.cuisinart.com/multiclad-pro-triple-ply-stainless-cookware-12-piece-set/MCPS-12N.html",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-28",
+          "access_method": "Public search-indexed evidence only; individual-page access rules not established",
+          "evidence": "Official manufacturer page identifies the MCPS-12N stainless-steel 12-piece set and tri-ply construction. Manufacturer page mentions sealed rims, but applicability to the current Amazon unit has not been established. Page update date unknown; component count is not interpreted as 12 pots."
+        },
+        {
+          "publisher": "Slickdeals",
+          "url": "https://slickdeals.net/f/20333163-179-99-cuisinart-12-piece-stainless-steel-induction-compatible-cookware-set-mcps-12n-at-amazon",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-28",
+          "access_method": "Public search-indexed evidence only; individual-page access rules not established",
+          "evidence": "Public historical community post exposes amazon.com/dp/B009JXPS6U and names MCPS-12N. Exact publish/update date unknown. Used for the bare ASIN bridge only; no offer, seller or price adopted."
+        },
+        {
+          "publisher": "Device.report",
+          "url": "https://device.report/cuisinart/mcps-12n",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-28",
+          "access_method": "Public search-indexed evidence only; individual-page access rules not established",
+          "evidence": "Secondary record links B009JXPS6U to MCPS-12N and silver, but includes mixed UPCs and older documentation. Supports provisional model research, not authorized Amazon identity or generation verification."
+        },
+        {
+          "publisher": "Serious Eats",
+          "url": "https://www.seriouseats.com/best-stainless-steel-cookware-sets-7483329",
+          "updated": null,
+          "published": "2023-05-04",
+          "accessed": "2026-11-28",
+          "access_method": "Public search-indexed evidence only; individual-page access rules not established",
+          "evidence": "Historical testing coverage includes the MultiClad Pro 12-piece family; current MCPS generation and exact tested ASIN unknown."
+        }
+      ],
+      "purpose": "Equip a home kitchen with a coordinated stainless-steel cookware set for everyday stovetop tasks.",
+      "audience_fit": "Home cooks considering a stainless-steel kitchen upgrade or first complete set who want to assess useful vessel sizes and storage before choosing a large bundle.",
+      "buying_objections": [
+        "A 12-piece marketing count should not be read as 12 cooking vessels; verify every pot, pan, lid and insert in the current box.",
+        "A complete set can consume more cabinet space than the few pans a household uses regularly.",
+        "Buyers moving from coated cookware may need to learn suitable heat control and cleaning practices; no effortless food-release promise.",
+        "MCP-12N and MCPS-12N references coexist. Confirm the exact model and rim generation rather than transferring old test findings.",
+        "Shipping/carton dimensions in secondary records should not be used as individual-pan dimensions."
+      ],
+      "demand": {
+        "rank": {
+          "publisher": "ParseShelf",
+          "category": "US Cookware",
+          "observed_date": "2026-11-28",
+          "position": 78,
+          "previous_observed_date": "2026-11-27",
+          "previous_position": 100
+        },
+        "estimated_unit_sales": null,
+        "current_rating": null,
+        "current_review_count": null,
+        "exact_asin_independent_testing": null,
+        "limits": "Rank is an imperfect timestamped third-party signal. No sales estimate, sales velocity, current offer or guaranteed conversion inferred. Third-party publisher collection authorization was not independently audited."
+      },
+      "score": {
+        "scale": "0–5",
+        "demand": 3.7,
+        "audience_fit": 4,
+        "purchase_intent": 4.1,
+        "content_gap": 3.8,
+        "affiliate_editorial_suitability": 3.5,
+        "weighted_total": 3.84,
+        "confidence": "Medium",
+        "rationale": "Dated rank movement and a manufacturer/model bridge support a research draft. Brand/model-specific intent fits a cookware-set guide. Scores for intent, audience and content gap are editorial judgments, not measured search volume or sales. Generation ambiguity limits confidence."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "pinterest": {
+        "title": "Stainless Steel Cookware Set: Check What Counts in 12 Pieces",
+        "description": "Planning a stainless steel cookware upgrade? Count the pots, pans, lids and inserts before choosing a set, then compare your cooking routine with your cabinet space. Save this guide for your kitchen planning list. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/cuisinart-multiclad-pro-12-piece-stainless-cookware-set/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Cookware Buying Guides",
+        "image_brief": "Create an original 1000×1500 illustration of generic stainless-steel pots, lids and a kitchen cabinet with a simple 'Count the pieces' visual. Clearly label 'Similar item shown'. Do not imply the generic inventory represents the verified Cuisinart box. No competitor or Amazon imagery, copied product likeness, prices or performance claims. Final image and commercial rights review pending.",
+        "status": "draft"
+      },
+      "micrositeUrl": "https://cookware-sets-first-apartments.kitchenfindsfavorites.com/",
+      "angle": "Twelve pieces, how many useful cooking jobs? Build a meal-to-pan planning guide comparing a coordinated set with a few individual vessels, then explain component counts and cabinet fit without implying a hands-on test.",
+      "publication_holds": [
+        "Authorized Amazon confirmation of ASIN title, MCPS-12N versus older MCP generation, selected silver 12-piece configuration, exact included components, seller and current offer.",
+        "Confirm model-specific manual, rim generation and component dimensions before detailed specifications or a product demonstration.",
+        "Create an original or commercially licensed final image/footage with documented rights; confirm the matching destination before Pin publication."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B009JXPS6U",
+    "title": "Twelve Pieces: What Will Your Kitchen Actually Use?",
+    "duration_seconds": 180,
+    "status": "production_plan_only",
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "timeline": [
+      {
+        "seconds": "0–20",
+        "brief": "Open on an original generic cookware-and-lids illustration: 'Before choosing a 12-piece set, count the jobs you cook every week.' Show affiliate disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "brief": "Explain why cookware piece counts can include lids and inserts. Use a generic example clearly labeled illustrative; show the actual Cuisinart inventory only after verified."
+      },
+      {
+        "seconds": "55–90",
+        "brief": "Map three ordinary meals to needed vessel types: a saucepan, skillet and larger pot. Discuss which tasks overlap without inventing heating or food-release results."
+      },
+      {
+        "seconds": "90–125",
+        "brief": "Compare a coordinated set with buying selected vessels around storage, routine and replacement flexibility. Avoid prices or savings claims."
+      },
+      {
+        "seconds": "125–155",
+        "brief": "Illustrate cabinet clearance and handle space with generic props. Do not turn shipping-carton dimensions into pan measurements."
+      },
+      {
+        "seconds": "155–177",
+        "brief": "Close with a balanced fit recommendation for a household that will use several vessels; suggest fewer pieces when cabinets or cooking needs are limited. Reference a useful site guide after its page is verified."
+      },
+      {
+        "seconds": "177–180",
+        "brief": "Three-second Kitchen Finds & Favorites end card with verified website and social destinations during final production."
+      }
+    ],
+    "assets": "Original generic illustrations/footage or commercially licensed stock only, with retained rights and attribution. Label 'Similar item shown'. Product-specific footage, exact contents and claims require listing/manual verification; no implied KFF testing."
+  }
+}
