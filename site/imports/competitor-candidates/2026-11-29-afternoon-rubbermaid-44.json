@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "created": "2026-11-29",
+  "batch": "2026-11-29 afternoon",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft",
+  "methodology": {
+    "access": "Public search-indexed sources only; no individual pages inspected where access rules were unestablished. No Amazon scraping, automatic Special Link clicks, paid API/credits or purchases.",
+    "dedup": {
+      "main_files": [
+        "site/products.json",
+        "site/imports/sitestripe.json"
+      ],
+      "draft_files": [
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "note": "Both research paths absent on main; actual PR 62/63 head versions used.",
+      "open_prs": [
+        129,
+        128,
+        127,
+        126,
+        125,
+        124,
+        123,
+        122,
+        121,
+        120,
+        119,
+        118,
+        117,
+        116,
+        115,
+        114,
+        113,
+        112,
+        111,
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        104,
+        103,
+        102,
+        101,
+        100,
+        99,
+        98,
+        95,
+        94,
+        93,
+        90,
+        89,
+        88,
+        86,
+        85,
+        84,
+        80,
+        74,
+        73,
+        72,
+        70,
+        67,
+        64,
+        63,
+        62,
+        61,
+        59,
+        57
+      ],
+      "prior_desk_asins": 94,
+      "result": "No B07X64Z8RM or model 2108389 match in catalog/imports, all 53 open PR snapshots/diffs or Desk priorAsins. Existing smaller plastic, pantry and glass Brilliance products are explicitly distinguished."
+    },
+    "scoring_weights": {
+      "demand": 0.25,
+      "audience_fit": 0.25,
+      "purchase_intent": 0.2,
+      "content_gap": 0.15,
+      "affiliate_editorial_suitability": 0.15
+    },
+    "evidence_limits": "Dated third-party ranks only; publisher collection authorization not independently audited. Department lists remain distinct. Historical editorial coverage is not a current offer or exact-ASIN test. No prices, competitor descriptions, reviews, ratings, sales estimates or copied imagery retained. Unknown fields remain null.",
+    "publication": "Research intake only, outside live catalog and approved SiteStripe ledger. No tagged link generated, final assets created, main changes, merge, deployment or social publication. Destinations remain pending."
+  },
+  "candidates": [
+    {
+      "name": "Rubbermaid Brilliance Food Storage Containers Set, 44-Piece",
+      "asin": "B07X64Z8RM",
+      "model": "2108389",
+      "variant": {
+        "material": "Plastic, distinct from the Brilliance glass sets already recorded",
+        "color": "Clear per manufacturer",
+        "pack_count": "One nominal 44-piece set. Manufacturer describes 22 containers plus lids; current Amazon pack and contents unverified.",
+        "manufacturer_inventory": "Four 0.5-cup, six 1.3-cup, six 3.2-cup, four 4.7-cup and two 9.6-cup containers, plus lids. Manufacturer configuration only, not a verified current Amazon package.",
+        "identity_support": "Official manufacturer SAP_2108389 page describes 44 pieces. Separate secondary records associate model 2108389 with B07X64Z8RM. A historical 22-piece label exists in third-party records; current selected variation requires authorized confirmation."
+      },
+      "category": "Food storage container sets",
+      "keyword": "Rubbermaid Brilliance 44 piece plastic food storage set",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/asin/B07X64Z8RM/",
+          "updated": "2026-11-29",
+          "published": null,
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "November 29, 2026 third-party US rank history reports #41 in Kitchen & Dining (kitchen department), versus #45 on November 28 and #74 on November 22; observed on all eight recent recorded dates. Separately #78 in Kitchen & Dining (home-garden) on November 29. Department lists are not combined. Ranks are positions, not sales."
+        },
+        {
+          "publisher": "Rubbermaid",
+          "url": "https://www.rubbermaid.com/food-storage/everyday-use-containers/brilliance/brilliance-food-storage-containers-set/SAP_2108389.html",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Official manufacturer page identifies model 2108389, clear plastic, nominal 44 pieces, with 22 containers in five capacities plus lids. Update date unknown. Dimensions are not assigned to individual containers, and no performance promises adopted."
+        },
+        {
+          "publisher": "Galleon",
+          "url": "https://galleon.ph/product/rubbermaid-brilliance-bpa-free-44-piece-food-storage-containers-set-airtight-leak-proof-with-lids-for-meal-prep-lunch-and-leftovers-B07X64Z8RM",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Public secondary product URL exposes B07X64Z8RM and indexed record names model 2108389. Used only as provisional ASIN/model bridge; no current Amazon seller, stock, price or offer inferred."
+        },
+        {
+          "publisher": "Food & Wine",
+          "url": "https://www.foodandwine.com/rubbermaid-brilliance-44-piece-container-set-deal-amazon-8668421",
+          "updated": null,
+          "published": "2024-12-01",
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Historical editorial coverage includes the 44-piece Brilliance set. Exact current ASIN, variant and testing identity remain unconfirmed; no claims or old offer adopted."
+        }
+      ],
+      "purpose": "Organize different portions of prepared food and leftovers in a coordinated plastic container-and-lid set.",
+      "audience_fit": "Households replacing a mixed collection of food containers or preparing several lunch and leftover portions at a time. The useful angle is planning capacities and cabinet/fridge space, not adding more containers without a purpose.",
+      "buying_objections": [
+        "Forty-four pieces does not mean forty-four food-holding containers; manufacturer configuration counts lids separately.",
+        "A large set can exceed a household's weekly needs and occupy substantial cabinet space.",
+        "Existing smaller Brilliance sets may already cover the same tasks; compare actual needed capacities before buying another bundle.",
+        "Older secondary records label the ASIN as 22-piece; verify current selected package rather than assume a historic description is current.",
+        "Heating, venting and care directions need the exact package instructions before publication; no storage-duration or freshness guarantee."
+      ],
+      "score": {
+        "scale": "0–5",
+        "demand": 4,
+        "audience_fit": 4.3,
+        "purchase_intent": 4,
+        "content_gap": 3.2,
+        "affiliate_editorial_suitability": 3.8,
+        "weighted_total": 3.93,
+        "rationale": "Recent repeated category presence and improving dated ranks support research. Manufacturer and secondary model bridge support provisional identity. Audience/intent are editorial judgments; content gap is reduced because smaller and glass Brilliance sets already exist. No measured search volume, unit sales or conversion forecast."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "pinterest": {
+        "title": "Food Storage Set Planning: Match Container Sizes to Your Week",
+        "description": "Replacing a jumble of food containers? List your usual lunch and leftover portions, then compare container sizes, lid storage and fridge space before choosing a large set. Save this kitchen planning guide. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/rubbermaid-brilliance-44-piece-plastic-storage-set/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Kitchen Storage & Meal Prep",
+        "image_brief": "Create an original 1000×1500 illustration of generic clear food containers, separate lids and a weekly portion-planning card beside a refrigerator shelf. Clearly label 'Similar item shown'. Do not imply the illustration depicts the exact verified 44-piece box. No competitor or Amazon imagery, copied Rubbermaid design, numeric performance claims or prices. Final asset and commercial rights review pending.",
+        "status": "draft"
+      },
+      "micrositeUrl": "https://gadget.kitchenfindsfavorites.com/",
+      "angle": "Plan a week of leftovers before choosing a large storage set: map small sauces, lunch portions and family leftovers to container sizes, compare current kitchen inventory, and check fridge/cabinet fit.",
+      "publication_holds": [
+        "Authorized Amazon confirmation of ASIN title, model 2108389, selected 44-piece clear plastic variation, current contents, seller and offer; reconcile older 22-piece labels.",
+        "Verify exact package instructions before publishing heating/venting/care details, and do not treat carton measurements as container dimensions.",
+        "Create original or commercially licensed final assets with retained rights and confirm matching site destination."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B07X64Z8RM",
+    "title": "Plan Your Leftovers Before You Choose a Storage Set",
+    "duration_seconds": 180,
+    "status": "production_plan_only",
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "timeline": [
+      {
+        "seconds": "0–20",
+        "brief": "Open with original generic illustrations of a lunch portion, a small sauce and a family-size leftover dish. Ask which sizes the household actually needs; show affiliate disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "brief": "Create a weekly planning card for typical portions and label this a planning exercise, not advice about how long food stays fresh."
+      },
+      {
+        "seconds": "55–90",
+        "brief": "Explain how several container capacities can serve different tasks. Attribute the five nominal sizes to the manufacturer's model 2108389 configuration; exact Amazon bundle remains pending."
+      },
+      {
+        "seconds": "90–125",
+        "brief": "Compare the proposed storage needs with containers already owned. Explain that lids count toward the 44-piece total without promising the current Amazon contents."
+      },
+      {
+        "seconds": "125–155",
+        "brief": "Show a generic fridge shelf and cabinet layout, including a place for lids. Use original diagrams; no exact product dimensions or stacking-performance claims."
+      },
+      {
+        "seconds": "155–177",
+        "brief": "Give a balanced fit recommendation: a large coordinated set may suit frequent meal preparation; a smaller set may better fit occasional leftovers. Direct to the useful KFF guide only after destination confirmation."
+      },
+      {
+        "seconds": "177–180",
+        "brief": "Three-second KFF end card with website and social destinations verified during production."
+      }
+    ],
+    "asset_plan": "Original generic illustrations/footage or commercially licensed stock with retained permission and attribution. Label 'Similar item shown'. No implied KFF product testing, freshness guarantees or product-specific demonstration before verification."
+  }
+}
