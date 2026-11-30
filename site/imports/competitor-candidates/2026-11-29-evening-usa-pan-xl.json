@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "created": "2026-11-29",
+  "batch": "2026-11-29 evening",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft",
+  "methodology": {
+    "access": "Public search-indexed evidence only; no individual page inspected where access rules were unestablished. No Amazon scraping, automatic Special Link clicks, purchases or paid credits/API.",
+    "dedup": {
+      "main_files": [
+        "site/products.json",
+        "site/imports/sitestripe.json"
+      ],
+      "draft_files": [
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "note": "Research paths absent on main; actual PR 62/63 head versions read.",
+      "open_prs": [
+        130,
+        129,
+        128,
+        127,
+        126,
+        125,
+        124,
+        123,
+        122,
+        121,
+        120,
+        119,
+        118,
+        117,
+        116,
+        115,
+        114,
+        113,
+        112,
+        111,
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        104,
+        103,
+        102,
+        101,
+        100,
+        99,
+        98,
+        95,
+        94,
+        93,
+        90,
+        89,
+        88,
+        86,
+        85,
+        84,
+        80,
+        74,
+        73,
+        72,
+        70,
+        67,
+        64,
+        63,
+        62,
+        61,
+        59,
+        57
+      ],
+      "prior_desk_asins": 95,
+      "result": "No ASIN or 1055HS/USA Pan extra-large family match in full catalog/import contents, all 54 open PR snapshots/diffs or Desk priorAsins. Existing USA Pan rectangular cake pan is distinct."
+    },
+    "scoring_weights": {
+      "demand": 0.25,
+      "audience_fit": 0.25,
+      "purchase_intent": 0.2,
+      "content_gap": 0.15,
+      "affiliate_editorial_suitability": 0.15
+    },
+    "evidence_limits": "Only dated third-party rank observations retained; publisher collection authorization not independently audited. Missing dates, current seller/offer, sales and exact-ASIN testing remain unknown. No competitor prose, reviews, ratings, prices, health/performance claims or imagery retained.",
+    "publication": "Draft research intake only, outside approved SiteStripe ledger and live catalog. No tagged links or final assets created. Destination pending. No main, merge, deployment or social changes."
+  },
+  "candidates": [
+    {
+      "name": "USA Pan Extra Large Sheet Pan",
+      "asin": "B011QQE7AA",
+      "model": "1055HS in secondary ASIN record; manufacturer retail item 1055HS-1",
+      "variant": {
+        "configuration": "One coated extra-large sheet pan, silver; secondary record supports single-pan configuration. Current Amazon selected variation and pack remain unverified.",
+        "manufacturer_specs": {
+          "material": "Aluminized steel",
+          "baking_surface_inches": "20.25 × 14.25 × 1",
+          "outer_dimensions_inches": "20.75 × 14.75 × 1"
+        },
+        "identity_support": "Manufacturer page identifies 1055HS-1. Secondary record associates B011QQE7AA with model 1055HS / part 1055HSAZ. Exact current Amazon packaging/suffix equivalence is not verified. Do not substitute bare/uncoated, heavy-duty or rack bundles."
+      },
+      "category": "Baking sheets",
+      "keyword": "USA Pan extra large sheet pan oven fit",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289668-bakeware/",
+          "updated": "2026-11-29",
+          "published": null,
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed evidence only; individual-page access rules not established",
+          "evidence": "November 29, 2026 published US Bakeware snapshot records B011QQE7AA at #91, marked absent from the previous daily snapshot, with one consecutive observation shown. This is a dated rank observation, not a launch date, sales figure or evidence of sustained growth."
+        },
+        {
+          "publisher": "USA Pan",
+          "url": "https://www.usapan.com/extra-large-sheet-pan-1055hs",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed evidence only; individual-page access rules not established",
+          "evidence": "Official manufacturer page identifies item 1055HS-1, aluminized steel and coated construction, with 20.25 × 14.25 × 1-inch baking surface and 20.75 × 14.75 × 1-inch exterior. Hand washing is recommended. Update date unknown; no performance promises adopted."
+        },
+        {
+          "publisher": "Desertcart",
+          "url": "https://www.desertcart.in/products/55412040-usa-pan-bakeware-extra-large-sheet-pan-warp-resistant-nonstick",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed evidence only; individual-page access rules not established",
+          "evidence": "Secondary record exposes B011QQE7AA, model 1055HS, part 1055HSAZ and a silver single-pan configuration. Used for provisional identity only. Rounded 21 × 15-inch metadata is not substituted for the manufacturer's dimensions; no offer, seller, reviews or claims retained."
+        },
+        {
+          "publisher": "Food & Wine",
+          "url": "https://www.foodandwine.com/reasons-to-replace-cookware-budget-buys-amazon-12154610",
+          "updated": null,
+          "published": "2026-10-03",
+          "accessed": "2026-11-29",
+          "access_method": "Public search-indexed evidence only; individual-page access rules not established",
+          "evidence": "October 3, 2026 editorial roundup includes USA Pan's extra-large sheet pan. Exact tested ASIN and variant are unconfirmed; no health, damage, savings or performance claims adopted."
+        }
+      ],
+      "purpose": "Provide a larger baking or roasting surface for recipes that need more room than a smaller household sheet pan.",
+      "audience_fit": "Home bakers and households considering larger batches who have measured their oven, sink and storage space. Distinct from the USA Pan cake pan and smaller sheet pans already recorded.",
+      "buying_objections": [
+        "Extra-large exterior dimensions may exceed an oven rack, sink or cabinet; nominal baking surface is not the exterior size.",
+        "A larger pan can be awkward to handle or wash, so available space matters as much as planned portions.",
+        "Buyers preferring uncoated bakeware need the separate bare model; it should not be substituted silently.",
+        "One fresh category observation does not establish lasting demand or outperformance.",
+        "Secondary dimensions are rounded and model suffixes differ; confirm exact Amazon variant and instructions before final specs."
+      ],
+      "score": {
+        "scale": "0–5",
+        "demand": 3.3,
+        "audience_fit": 4.2,
+        "purchase_intent": 4,
+        "content_gap": 3.6,
+        "affiliate_editorial_suitability": 4,
+        "weighted_total": 3.82,
+        "rationale": "A recent category observation, dated editorial inclusion and manufacturer/model bridge support a research draft. Demand score is restrained because sustained recent rank evidence was not established. Audience, intent and catalog gap are comparative editorial judgments, not measured search volume or sales."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "pinterest": {
+        "title": "Extra Large Sheet Pan: Check Oven Fit Before You Choose",
+        "description": "Planning a bigger baking batch? Compare the pan's outside dimensions with your oven rack, sink and storage space first. Save this fit checklist before choosing an extra-large baking sheet. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/usa-pan-extra-large-sheet-pan/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Baking Pans & Oven Organization",
+        "image_brief": "Create an original 1000×1500 illustration of a generic rimmed sheet pan, measuring tape and simple oven-rack, sink and cupboard fit icons. Clearly label 'Similar item shown'. Do not copy USA Pan's distinctive fluted design or use competitor/Amazon imagery. Show outside-versus-baking-surface concepts without implying measured performance. Final commercial rights and asset review pending.",
+        "status": "draft"
+      },
+      "micrositeUrl": "https://baking-pans-busy-families.kitchenfindsfavorites.com/",
+      "angle": "Will an extra-large pan fit your kitchen? A three-minute comparison of baking surface versus exterior size, oven-rack clearance, sink space and storage before choosing a larger batch pan.",
+      "publication_holds": [
+        "Authorized Amazon confirmation of B011QQE7AA, exact 1055HS package/suffix, coated single-pan variant, seller and current offer.",
+        "Confirm current package dimensions and use/care instructions before detailed product demonstration or handling/heat claims.",
+        "Original or commercially licensed final assets with retained rights and matching site destination confirmation."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B011QQE7AA",
+    "title": "Will an Extra-Large Sheet Pan Fit Your Kitchen?",
+    "duration_seconds": 180,
+    "status": "production_plan_only",
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "timeline": [
+      {
+        "seconds": "0–20",
+        "brief": "Open with original generic pan-and-oven illustrations: 'A larger baking surface helps only if the pan fits your kitchen.' Show affiliate disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "brief": "Explain baking surface versus outside dimensions with an original diagram. Attribute nominal 1055HS-1 measurements to USA Pan; exact Amazon variant remains pending."
+      },
+      {
+        "seconds": "55–90",
+        "brief": "Illustrate measuring oven-rack space and reading the oven manual's placement guidance. Do not invent a universal clearance or guarantee fit."
+      },
+      {
+        "seconds": "90–125",
+        "brief": "Use a generic sink and cupboard sketch to compare washing and storage space with the pan exterior. Show a planning exercise, not a product test."
+      },
+      {
+        "seconds": "125–155",
+        "brief": "Compare a larger pan with smaller pans around household batch needs, handling preference and available storage, without promising faster cooking or more even results."
+      },
+      {
+        "seconds": "155–177",
+        "brief": "Conclude with a fit-first recommendation and a useful checklist CTA once the KFF destination exists. Keep model-specific care and heat instructions evidence-dependent."
+      },
+      {
+        "seconds": "177–180",
+        "brief": "Three-second KFF end card; verify website and social links during final production."
+      }
+    ],
+    "assets": "Original generic illustrations/footage or commercially licensed stock, with retained permissions and attribution. Label 'Similar item shown'. No copied trade dress, competitor/Amazon imagery or implied KFF testing."
+  }
+}
