@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "created": "2026-11-30",
+  "batch": "2026-11-30 morning",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft",
+  "methodology": {
+    "access": "Public search-indexed evidence only; no individual pages inspected where access rules were unestablished. No Amazon scraping, automatic Special Link clicks, paid API/credits or purchases.",
+    "dedup": {
+      "main_files": [
+        "site/products.json",
+        "site/imports/sitestripe.json"
+      ],
+      "draft_files": [
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "note": "Research paths absent on main; actual PR 62/63 head versions read.",
+      "open_prs": [
+        131,
+        130,
+        129,
+        128,
+        127,
+        126,
+        125,
+        124,
+        123,
+        122,
+        121,
+        120,
+        119,
+        118,
+        117,
+        116,
+        115,
+        114,
+        113,
+        112,
+        111,
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        104,
+        103,
+        102,
+        101,
+        100,
+        99,
+        98,
+        95,
+        94,
+        93,
+        90,
+        89,
+        88,
+        86,
+        85,
+        84,
+        80,
+        74,
+        73,
+        72,
+        70,
+        67,
+        64,
+        63,
+        62,
+        61,
+        59,
+        57
+      ],
+      "prior_desk_asins": 96,
+      "result": "No ASIN or Mueller DuraCast/DO-1175 family match in catalog/imports, all 55 open PR snapshots/diffs or Desk priorAsins."
+    },
+    "scoring_weights": {
+      "demand": 0.25,
+      "audience_fit": 0.25,
+      "purchase_intent": 0.2,
+      "content_gap": 0.15,
+      "affiliate_editorial_suitability": 0.15
+    },
+    "evidence_limits": "Only dated third-party category rank observations retained; publisher collection authorization not independently audited. Daily/weekly snapshots share a publisher. No estimated sales, current ratings/reviews, competitor prose, images or performance/health claims retained. Exact-ASIN independent testing and unavailable dates remain unknown.",
+    "publication": "Research intake only, outside live catalog and approved SiteStripe ledger. No tagged link or final assets created. Destination pending; related microsite is not product-page confirmation. No main, merge, deployment or social changes."
+  },
+  "candidates": [
+    {
+      "name": "Mueller DuraCast 6-Quart Enameled Cast Iron Dutch Oven with Lid",
+      "asin": "B0C545KQQM",
+      "model": "DO-1175 E in secondary device record",
+      "variant": {
+        "capacity": "6 quarts nominal",
+        "color": "Emerald",
+        "pack_count": "One pot with lid in secondary records; current Amazon package and accessories unverified",
+        "support": "Secondary ASIN/model record identifies round 6-quart Emerald DO-1175 E. Manufacturer offers 4.5, 6 and 7.5 QT and Emerald options, but indexed default specifications are 4.5 QT / DO-4500. Do not transfer that default's measurements or weight to this candidate."
+      },
+      "category": "Enameled cast iron Dutch ovens",
+      "keyword": "Mueller DuraCast 6 quart Emerald Dutch oven",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "updated": "2026-11-30",
+          "published": null,
+          "accessed": "2026-11-30",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "November 30, 2026 US Cookware snapshot reports B0C545KQQM at #39, up six positions from #45 in the previous daily snapshot; seven consecutive observations indicated. Dated third-party rank, not unit sales."
+        },
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/weekly/",
+          "updated": "2026-11-30",
+          "published": null,
+          "accessed": "2026-11-30",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "November 23–30, 2026 comparison reports #86 to #39 for the same Emerald 6-quart ASIN. Same publisher as daily snapshot, not a second independent demand source."
+        },
+        {
+          "publisher": "Mueller Home",
+          "url": "https://muellerhome.us/products/dutch-oven",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-30",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Manufacturer offers enameled cast iron Dutch ovens in 4.5, 6 and 7.5 QT, including Emerald. Default indexed technical table is 4.5 QT / DO-4500; exact 6-quart model, dimensions, weight, heat limits and care need its matching manual. Update date unknown."
+        },
+        {
+          "publisher": "Device.report",
+          "url": "https://device.report/m-ellerhome/do-1175-e",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-30",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Secondary record exposes B0C545KQQM, DO-1175 E, 6 quarts, round Emerald pot with lid. Used only for provisional identity; exact current Amazon title/variant/seller/offer not confirmed."
+        },
+        {
+          "publisher": "HiBid",
+          "url": "https://hibid.com/california/lot/311613686/mueller-duracast-6-quart-enameled-cast-iron-dutch",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-30",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Historical auction record exposes https://www.amazon.com/dp/B0C545KQQM. Used only for the bare ASIN link; auction condition, stock, seller, copied listing text and offer not adopted. Publish/update date unknown."
+        },
+        {
+          "publisher": "Food & Wine",
+          "url": "https://www.foodandwine.com/mueller-6-quart-dutch-oven-deal-amazon-8690559",
+          "updated": null,
+          "published": "2024-08-06",
+          "accessed": "2026-11-30",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "August 6, 2024 editorial coverage includes Mueller's 6-quart DuraCast and Emerald option. Exact tested ASIN unknown. Historical deal, ratings, review quotes and performance comparisons not retained."
+        }
+      ],
+      "purpose": "Use a covered enameled cast iron cooking vessel for household soups, stews and braises.",
+      "audience_fit": "Households comparing a single versatile covered pot with cookware already owned; most relevant to cooks who regularly make larger shared meals and have suitable lifting, washing and storage space.",
+      "buying_objections": [
+        "Cast iron handling can be demanding when a pot is full; exact weight and handle access need checking, not an effortless-lifting promise.",
+        "A nominal 6-quart pot may take more oven, sink and cupboard space than a household expects.",
+        "Buyers already owning a similar Dutch oven may not gain another useful cooking task.",
+        "The manufacturer's default 4.5-quart table should not be treated as the 6-quart specification.",
+        "Confirm exact 6-quart manual, knob and care instructions before high-heat or dishwasher claims; no health or premium-brand equivalence claims."
+      ],
+      "score": {
+        "scale": "0–5",
+        "demand": 4.1,
+        "audience_fit": 4.2,
+        "purchase_intent": 4,
+        "content_gap": 3.8,
+        "affiliate_editorial_suitability": 3.6,
+        "weighted_total": 3.99,
+        "rationale": "Repeated recent category presence and dated rank improvement support demand research. Manufacturer family and secondary exact-model bridge are separate from current listing verification. Audience, purchase intent and catalog gap are editorial judgments; older editorial inclusion is not proof of present conversion or performance."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "pinterest": {
+        "title": "6 Quart Dutch Oven: Plan Handling, Meals and Storage First",
+        "description": "Considering a Dutch oven for shared meals? Compare your usual pot size, comfortable handling, sink space and cupboard storage before choosing another piece of cookware. Save this kitchen planning checklist. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/mueller-duracast-6-quart-emerald-dutch-oven/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Cookware Buying Guides",
+        "image_brief": "Create an original 1000×1500 illustration of a generic green enameled pot with separate lid, a meal-planning card and a cupboard-space diagram. Clearly label 'Similar item shown'. No copied Mueller trade dress, competitor/Amazon imagery, performance comparisons, prices or implied product test. Final commercial rights and asset review pending.",
+        "status": "draft"
+      },
+      "micrositeUrl": "https://cookware-sets-busy-families.kitchenfindsfavorites.com/",
+      "microsite_fit": "Related existing cookware-planning guide, not an exact Dutch-oven category or matching product page.",
+      "angle": "Do you need another covered pot? A three-minute kitchen planning comparison of household meal size, existing cookware, handle access, washing and lid storage before choosing a 6-quart Dutch oven.",
+      "publication_holds": [
+        "Authorized Amazon confirmation of ASIN, DO-1175 E, Emerald 6-quart selection, lid/accessories, seller and current offer.",
+        "Manufacturer/manual verification for exact 6-quart dimensions, weight, knob, heat and care; do not transfer default 4.5-quart specs.",
+        "Original or commercially licensed final media with retained permissions, and matching site destination confirmation."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B0C545KQQM",
+    "title": "Do You Need Another Covered Pot?",
+    "duration_seconds": 180,
+    "status": "production_plan_only",
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "timeline": [
+      {
+        "seconds": "0–20",
+        "brief": "Open with original generic illustrations of a covered pot and the cookware already in a cupboard. Ask which shared meals need a larger vessel; show affiliate disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "brief": "Use an original meal-planning card to compare household portions with nominal pot size. Avoid a universal servings guarantee."
+      },
+      {
+        "seconds": "55–90",
+        "brief": "Compare a Dutch oven with an existing stockpot or covered pan around cooking tasks, storage and handling. No heating-performance or premium-brand equivalence claims."
+      },
+      {
+        "seconds": "90–125",
+        "brief": "Illustrate checking oven, sink and cupboard space, plus room to lift and store a separate lid. Do not publish the default 4.5-quart dimensions as this 6-quart model."
+      },
+      {
+        "seconds": "125–155",
+        "brief": "Discuss the additional weight of food and user handling preferences with generic illustrations. No demonstration of hot cookware until exact instructions and genuine product footage are available."
+      },
+      {
+        "seconds": "155–177",
+        "brief": "Give a balanced fit recommendation: another covered pot should fill a real household need. Point to a useful KFF guide only after product destination confirmation."
+      },
+      {
+        "seconds": "177–180",
+        "brief": "Three-second KFF end card; verify website and social destinations during final production."
+      }
+    ],
+    "assets": "Original generic illustrations/footage or commercially licensed stock with retained permissions and attribution. Label 'Similar item shown'. No competitor/Amazon images, copied product likeness or implied KFF testing."
+  }
+}
