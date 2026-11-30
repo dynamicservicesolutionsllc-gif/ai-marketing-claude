@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "created": "2026-11-30",
+  "batch": "2026-11-30 afternoon",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft",
+  "methodology": {
+    "access": "Public search-indexed evidence only; no individual page read where access rules were unestablished. No Amazon scraping, automatic Special Link clicks, purchases or paid API/credits.",
+    "dedup": {
+      "main_files": [
+        "site/products.json",
+        "site/imports/sitestripe.json"
+      ],
+      "draft_files": [
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "note": "Both research paths absent on main; actual PR 62/63 head versions read.",
+      "open_prs": [
+        132,
+        131,
+        130,
+        129,
+        128,
+        127,
+        126,
+        125,
+        124,
+        123,
+        122,
+        121,
+        120,
+        119,
+        118,
+        117,
+        116,
+        115,
+        114,
+        113,
+        112,
+        111,
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        104,
+        103,
+        102,
+        101,
+        100,
+        99,
+        98,
+        95,
+        94,
+        93,
+        90,
+        89,
+        88,
+        86,
+        85,
+        84,
+        80,
+        74,
+        73,
+        72,
+        70,
+        67,
+        64,
+        63,
+        62,
+        61,
+        59,
+        57
+      ],
+      "prior_desk_asins": 97,
+      "result": "No B0BFX95J5P or CMC-CO601/COSORI pressure-cooker family match in full catalog/imports, all 56 open PR snapshots/diffs or Desk priorAsins. Dash Fresh Pop excluded because its family already exists under another variant."
+    },
+    "scoring_weights": {
+      "demand": 0.25,
+      "audience_fit": 0.25,
+      "purchase_intent": 0.2,
+      "content_gap": 0.15,
+      "affiliate_editorial_suitability": 0.15
+    },
+    "evidence_limits": "Only dated third-party ranks retained; publisher collection authorization not independently audited. Manufacturer/brand-owner pages are specs, not independent demand evidence. Historical roundup publication is not exact-model testing date. Missing values remain unknown; no prices, ratings, review counts, competitor descriptions, copied claims or imagery retained.",
+    "publication": "Research intake only, outside live catalog and approved SiteStripe ledger. No tagged links or final assets created. Destination pending; related microsite is not product-page confirmation. No main, merge, deployment or social changes."
+  },
+  "candidates": [
+    {
+      "name": "COSORI 6.0-Quart Pressure Cooker",
+      "asin": "B0BFX95J5P",
+      "model": "CMC-CO601-SUS",
+      "variant": {
+        "capacity": "6.0 qt nominal",
+        "color": "Silver in secondary ASIN record",
+        "pack_count": "One appliance with inner pot; manufacturer lists steam rack and printed guides, but current Amazon package unverified",
+        "identity_support": "Manufacturer COSORI and VeSync pages identify CMC-CO601-SUS. COSORI UPC 810043379458 matches secondary device record linking the same model and UPC to B0BFX95J5P. Exact Amazon variant, revisions and current offer not verified."
+      },
+      "category": "Electric pressure cookers and multicookers",
+      "keyword": "COSORI 6 quart pressure cooker CMC-CO601-SUS",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "updated": "2026-11-30",
+          "published": null,
+          "accessed": "2026-11-30",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "November 30, 2026 US Cookware snapshot records B0BFX95J5P at #84, up nine positions from #93 in the previous daily snapshot, with two consecutive observations shown. Dated third-party rank, not unit sales, launch date or sustained growth."
+        },
+        {
+          "publisher": "COSORI",
+          "url": "https://cosori.com/products/6-0-quart-pressure-cooker",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-30",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Official manufacturer identifies nominal 6.0 qt, model CMC-CO601-SUS and UPC 810043379458; lists pressure, rice and slow-cooking functions. Page update date unknown. Function/preset and safety-feature counting conventions vary across sources; no count or operational claim adopted."
+        },
+        {
+          "publisher": "VeSync",
+          "url": "https://www.vesync.com/product-detail/cosori-6-0-quart-pressure-cooker-633",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-30",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Brand-owner store corroborates CMC-CO601-SUS and 6.0-qt capacity. Manufacturer/VeSync dimensions differ from the secondary ASIN record, so exact footprint remains pending manual verification. Not an independent demand signal."
+        },
+        {
+          "publisher": "Device.report",
+          "url": "https://device.report/cosori/CMC-CO601-SUS",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-30",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Public secondary product record exposes B0BFX95J5P and links CMC-CO601-SUS, UPC 810043379458, 6 quarts and silver. Used only for provisional identity; not current Amazon title/variant/seller/offer verification."
+        },
+        {
+          "publisher": "Food & Wine",
+          "url": "https://www.foodandwine.com/lifestyle/kitchen/best-pressure-cookers",
+          "updated": null,
+          "published": "2020-04-10",
+          "accessed": "2026-11-30",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Roundup currently includes a COSORI six-quart cooker. Original article publication is April 10, 2020; latest update and date/model/ASIN of its testing were not established. Retained as family-level editorial context only, not dated testing of this exact candidate."
+        }
+      ],
+      "purpose": "Combine pressure cooking and other cooking modes in one countertop appliance for household meal preparation.",
+      "audience_fit": "Home cooks deciding whether a multicooker fills a real routine beyond appliances they already own, with particular interest in shared meals, rice and slow-cooked dishes.",
+      "buying_objections": [
+        "Nominal capacity does not equal usable fill capacity for every mode or food; consult the exact US manual.",
+        "Compare total meal workflow, including preparation and pressure-related stages, rather than assuming a preset time is the full dinner time.",
+        "An inner pot, lid parts and accessories add cleaning and storage tasks.",
+        "Manufacturer and secondary dimensions differ; confirm actual footprint and placement requirements before product-page specifications.",
+        "Preset/function and safety-feature counts should not be treated as interchangeable or as proof of performance.",
+        "No Wi-Fi control, canning suitability, health claim or pressure-release demonstration is inferred from the product category."
+      ],
+      "score": {
+        "scale": "0–5",
+        "demand": 3.6,
+        "audience_fit": 4.2,
+        "purchase_intent": 4,
+        "content_gap": 3.8,
+        "affiliate_editorial_suitability": 3.6,
+        "weighted_total": 3.86,
+        "rationale": "Recent rank presence and manufacturer/model/UPC bridge support a research draft; two consecutive observations do not establish lasting demand. Audience, intent and catalog content gap are editorial judgments. Exact-ASIN test identity and current offer are unknown."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "pinterest": {
+        "title": "6 Quart Pressure Cooker: Plan Your Weeknight Meal Workflow",
+        "description": "Comparing countertop cookers? Match the cooking modes to meals you actually make, then plan preparation, cleanup and storage space. Save these questions before choosing a six-quart multicooker. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/cosori-6-quart-pressure-cooker-cmc-co601-sus/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Small Kitchen Appliances & Meal Planning",
+        "image_brief": "Create an original 1000×1500 illustration of a generic closed multicooker beside a meal-planning card, removable bowl and cupboard-space icon. Clearly label 'Similar item shown'. No copied COSORI interface/trade dress, competitor/Amazon imagery, operating steps, pressure-release depiction, safety promises, performance claims or prices. Final asset and commercial rights review pending.",
+        "status": "draft"
+      },
+      "micrositeUrl": "https://slow-cookers-busy-families.kitchenfindsfavorites.com/",
+      "microsite_fit": "Related existing slow-cooker comparison guide; not an exact pressure-cooker category or matching product page.",
+      "angle": "A preset is not your whole dinner plan: compare household cooking tasks, preparation, cleaning and storage before choosing a six-quart multicooker, without promising measured time savings.",
+      "publication_holds": [
+        "Authorized Amazon ASIN/title/model, selected silver six-quart package, included components, seller and current offer confirmation.",
+        "Exact US manual and model-specific dimensions, mode/preset definitions and care/placement requirements before detailed specifications or demonstrations.",
+        "Original/licensed final media with retained commercial permissions and matching site destination confirmation."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B0BFX95J5P",
+    "title": "A Preset Is Not Your Whole Dinner Plan",
+    "duration_seconds": 180,
+    "status": "production_plan_only",
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "timeline": [
+      {
+        "seconds": "0–20",
+        "brief": "Open with original illustrations of a closed generic cooker and a dinner-planning card. Ask which meals the household actually makes; show affiliate disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "brief": "Map familiar meals to cooking modes named by COSORI, while distinguishing the proposed routine from any KFF product test. Do not claim all presets are separate appliances."
+      },
+      {
+        "seconds": "55–90",
+        "brief": "Show a conceptual timeline for preparation, appliance stages and serving. Include no measured durations or speed/savings promises."
+      },
+      {
+        "seconds": "90–125",
+        "brief": "Compare the new appliance's tasks with a rice cooker, slow cooker or pot already owned. Discuss useful overlap rather than announcing replacement of every appliance."
+      },
+      {
+        "seconds": "125–155",
+        "brief": "Plan room for the appliance, removable bowl, lid and accessories. Exact footprint and operating placement come from the verified model manual; no pressure-release demonstration."
+      },
+      {
+        "seconds": "155–177",
+        "brief": "Give a balanced fit recommendation based on routine, storage and cleanup. Reference a useful KFF guide only once the destination is verified."
+      },
+      {
+        "seconds": "177–180",
+        "brief": "Three-second KFF end card with website and social destinations verified during final production."
+      }
+    ],
+    "assets": "Original generic illustrations or commercially licensed stock with retained rights and attribution. Label 'Similar item shown'. No copied interface, Amazon/competitor footage, operational demonstration or implied KFF testing."
+  }
+}
