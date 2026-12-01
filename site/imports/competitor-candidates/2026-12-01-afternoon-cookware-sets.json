@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-01",
+  "batch": "afternoon",
+  "marketplace": "US",
+  "status": "research_draft_only",
+  "candidate_count": 2,
+  "methodology": {
+    "access": "Selected search-indexed public manufacturer/editorial/product records and dated rank snapshots only. Direct-page access rules not established; no direct inspection, bulk crawl, Amazon scrape/listing request, Special Link click, purchase, paid credits or Creators API access used.",
+    "dedup": {
+      "main_files": [
+        "site/products.json",
+        "site/imports/sitestripe.json"
+      ],
+      "draft_files": [
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "open_prs": [
+        135,
+        134,
+        133,
+        132,
+        131,
+        130,
+        129,
+        128,
+        127,
+        126,
+        125,
+        124,
+        123,
+        122,
+        121,
+        120,
+        119,
+        118,
+        117,
+        116,
+        115,
+        114,
+        113,
+        112,
+        111,
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        104,
+        103,
+        102,
+        101,
+        100,
+        99,
+        98,
+        95,
+        94,
+        93,
+        90,
+        89,
+        88,
+        86,
+        85,
+        84,
+        80,
+        74,
+        73,
+        72,
+        70,
+        67,
+        64,
+        63,
+        62,
+        61,
+        59,
+        57
+      ],
+      "prior_desk_asins": 100,
+      "result": "Both ASINs and exact model/configurations absent. Adjacent HexClad individual pans and Cuisinart 11-piece set disclosed in content-gap notes. Morning Lodge candidate excluded."
+    },
+    "scoring_weights": {
+      "demand": 0.25,
+      "audience_fit": 0.25,
+      "purchase_intent": 0.2,
+      "content_gap": 0.15,
+      "affiliate_editorial_suitability": 0.15
+    },
+    "evidence_limits": "Third-party rank observations are not unit sales, sales estimates, conversion or authorized Amazon offer data. Publisher collection permissions were not independently audited. No ratings, review text, prices, competitor prose or imagery retained. Unknown exact-ASIN testing and offer facts remain null. Manufacturer facts are distinguished from secondary Amazon identity bridges.",
+    "publication": "Research drafts only. Preserve live catalog, approved SiteStripe ledger, main branch and social channels."
+  },
+  "candidates": [
+    {
+      "status": "needs_amazon_verification",
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "name": "HexClad 6pc Hybrid Nonstick Frying Pans Set with Lids, 8, 10 & 12 Inch Pans",
+      "asin": "B09ZBF3856",
+      "model": "HEX6PCPAN (secondary-source association)",
+      "variant": "Three fry pans, nominal 8, 10 and 12 inches, each with lid; coating generation unverified for current Amazon offer.",
+      "category": "Cookware / Fry pan sets",
+      "keyword": "HexClad 6 piece fry pan set contents and sizes",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "published": "2026-12-01",
+          "updated": "2026-12-01",
+          "accessed": "2026-12-01",
+          "access_method": "Search-indexed public evidence only; direct-page access rules not established, so no direct page fetch or outbound link followed.",
+          "evidence": "Dec 1 UTC Cookware observation places B09ZBF3856 at 14, down from 8 on Nov 30, with seven consecutive observations in the publisher's seven-day window. These are third-party list positions, not authorized current Amazon data or unit sales."
+        },
+        {
+          "publisher": "HexClad",
+          "url": "https://hexclad.com/products/6pc-hexclad-set-w-lids?variant=13193726034038",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_method": "Search-indexed public evidence only; direct-page access rules not established, so no direct page fetch or outbound link followed.",
+          "evidence": "Manufacturer identifies three fry pans with matching lids in nominal 8, 10 and 12-inch sizes. Current indexed manufacturer page describes TerraBond ceramic coating. This does not confirm the generation offered under the Amazon ASIN. Manufacturer family guidance differentiates pan and glass-lid heat limits; confirm exact-generation manual before using any numeric limit."
+        },
+        {
+          "publisher": "Device.report",
+          "url": "https://device.report/hexclad/hex6pcpan",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_method": "Search-indexed public evidence only; direct-page access rules not established, so no direct page fetch or outbound link followed.",
+          "evidence": "Secondary identity record associates HEX6PCPAN and B09ZBF3856 with three fry pans and glass lids. It is not an authorized Amazon listing verification, certification of performance or current offer."
+        },
+        {
+          "publisher": "Food & Wine",
+          "url": "https://www.foodandwine.com/amazon-prime-day-member-deals-october-2026-last-chance-12112930",
+          "published": "2026-10-07",
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_method": "Search-indexed public evidence only; direct-page access rules not established, so no direct page fetch or outbound link followed.",
+          "evidence": "Dated editorial roundup includes the six-piece fry-pan/lid configuration. Inclusion is editorial attention only; exact ASIN and coating generation testing are not established. No historical offer, performance verdict or quantity-sold statement is adopted."
+        },
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/weekly/",
+          "published": "2026-12-01",
+          "updated": "2026-12-01",
+          "accessed": "2026-12-01",
+          "access_method": "Search-indexed public evidence only; direct-page access rules not established, so no direct page fetch or outbound link followed.",
+          "evidence": "Publisher compares rank 75 on Nov 24 with 14 on Dec 1, a 61-place improvement. This weekly change coexists with the latest daily decline; it does not imply continuously rising demand or a sales quantity."
+        },
+        {
+          "publisher": "FrostFire Deals",
+          "url": "https://frostfiredeals.com/deal/amazon-hexclad-6pc-hybrid-nonstick-frying-pans-set-with-lids-8-10-12-pans-stay-c/",
+          "published": "2026-11-29",
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_method": "Search-indexed public evidence only; direct-page access rules not established, so no direct page fetch or outbound link followed.",
+          "evidence": "Indexed public product link explicitly exposes https://www.amazon.com/dp/B09ZBF3856. Link identity only; no Special Link clicked and no seller, price, availability or generation adopted."
+        }
+      ],
+      "purpose": "A size range of covered frying pans for households considering several skillet sizes in one purchase.",
+      "audience_fit": "Home cooks comparing a coordinated pan set with buying only the size they need. Existing KFF HexClad 10-inch pan and 5.5-quart saute draft are adjacent content; this candidate's distinct angle is set contents, overlap and cabinet planning.",
+      "buying_objections": [
+        "Six pieces means three pans plus three lids, not six pans.",
+        "Existing cookware may duplicate one or more of the included sizes.",
+        "Coating generation and exact pan/lid care or heat limits must match the offered units.",
+        "Storage and comfortable handling matter; no durability, health or comparative performance promise is supported by this research."
+      ],
+      "score": {
+        "scale": "0–5 comparative research heuristic; not a sales or conversion forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 4.3,
+          "audience_fit": 4.2,
+          "purchase_intent": 4.2,
+          "content_gap": 3,
+          "affiliate_editorial_suitability": 3.2
+        },
+        "weighted_total": 3.9,
+        "rationale": "Exact-ASIN recent ranks and dated set-level editorial inclusion support research priority. High set-comparison intent is moderated by overlapping single-pan content and unresolved coating generation."
+      },
+      "micrositeUrl": "https://cookware-sets-busy-families.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "HexClad 6 Piece Fry Pan Set: Count the Pans Before You Choose",
+        "description": "Comparing a fry pan set? Start with the sizes you already use, count pans and lids separately, and plan cabinet space before adding more cookware. Save this set-versus-single-pan checklist. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/hexclad-6-piece-fry-pan-set-with-lids/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Cookware Sets & Kitchen Buying Guides",
+        "image_brief": "Original 1000 x 1500 illustration of three generic unbranded fry-pan silhouettes and three separate lid silhouettes beside blank cabinet-planning cards. Clearly label 'Similar item shown'. Do not reproduce HexClad's surface pattern, competitor layouts or Amazon imagery. Retain creator/license documentation covering commercial site, Pin and video reuse; final asset and rights review pending.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute planning video: Six Pieces, Three Pans—Do You Need the Whole Set? Count the contents, compare the nominal sizes with cookware already owned, plan storage and explain why exact coating generation and lid-specific instructions matter before purchase.",
+      "publication_holds": [
+        "Authorized Amazon confirmation of ASIN, HEX6PCPAN, exact coating generation, size configuration, current seller and offer",
+        "Exact-generation care/manual and separate lid limits before numerical technical claims",
+        "Matching pick destination must exist and pass review",
+        "Original/licensed media with retained commercial reuse rights must be produced and cleared"
+      ]
+    },
+    {
+      "status": "needs_amazon_verification",
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "name": "Cuisinart Chef's Classic 7-Piece Stainless Steel Cookware Set, 77-7P1",
+      "asin": "B00008CM67",
+      "model": "77-7P1",
+      "variant": "Seven-piece stainless set: 1.5-quart saucepan/lid, 3-quart saucepan/lid, 8-quart stockpot/lid, 10-inch skillet; manufacturer configuration, Amazon offer unverified.",
+      "category": "Cookware / Stainless steel cookware sets",
+      "keyword": "Cuisinart 77-7P1 7 piece cookware set contents",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "published": "2026-12-01",
+          "updated": "2026-12-01",
+          "accessed": "2026-12-01",
+          "access_method": "Search-indexed public evidence only; direct-page access rules not established, so no direct page fetch or outbound link followed.",
+          "evidence": "Dec 1 UTC Cookware observation places B00008CM67 at 82 versus 78 in the preceding daily snapshot, with four consecutive observations. This is a dated third-party list rank, not sales; presence since Nov 24 baseline is not established."
+        },
+        {
+          "publisher": "Cuisinart",
+          "url": "https://www.cuisinart.com/chefs-classic-stainless-7-piece-set/77-7P1.html",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_method": "Search-indexed public evidence only; direct-page access rules not established, so no direct page fetch or outbound link followed.",
+          "evidence": "Manufacturer identifies 77-7P1 and lists two saucepans with lids (1.5 and 3 quart), an 8-quart stockpot with lid and a 10-inch skillet. It describes an encapsulated aluminum base and induction compatibility. This is not the MultiClad Pro line or the 11-piece Chef's Classic set."
+        },
+        {
+          "publisher": "PriceHistory.app",
+          "url": "https://pricehistory.app/p/cuisinart-7-piece-cookware-set-chefs-classic-wkBY1Jyp",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_method": "Search-indexed public evidence only; direct-page access rules not established, so no direct page fetch or outbound link followed.",
+          "evidence": "Secondary product record associates B00008CM67 with model 77-7P1 and the manufacturer-matching seven-piece configuration. No recorded price, rating, dimension or seller is imported."
+        },
+        {
+          "publisher": "Food & Wine",
+          "url": "https://www.foodandwine.com/private-chef-kitchen-supplies-recommendations-amazon-11937512",
+          "published": "2026-03-31",
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_method": "Search-indexed public evidence only; direct-page access rules not established, so no direct page fetch or outbound link followed.",
+          "evidence": "Editorial roundup links a seven-piece Chef's Classic alternative but explicitly says the interviewed chef owns the eleven-piece set. Treat this as family-level editorial inclusion, not an ownership endorsement or test of the exact candidate."
+        },
+        {
+          "publisher": "Food & Wine",
+          "url": "https://www.foodandwine.com/amazon-weekend-deals-november-12251524",
+          "published": "2026-11-13",
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_method": "Search-indexed public evidence only; direct-page access rules not established, so no direct page fetch or outbound link followed.",
+          "evidence": "Dated roundup names Cuisinart's seven-piece Chef's Classic stainless set. Exact-ASIN test, current offer and quantitative demand are not established. This is a separate editorial-selection signal only."
+        }
+      ],
+      "purpose": "A starter collection of covered pots and one skillet for cooks replacing or organizing essential stovetop cookware.",
+      "audience_fit": "First-apartment cooks who want to map their usual recipes to four vessels before choosing a larger set. Complements a comparison with KFF's existing 11-piece Chef's Classic draft while avoiding a duplicate of that configuration.",
+      "buying_objections": [
+        "Seven pieces includes three lids; there are four cooking vessels.",
+        "The 8-quart stockpot may take more room than an occasional small-batch cook needs.",
+        "Stainless cooking requires different technique and cleanup expectations from a coated nonstick pan.",
+        "An encapsulated base is not evidence of fully clad sidewalls; no MultiClad claims should be transferred."
+      ],
+      "score": {
+        "scale": "0–5 comparative research heuristic; not a sales or conversion forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.4,
+          "audience_fit": 4.2,
+          "purchase_intent": 4.2,
+          "content_gap": 3.1,
+          "affiliate_editorial_suitability": 4
+        },
+        "weighted_total": 3.81,
+        "rationale": "Manufacturer configuration and secondary ASIN mapping are clear for research. Four observed ranking days and dated editorial inclusion support consideration, while adjacent 11-piece coverage and no exact-ASIN cooking test limit confidence."
+      },
+      "micrositeUrl": "https://cookware-sets-first-apartments.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Cuisinart 7 Piece Cookware Set: Four Pots and Pans, Three Lids",
+        "description": "Building a first kitchen? Map your everyday recipes to two saucepans, a stockpot and a skillet before choosing a cookware set. Check storage space and count lids separately. Save this starter-kitchen checklist. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/cuisinart-chefs-classic-7-piece-77-7p1/",
+        "destination_status": "pending_matching_site_page",
+        "board": "First Apartment Kitchen Essentials",
+        "image_brief": "Create an original 1000 x 1500 illustration of two generic saucepans, one covered stockpot and one skillet, with the three lids counted separately. Use unbranded shapes and blank recipe cards. Label 'Similar item shown'. No competitor or Amazon photos or manufacturer design reproduction. Retain creator/license documentation for commercial site, Pin and video reuse; asset and rights clearance pending.",
+        "status": "draft_only"
+      },
+      "angle": "A four-vessel recipe map: show how to count the cookware separately from lids and compare the seven-piece configuration with a larger set without implying either is universally better.",
+      "publication_holds": [
+        "Authorized Amazon confirmation of B00008CM67, 77-7P1, exact seven-piece package and current US seller/offer",
+        "Matching pick destination must exist and pass review",
+        "Original/licensed media with retained commercial reuse rights must be produced and cleared"
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B09ZBF3856",
+    "title": "Six Pieces, Three Pans—Do You Need the Whole Set?",
+    "duration_seconds": 180,
+    "status": "production_brief_only",
+    "creative_approach": "Original planning-led footage or realistic illustrations with minimal text. Any generic cookware is labeled 'Similar item shown'. No unperformed cooking test, invented measurement, personal endorsement, health benefit or coating claim.",
+    "timeline": [
+      {
+        "seconds": "0-20",
+        "scene": "Hook: arrange three generic pan silhouettes and three lid silhouettes. Explain that piece count and pan count answer different buying questions."
+      },
+      {
+        "seconds": "20-55",
+        "scene": "Map breakfast, a solo meal and a shared meal onto recipe-planning cards. Show nominal 8/10/12-inch set sizes as manufacturer-described, not measured usable cooking surfaces."
+      },
+      {
+        "seconds": "55-90",
+        "scene": "Inventory cookware already owned. Identify overlap with a single 10-inch pan or deeper saute pan. Do not imply a whole set is necessary."
+      },
+      {
+        "seconds": "90-125",
+        "scene": "Plan shelf, lid and handle clearance with generic props. No stackability guarantee or exact dimensions until confirmed."
+      },
+      {
+        "seconds": "125-155",
+        "scene": "Explain why matching the exact coating generation and separate pan/lid instructions matters. Do not give numerical heat limits or chemical safety claims until the authorized variant check passes."
+      },
+      {
+        "seconds": "155-177",
+        "scene": "Recap: count, compare, measure space and confirm the offered version. Display affiliate disclosure and direct viewers to the checked KFF pick page once available."
+      },
+      {
+        "seconds": "177-180",
+        "scene": "Three-second KFF end card; verify website and current social URLs during production."
+      }
+    ],
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "production_holds": "No media produced or cleared. Use original/licensed footage, images and audio with retained commercial reuse rights. Exact offer, generation and destination checks required before publication."
+  }
+}
