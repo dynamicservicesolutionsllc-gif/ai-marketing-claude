@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-01",
+  "batch": "morning",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft_only",
+  "methodology": {
+    "access": "Search-indexed individual public evidence only because direct-page access rules were not established. No Amazon scraping, listing requests, Special Link clicks, paid access, purchase or Creators API connection used.",
+    "dedup": {
+      "main_files": [
+        "site/products.json",
+        "site/imports/sitestripe.json"
+      ],
+      "draft_files": [
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "main_missing_paths": [
+        "site/imports/competitor-candidates.json",
+        "site/imports/pinterest-research-batch-50.json"
+      ],
+      "open_prs": [
+        134,
+        133,
+        132,
+        131,
+        130,
+        129,
+        128,
+        127,
+        126,
+        125,
+        124,
+        123,
+        122,
+        121,
+        120,
+        119,
+        118,
+        117,
+        116,
+        115,
+        114,
+        113,
+        112,
+        111,
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        104,
+        103,
+        102,
+        101,
+        100,
+        99,
+        98,
+        95,
+        94,
+        93,
+        90,
+        89,
+        88,
+        86,
+        85,
+        84,
+        80,
+        74,
+        73,
+        72,
+        70,
+        67,
+        64,
+        63,
+        62,
+        61,
+        59,
+        57
+      ],
+      "prior_desk_asins": 99,
+      "result": "No ASIN, EC7D34 model or 7.5-quart Lodge enamel candidate duplicate. Adjacent Lodge 5-quart bare-iron product and Mueller 6-quart enamel draft are disclosed in content-gap rationale."
+    },
+    "scoring_weights": {
+      "demand": 0.25,
+      "audience_fit": 0.25,
+      "purchase_intent": 0.2,
+      "content_gap": 0.15,
+      "affiliate_editorial_suitability": 0.15
+    },
+    "evidence_limits": "Ranks are dated publisher observations, not sales. Specs are separated from secondary identity. Missing data remain null/unknown. No ratings, reviews, prices or competitor copy/images imported.",
+    "publication": "Research drafts only; no live catalog or approved SiteStripe edits and no social posting."
+  },
+  "candidates": [
+    {
+      "name": "Lodge Essential Enamel Cast Iron Dutch Oven, 7.5 Quart, Storm Blue",
+      "asin": "B096KZG5YN",
+      "model": "EC7D34 (secondary-source association; needs authorized Amazon confirmation)",
+      "variant": "7.5 Quart / Storm Blue (secondary-source supported)",
+      "pack_count": "One Dutch oven with lid indicated; exact package contents and extras unverified.",
+      "category": "Cookware / Dutch ovens",
+      "keyword": "7.5 quart enameled Dutch oven for batch cooking",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "published": "2026-12-01",
+          "updated": "2026-12-01",
+          "accessed": "2026-12-01",
+          "access_method": "Search-indexed public snapshot only; no direct fetch, export or Amazon navigation.",
+          "evidence": "Publisher's Dec 1 UTC Cookware snapshot places B096KZG5YN at 80, up two positions from the preceding daily snapshot (82 on Nov 30), with three consecutive observations in its seven-day window. These are third-party observed list positions, not Amazon-authorized current offer data or sales volumes. Publisher's collection permissions were not independently audited."
+        },
+        {
+          "publisher": "Lodge Cast Iron",
+          "url": "https://www.lodgecastiron.com/products/7-5-quart-enamel-dutch-oven",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_method": "Search-indexed manufacturer page only; update date unknown.",
+          "evidence": "Manufacturer confirms a 7.5-quart enameled Dutch oven family with lid. Indexed default is Red EC7D43, not Storm Blue EC7D34. Family care includes hand washing and avoiding metal utensils and open-fire use. Do not transfer default dimensions, weight, heat limit or package extras to the candidate without exact-variant confirmation."
+        },
+        {
+          "publisher": "Pickoryx",
+          "url": "https://pickoryx.com/deals/lodge-essential-enamel-cast-iron-dutch-oven-7-5-quart-storm-B096KZG5YN",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_method": "Search-indexed affiliate product record only; no outbound affiliate link followed.",
+          "evidence": "Secondary record associates ASIN B096KZG5YN with EC7D34, Storm Blue, 7.5 quart and UPC 075536450414. Its dated offer observation is Nov 21, 2026; no offer, availability or seller information is adopted as current. Model/color bridge is provisional until an authorized Amazon identity check."
+        },
+        {
+          "publisher": "Skillet & Stove",
+          "url": "https://skilletandstove.com/dutch-ovens/lodge-vs-tramontina-dutch-oven",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_method": "Search-indexed editorial comparison only; page update date unknown; spec access date explicitly Sept 11, 2026.",
+          "evidence": "Editorial comparison includes the Lodge 7.5-quart family and links Storm Blue EC7D34. It distinguishes the manufacturer's default EC7D43 from the retail variant and flags conflicting listed weights. This supports a capacity-versus-handling comparison angle, not an exact-ASIN cooking-performance or sales claim."
+        },
+        {
+          "publisher": "Prudent Reviews",
+          "url": "https://prudentreviews.com/lodge-dutch-oven-review/",
+          "published": null,
+          "updated": "2026-04-29",
+          "accessed": "2026-12-01",
+          "access_method": "Search-indexed editorial test report only.",
+          "evidence": "Andrew Palermo's updated review reports long-term experience with a Lodge Dutch oven. This is family-level editorial context only; the indexed evidence does not establish a test of B096KZG5YN or the 7.5-quart Storm Blue variant. No measurements or performance verdicts are transferred."
+        }
+      ],
+      "purpose": "A large covered stovetop-and-oven pot candidate for planned batches of soups, braises and family meals.",
+      "audience_fit": "Busy families and home cooks planning larger recipes who have room to store and comfortably handle heavy cookware. Capacity is the distinguishing research angle versus KFF's existing 5-quart bare-iron Lodge Double Dutch oven and 6-quart Mueller draft.",
+      "buying_objections": [
+        "Empty and filled handling weight; exact Storm Blue figure is unresolved.",
+        "Handle clearance, oven fit, storage space and usable base area need exact-model confirmation.",
+        "Enamel care and a separate lid differ from the existing bare-iron skillet-lid product; avoid presenting them as interchangeable.",
+        "A smaller household may prefer a smaller pot; volume alone does not establish suitable portion count."
+      ],
+      "score": {
+        "scale": "0 to 5, heuristic comparison; not expected conversion or sales",
+        "factors": {
+          "demand": 3.4,
+          "audience_fit": 4.4,
+          "purchase_intent": 4.2,
+          "content_gap": 3.6,
+          "affiliate_editorial_suitability": 3.5
+        },
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "weighted_total": 3.86,
+        "rationale": "Recent exact-ASIN rank observation and editorial family coverage support a research draft. Strong capacity-focused intent and family fit are moderated by only three consecutive rank observations, adjacent existing Dutch-oven content, uncertain exact-model testing and unconfirmed manufacturer-to-Amazon variant mapping."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "unknowns": [
+        "Exact manufacturer Storm Blue specification sheet and ASIN/model bridge",
+        "Current US seller, availability, condition, offer and package contents",
+        "Which weight and dimensions apply to EC7D34",
+        "Exact-ASIN independent cooking tests and sales volume"
+      ],
+      "pinterest": {
+        "title": "7.5 Quart Dutch Oven: Plan the Batch, Check the Lift",
+        "description": "Planning soup or a weekend braise? Compare recipe volume, storage space and comfortable handling before choosing a larger Dutch oven. Save this kitchen planning checklist. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/lodge-essential-enamel-dutch-oven-7-5-quart-storm-blue/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Kitchen Cookware & Batch Cooking",
+        "image_brief": "Create an original 1000 x 1500 illustration of a generic covered blue pot, measuring tape, oven mitts and blank meal-planning cards. Clearly label 'Similar item shown'. Avoid Lodge logos, exact trade dress, competitor layouts and all Amazon or competitor imagery. Preserve creator ownership/license documentation for site, Pin and video; final image suitability and rights review pending.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute buyer planning video: More Capacity, More to Carry? Compare recipe volume, handle access, storage and comfortable lifting before choosing a 7.5-quart pot. No performance demonstration or exact measurements until the real variant and production assets are verified.",
+      "publication_holds": [
+        "Authorized Amazon confirmation of ASIN, EC7D34, Storm Blue, pack contents and current US seller/offer",
+        "Resolve variant-specific weight and dimensions before displaying numbers",
+        "Matching KFF pick page must exist and be checked before using the Pin destination",
+        "Create and review original/licensed media with documented reuse rights; no asset is cleared or published"
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B096KZG5YN",
+    "title": "More Capacity, More to Carry?",
+    "duration_seconds": 180,
+    "status": "production_brief_only",
+    "format": "Real footage or realistic original illustrative visuals, minimal text; any similar item clearly labeled. No unperformed test or purchase recommendation framed as personal experience.",
+    "timeline": [
+      {
+        "seconds": "0-20",
+        "scene": "Hook: show a meal-planning card beside a generic covered pot; ask whether a bigger pot fits both the recipe and the cook's routine."
+      },
+      {
+        "seconds": "20-55",
+        "scene": "Explain capacity planning with blank recipe cards and household needs. Avoid fixed serving counts."
+      },
+      {
+        "seconds": "55-90",
+        "scene": "Show an empty countertop planning zone, oven mitts and measuring tape. Outline handle, oven and storage checks; publish no candidate dimensions until resolved."
+      },
+      {
+        "seconds": "90-125",
+        "scene": "Discuss comfortable handling when food is added. Do not stage a lift as an exact-product demonstration or quote the conflicting weights."
+      },
+      {
+        "seconds": "125-155",
+        "scene": "Compare needs with an already-owned smaller pot: crowded meals versus everyday storage and handling. Do not assert faster cooking or superior results."
+      },
+      {
+        "seconds": "155-177",
+        "scene": "Recap buyer checklist and direct viewers to the reviewed KFF page only after its destination and authorized Amazon identity/offer checks pass. Include exact affiliate disclosure in narration/caption."
+      },
+      {
+        "seconds": "177-180",
+        "scene": "Three-second KFF end card; verify website and current social URLs at production time."
+      }
+    ],
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "rights": "Original footage or commissioned/licensed assets with retained commercial site, Pin and video reuse documentation; no production assets acquired or cleared in this research pass."
+  }
+}
