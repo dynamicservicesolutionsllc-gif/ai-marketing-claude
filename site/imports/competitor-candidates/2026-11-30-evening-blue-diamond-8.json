@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "created": "2026-11-30",
+  "batch": "2026-11-30 evening",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft",
+  "methodology": {
+    "access": "Public search-indexed evidence only; no individual pages inspected where access rules were unestablished. No Amazon scraping, automatic Special Link clicks, paid API/credits or purchases.",
+    "dedup": {
+      "main_files": [
+        "site/products.json",
+        "site/imports/sitestripe.json"
+      ],
+      "draft_files": [
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "note": "Research paths absent on main; actual PR 62/63 head versions read.",
+      "open_prs": [
+        133,
+        132,
+        131,
+        130,
+        129,
+        128,
+        127,
+        126,
+        125,
+        124,
+        123,
+        122,
+        121,
+        120,
+        119,
+        118,
+        117,
+        116,
+        115,
+        114,
+        113,
+        112,
+        111,
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        104,
+        103,
+        102,
+        101,
+        100,
+        99,
+        98,
+        95,
+        94,
+        93,
+        90,
+        89,
+        88,
+        86,
+        85,
+        84,
+        80,
+        74,
+        73,
+        72,
+        70,
+        67,
+        64,
+        63,
+        62,
+        61,
+        59,
+        57
+      ],
+      "prior_desk_asins": 98,
+      "result": "No ASIN, CC002319-001 model or Blue Diamond family match in catalog/imports, all 57 open PR snapshots/diffs or Desk priorAsins."
+    },
+    "scoring_weights": {
+      "demand": 0.25,
+      "audience_fit": 0.25,
+      "purchase_intent": 0.2,
+      "content_gap": 0.15,
+      "affiliate_editorial_suitability": 0.15
+    },
+    "evidence_limits": "Only dated third-party category ranks retained; publisher collection authorization not independently audited. Manufacturer facts and editorial family inclusion are separate from exact listing verification. Unknown dates, current seller/offer and exact-ASIN tests remain unknown. No prices, reviews, ratings, sales estimates, competitor descriptions, copied claims or imagery retained.",
+    "publication": "Research intake only, outside approved SiteStripe ledger and live catalog. No tagged links or final assets created. Product destination pending; related microsite is not product-page confirmation. No main, merge, deployment or social changes."
+  },
+  "candidates": [
+    {
+      "name": "Blue Diamond Classic 8\" Frypan",
+      "asin": "B08223PQFX",
+      "model": "CC002319-001 in secondary identity records",
+      "variant": {
+        "size": "8-inch nominal",
+        "color": "Blue",
+        "pack_count": "One frypan in secondary records; current Amazon selected package unverified",
+        "identity_support": "Manufacturer Classic 8-inch page matches product type/size; secondary Galleon and AisleGopher records associate B08223PQFX with CC002319-001 and UPC 885837018349. Manufacturer page did not expose the numeric model in retrieved indexed evidence, so exact current SKU/revision remains provisional.",
+        "compatibility_note": "Manufacturer Classic page excludes induction. Do not substitute Gold, HD or hybrid collections or adopt contradictory secondary induction fields."
+      },
+      "category": "Small frying pans",
+      "keyword": "Blue Diamond Classic 8 inch frypan cooktop fit",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "updated": "2026-11-30",
+          "published": null,
+          "accessed": "2026-11-30",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "November 30, 2026 US Cookware snapshot records B08223PQFX at #87, up two positions from #89 in the previous daily snapshot; seven consecutive observations indicated. Dated third-party rank, not units sold or guaranteed conversion."
+        },
+        {
+          "publisher": "Blue Diamond",
+          "url": "https://bluediamondshopping.com/products/blue-diamond-8-frypan",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-30",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Manufacturer identifies Classic 8-inch Frypan and excludes induction. It recommends hand washing while also listing dishwasher-safe care. Technical/marketing heat and durability figures are not adopted. Update date unknown; exact numeric model is not shown in retrieved evidence."
+        },
+        {
+          "publisher": "Galleon",
+          "url": "https://www.galleon.ph/product/blue-diamond-8-nonstick-frying-pan-skillet-diamond-infused-pfas-free-ceramic-dishwasher-oven-safe-stainless-steel-handle-durable-non-toxic-metal-utensil-safe-egg-omelet-pan-blue-B08223PQFX",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-30",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Public secondary product URL exposes B08223PQFX and indexed record identifies CC002319-001. Used only for provisional ASIN/model identity; no seller, price, availability, ratings or performance claims adopted."
+        },
+        {
+          "publisher": "AisleGopher",
+          "url": "https://aislegopher.com/p/blue-diamond-ceramic-nonstick-fry-panskillet-8-inch-frypan/36968",
+          "updated": null,
+          "published": null,
+          "accessed": "2026-11-30",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "Secondary identity table pairs B08223PQFX with CC002319-001 and UPC 885837018349. Price/offer timestamps are historical and are not used as current data. Page update date unknown."
+        },
+        {
+          "publisher": "Food & Wine",
+          "url": "https://www.foodandwine.com/ceramic-non-toxic-cookware-amazon-11910884",
+          "updated": null,
+          "published": "2026-02-24",
+          "accessed": "2026-11-30",
+          "access_method": "Public search-indexed information only; individual-page access rules not established",
+          "evidence": "February 24, 2026 editorial roundup includes a Blue Diamond 8-inch ceramic frying pan. Exact tested ASIN/model/revision unknown; health, chemical, durability, cooking and savings claims not retained."
+        }
+      ],
+      "purpose": "Provide a smaller skillet for modest meal portions and side dishes.",
+      "audience_fit": "Home cooks comparing a compact everyday pan with a larger skillet, particularly for kitchens where storage and burner fit matter. This is a small-pan planning topic, not a health or durability pitch.",
+      "buying_objections": [
+        "A nominal eight-inch diameter does not establish the flat cooking area or how much food will fit without crowding.",
+        "Manufacturer Classic guidance excludes induction; buyers should verify the exact collection and cooktop rather than assume every Blue Diamond pan works on induction.",
+        "A smaller skillet can require multiple batches for larger household meals.",
+        "Coating care and actual package instructions matter; no metal-utensil, lifetime or scratch-resistance promise is adopted.",
+        "Secondary heat limits and induction metadata conflict across records; exact model/manual confirmation is needed before detailed specifications."
+      ],
+      "score": {
+        "scale": "0–5",
+        "demand": 3.7,
+        "audience_fit": 4.1,
+        "purchase_intent": 4,
+        "content_gap": 3.7,
+        "affiliate_editorial_suitability": 3.7,
+        "weighted_total": 3.86,
+        "rationale": "Recent repeated category presence and manufacturer/secondary identity bridge support a research draft. Dated editorial inclusion is a family-level signal, not exact-ASIN testing. Audience, intent and content gap are comparative editorial judgments; no search-volume, sales or conversion forecast."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "pinterest": {
+        "title": "8 Inch Frypan: Match Pan Size to Your Everyday Meals",
+        "description": "Choosing a smaller skillet? Compare your usual portions, cooking surface, burner fit and storage space before adding another pan. Check the exact collection's cooktop compatibility, too. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/blue-diamond-classic-8-inch-frypan/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Cookware Buying Guides",
+        "image_brief": "Create an original 1000×1500 illustration of generic small and larger skillets beside portion-planning and burner-fit icons. Clearly label 'Similar item shown'. No copied Blue Diamond trade dress, competitor/Amazon imagery, heat/durability/health promises, prices or implied product test. Final commercial rights and asset review pending.",
+        "status": "draft"
+      },
+      "micrositeUrl": "https://cookware-sets-small-apartments.kitchenfindsfavorites.com/",
+      "microsite_fit": "Related existing cookware planning guide, not a matching single-frypan category or product page.",
+      "angle": "Small pan or larger skillet? A three-minute buyer comparison of everyday portions, nominal diameter versus usable cooking space, cooktop compatibility and storage before choosing a compact frypan.",
+      "publication_holds": [
+        "Authorized Amazon ASIN/title/model CC002319-001, blue Classic eight-inch single-pan variant, seller and current offer confirmation.",
+        "Exact package/manual verification for compatibility, heat limits, care and usable cooking dimensions; do not substitute other collections.",
+        "Original/licensed final media with documented commercial rights and matching site destination confirmation."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B08223PQFX",
+    "title": "Small Pan or Larger Skillet?",
+    "duration_seconds": 180,
+    "status": "production_plan_only",
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "timeline": [
+      {
+        "seconds": "0–20",
+        "brief": "Open with original generic small and large pan illustrations. Ask what the viewer cooks most often; show affiliate disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "brief": "Map typical meal portions to pan-size questions without claiming a fixed serving capacity or measured Blue Diamond results."
+      },
+      {
+        "seconds": "55–90",
+        "brief": "Explain nominal diameter versus usable cooking surface with an original diagram. Do not invent the candidate's flat base diameter."
+      },
+      {
+        "seconds": "90–125",
+        "brief": "Compare cooktop compatibility by exact collection. Attribute the Classic page's induction exclusion, while leaving current Amazon variant verification pending."
+      },
+      {
+        "seconds": "125–155",
+        "brief": "Illustrate handle, cabinet and washing-space planning. Avoid operating demonstrations or unsupported heat, durability and health claims."
+      },
+      {
+        "seconds": "155–177",
+        "brief": "Give a balanced fit recommendation: compact pans may suit small portions, while larger meals can need more surface area. Reference a KFF guide only after the destination exists."
+      },
+      {
+        "seconds": "177–180",
+        "brief": "Three-second KFF end card with website/social links verified during production."
+      }
+    ],
+    "assets": "Original generic illustrations/footage or commercially licensed stock with retained rights and attribution. Clearly label 'Similar item shown'. No copied product likeness, competitor/Amazon media or implied KFF testing."
+  }
+}
