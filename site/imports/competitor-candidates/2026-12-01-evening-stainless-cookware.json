@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-01",
+  "batch": "evening",
+  "marketplace": "US",
+  "candidate_count": 2,
+  "status": "research_draft_only",
+  "methodology": {
+    "access": "Selected search-indexed public manufacturer, retailer and editorial records. Direct-page rules not established, so no direct fetch or bulk crawl. No Amazon scraping/listing request, Special Link click, paid access, purchase or Creators API connection used.",
+    "dedup": {
+      "main_files": [
+        "site/products.json",
+        "site/imports/sitestripe.json"
+      ],
+      "main_missing_paths": [
+        "site/imports/competitor-candidates.json",
+        "site/imports/pinterest-research-batch-50.json"
+      ],
+      "draft_files": [
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "open_prs": [
+        136,
+        135,
+        134,
+        133,
+        132,
+        131,
+        130,
+        129,
+        128,
+        127,
+        126,
+        125,
+        124,
+        123,
+        122,
+        121,
+        120,
+        119,
+        118,
+        117,
+        116,
+        115,
+        114,
+        113,
+        112,
+        111,
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        104,
+        103,
+        102,
+        101,
+        100,
+        99,
+        98,
+        95,
+        94,
+        93,
+        90,
+        89,
+        88,
+        86,
+        85,
+        84,
+        80,
+        74,
+        73,
+        72,
+        70,
+        67,
+        64,
+        63,
+        62,
+        61,
+        59,
+        57
+      ],
+      "prior_desk_asins": 102,
+      "result": "Both ASINs, exact models and configurations absent. Prior Lodge, HexClad and Cuisinart batches excluded. Adjacent stainless-set coverage reflected in content-gap scores."
+    },
+    "scoring_weights": {
+      "demand": 0.25,
+      "audience_fit": 0.25,
+      "purchase_intent": 0.2,
+      "content_gap": 0.15,
+      "affiliate_editorial_suitability": 0.15
+    },
+    "evidence_limits": "Dated third-party ranks are not unit sales, sales estimates, continuous growth or current Amazon offers. Manufacturer family specs and provisional secondary identity are separate. Unknown exact-ASIN independent tests, current seller and current offer remain unverified. No ratings, review text, prices, competitor prose or images imported.",
+    "publication": "Draft intake only. Main, live catalog, approved SiteStripe ledger and social accounts unchanged."
+  },
+  "candidates": [
+    {
+      "status": "needs_amazon_verification",
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "name": "Calphalon Classic Stainless Steel Cookware Set, 10-Piece",
+      "asin": "B00HQWONBW",
+      "model": "2095338; secondary records also associate part number 1891242. Manufacturer-to-current-ASIN mapping pending.",
+      "variant": "Classic stainless steel, ten-piece set (six vessels and four lids indicated by secondary retailer configuration); not Classic nonstick or newer Turbo Temp line.",
+      "category": "Cookware / Stainless steel cookware sets",
+      "keyword": "Calphalon Classic 10 piece stainless cookware set buyer guide",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "published": "2026-12-01",
+          "updated": "2026-12-01",
+          "accessed": "2026-12-01",
+          "access_timezone": "America/New_York",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound product link was followed.",
+          "evidence": "Dec 1 UTC Cookware snapshot places B00HQWONBW at 70, down from 65 on Nov 30, with four consecutive daily observations in its seven-day window. Historical third-party list positions are not sales volume or current authorized Amazon data. Publisher collection permissions were not independently audited."
+        },
+        {
+          "publisher": "Calphalon",
+          "url": "https://www.calphalon.com/supportShow?cfid=cookware-use-and-care",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_timezone": "America/New_York",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound product link was followed.",
+          "evidence": "Manufacturer's Classic stainless section identifies impact-bonded aluminum bases, measuring marks, pour spouts and straining covers, and recommends hand washing. This establishes family guidance, not exact package/ASIN verification. Keep Classic nonstick and no-boil-over sections separate. Do not transfer newer tri-ply/Turbo Temp claims."
+        },
+        {
+          "publisher": "PriceHistory.app",
+          "url": "https://pricehistory.app/p/calphalon-classic-stainless-steel-cookware-set-10-p2HtSnQ2",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_timezone": "America/New_York",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound product link was followed.",
+          "evidence": "Secondary identity record associates B00HQWONBW with model 2095338, Classic ten-piece configuration. No historical price, rating, availability or seller adopted."
+        },
+        {
+          "publisher": "Food & Wine",
+          "url": "https://www.foodandwine.com/best-black-friday-tested-deals-2026-12217369",
+          "published": "2026-11-26",
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_timezone": "America/New_York",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound product link was followed.",
+          "evidence": "Nov 26 editorial roundup describes the Classic stainless ten-piece set as a previously evaluated starter choice and acknowledges handling and construction trade-offs. Exact ASIN and generation of tested units are not established by indexed evidence. No test measurements, verdict, review text or historical offer copied."
+        },
+        {
+          "publisher": "Macy's",
+          "url": "https://www.macys.com/shop/product/calphalon-classic-stainless-steel-10-pc.-cookware-set?id=1135904",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_timezone": "America/New_York",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound product link was followed.",
+          "evidence": "Retailer configuration lists 8/10-inch fry pans, covered 1.5/2.5-quart saucepans, covered 3-quart saute and covered 6-quart stockpot. This is a secondary contents check, not current Amazon confirmation. It differs from some low-quality indexed lists that incorrectly call the saute a third saucepan."
+        },
+        {
+          "publisher": "FrostFire Deals",
+          "url": "https://frostfiredeals.com/deal/amazon-calphalon-classic-stainless-steel-cookware-set-10-piece-impact-bonded-alu/",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_timezone": "America/New_York",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound product link was followed.",
+          "evidence": "Dated Nov 29 source observation explicitly exposes bare product link https://www.amazon.com/dp/B00HQWONBW. Only link identity used; historical seller, offer, prices and availability are not treated as current."
+        }
+      ],
+      "purpose": "A candidate collection of covered pots and frying/saute pans for home cooks organizing a complete stovetop workflow.",
+      "audience_fit": "First-apartment and replacement-set buyers who want to choose vessel shapes from their weekly menu. Distinct from the earlier Cuisinart seven-piece draft: a covered saute and two fry-pan sizes change the recipe-to-cabinet comparison.",
+      "buying_objections": [
+        "Ten pieces includes four lids rather than ten cooking vessels.",
+        "Impact-bonded base construction must not be described as fully clad sidewalls or newer Turbo Temp cookware.",
+        "Stainless cooking and cleaning need different expectations from coated nonstick.",
+        "Exact current package, model/part relationship, handles, care and warranty terms need confirmation; no universal lifetime-warranty promise."
+      ],
+      "score": {
+        "scale": "0 to 5, comparative research heuristic, not expected sales/conversion",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.5,
+          "audience_fit": 4.3,
+          "purchase_intent": 4.2,
+          "content_gap": 3.1,
+          "affiliate_editorial_suitability": 3.8
+        },
+        "weighted_total": 3.83,
+        "rationale": "Recent exact-ASIN rank evidence and dated editorial evaluation context support research intake. Four rank observations and overlapping stainless-set content limit demand/content-gap scores. Secondary identity and family guidance do not verify the offered generation."
+      },
+      "micrositeUrl": "https://cookware-sets-first-apartments.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Calphalon Classic Stainless Set: Match Each Pan to Your Weekly Menu",
+        "description": "Choosing a cookware set? List your usual meals, then decide which fry pans, covered saucepans and larger pots earn cabinet space. Save this menu-to-pan checklist before choosing a ten-piece set. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/calphalon-classic-stainless-steel-10-piece-set/",
+        "destination_status": "pending_matching_site_page",
+        "board": "First Apartment Kitchen Essentials",
+        "image_brief": "Create an original 1000 x 1500 illustration of generic stainless cookware silhouettes arranged beside blank weekly-meal cards and a cabinet shelf outline. Clearly label 'Similar item shown'. Avoid Calphalon logos, exact product design, competitor layouts and all Amazon/competitor imagery. Retain creator/license documentation for commercial site, Pin and video reuse; final suitability and rights review pending.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute planning video: Which Pan Earns Its Shelf Space? Map a normal week's meals to vessel shapes, separate pan needs from piece count, and explain the distinction between a bonded base and full sidewall cladding without claiming cooking superiority.",
+      "publication_holds": [
+        "Authorized Amazon ASIN/model/variant/package and current US seller/offer verification",
+        "Exact-model instructions and warranty terms before technical or warranty claims",
+        "Matching pick page existence and destination review",
+        "Original/licensed media production and commercial rights clearance"
+      ]
+    },
+    {
+      "status": "needs_amazon_verification",
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "name": "Tramontina Boston Tri-Ply Clad Stainless Steel 10-Pc Pots and Pans Set with Glass Lids",
+      "asin": "B096N2RCKC",
+      "model": "80116/1011DS in secondary records; related manufacturer ten-piece page is SKU 80116/054DS. Equivalence unresolved.",
+      "variant": "Boston-style stainless ten-piece set with glass lids; exact current package pending authorized verification.",
+      "category": "Cookware / Stainless steel cookware sets",
+      "keyword": "Tramontina Boston 10 piece glass lid cookware set comparison",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "published": "2026-12-01",
+          "updated": "2026-12-01",
+          "accessed": "2026-12-01",
+          "access_timezone": "America/New_York",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound product link was followed.",
+          "evidence": "Dec 1 UTC Cookware snapshot records B096N2RCKC at 50 versus 48 Nov 30, with four consecutive observations. A daily decline is not a measured sales change. No sales or trend-acceleration estimate used."
+        },
+        {
+          "publisher": "Tramontina B2B USA",
+          "url": "https://b2b.tramontina.com/products/tri-ply-clad-stainless-steel-10-pc-cookware-set",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_timezone": "America/New_York",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound product link was followed.",
+          "evidence": "Official manufacturer ten-piece glass-lid family page identifies SKU 80116/054DS and tri-ply clad construction. It does not establish equivalence to 80116/1011DS. Do not transfer dimensions, heat limits or package contents from this related SKU or the indexed 8/12/14-piece consumer variants."
+        },
+        {
+          "publisher": "Home Depot",
+          "url": "https://www.homedepot.com/p/questions/Tramontina-10-Piece-Tri-Ply-Clad-Stainless-Steel-Cookware-Set-with-Glass-Lids-80116-1011DS/324722162/1",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_timezone": "America/New_York",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound product link was followed.",
+          "evidence": "Retailer questions page identifies 80116/1011DS and separately discusses 80116/054DS versus Signature 80116/248DS. Treat as corroboration of related configurations only; no claim that the two Boston SKUs are identical."
+        },
+        {
+          "publisher": "PriceHistory.app",
+          "url": "https://pricehistory.app/p/tramontina-tri-ply-clad-stainless-steel-10-7ZEJiOyp",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_timezone": "America/New_York",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound product link was followed.",
+          "evidence": "Secondary public product record identifies B096N2RCKC as the Boston ten-piece stainless set. No price, rating or offer data imported."
+        },
+        {
+          "publisher": "Food & Wine",
+          "url": "https://www.foodandwine.com/best-amazon-black-friday-deals-2026-12217984",
+          "published": "2026-11-27",
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_timezone": "America/New_York",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound product link was followed.",
+          "evidence": "Nov 27 editorial roundup names the Boston ten-piece tri-ply stainless set. This supports recent editorial attention, not exact-ASIN independent testing. No performance or deal claims copied."
+        },
+        {
+          "publisher": "InstaGrid",
+          "url": "https://instagrid.me/products/tramontina-tri-ply-clad-stainless-steel-10-piece-cookware-se/223634761/",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-01",
+          "access_timezone": "America/New_York",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound product link was followed.",
+          "evidence": "Secondary product identity record associates B096N2RCKC, 80116/1011DS, UPC 016017151604, stainless finish and ten-piece size. This is provisional identity evidence, not an authorized Amazon listing or offer verification."
+        }
+      ],
+      "purpose": "A stainless cookware-set candidate for buyers comparing glass-lid clad cookware with bonded-base starter sets.",
+      "audience_fit": "Households considering a coordinated stainless collection and wanting to understand which exact set they are buying. Distinguish Boston glass-lid and Signature metal-lid families rather than importing specifications across similarly named sets.",
+      "buying_objections": [
+        "Manufacturer and secondary model identifiers differ; confirm exact package before recommending it.",
+        "Glass lids and metal lids are not interchangeable evidence for oven limits.",
+        "Piece count includes lids; actual vessel count and contents remain unresolved for the current offer.",
+        "Extra cookware can duplicate existing pieces and create storage/handling costs; no guaranteed performance gain from a larger set."
+      ],
+      "score": {
+        "scale": "0 to 5, comparative research heuristic, not expected sales/conversion",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.6,
+          "audience_fit": 4.3,
+          "purchase_intent": 4.2,
+          "content_gap": 3,
+          "affiliate_editorial_suitability": 3.5
+        },
+        "weighted_total": 3.79,
+        "rationale": "Recent rank and editorial inclusion support a research draft. Manufacturer family support is clear but SKU equivalence is unresolved; adjacent cookware-set coverage and unknown exact-ASIN tests reduce suitability/content-gap confidence."
+      },
+      "micrositeUrl": "https://cookware-sets-busy-families.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Tramontina Boston Cookware: Check the Glass-Lid Set Before You Choose",
+        "description": "Comparing stainless cookware sets? Check the model, lid material and actual vessel list before choosing a bundle. Save this checklist for sorting similar set names and planning cabinet space. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/tramontina-boston-tri-ply-10-piece-glass-lid-set/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Cookware Sets & Kitchen Buying Guides",
+        "image_brief": "Original 1000 x 1500 illustration of generic stainless pot silhouettes, one transparent lid silhouette and a blank model-comparison card. Label 'Similar item shown'. No copied Tramontina design, logos, competitor artwork or Amazon imagery. Retain creator/license records allowing commercial site, Pin and video reuse; final asset rights review pending.",
+        "status": "draft_only"
+      },
+      "angle": "A buyer comparison of Boston glass-lid versus other similarly named Tramontina collections: match the full model identifier before comparing vessel contents, construction or care.",
+      "publication_holds": [
+        "Resolve manufacturer 80116/054DS versus secondary 80116/1011DS mapping",
+        "Authorized Amazon ASIN/exact variant/package and current US seller/offer verification",
+        "Exact-model care, heat limits and dimensions before numerical claims",
+        "Matching pick destination and cleared original/licensed media"
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B00HQWONBW",
+    "title": "Which Pan Earns Its Shelf Space?",
+    "duration_seconds": 180,
+    "status": "production_brief_only",
+    "format": "Real footage or realistic original illustrative visuals; minimal text and clearly labeled similar cookware. No unperformed tests or implied ownership.",
+    "timeline": [
+      {
+        "seconds": "0-20",
+        "scene": "Hook: place blank weekly-menu cards beside generic cookware silhouettes. Ask which shapes match the meals actually cooked."
+      },
+      {
+        "seconds": "20-55",
+        "scene": "Sort a simple sauce, a skillet meal and a larger pot meal into vessel-shape categories. Treat this as planning, without claims of measured product performance."
+      },
+      {
+        "seconds": "55-90",
+        "scene": "Compare a shallow frying pan with a deeper covered saute using generic labeled silhouettes. Discuss space and recipe needs; do not claim a candidate-specific cooking advantage."
+      },
+      {
+        "seconds": "90-125",
+        "scene": "Use an original schematic to distinguish a bonded base from cladding extending through sidewalls. Identify the Classic family as bonded-base guidance; exact generation remains a publication check."
+      },
+      {
+        "seconds": "125-155",
+        "scene": "Plan lid storage and comfortable handling with empty generic props. No heat demonstration, unsupported dimensions or exact-product measurement."
+      },
+      {
+        "seconds": "155-177",
+        "scene": "Recap menu, vessel shape, storage and exact-model checks. Include affiliate disclosure and direct viewers to the KFF pick page only once its existence and authorized Amazon offer checks pass."
+      },
+      {
+        "seconds": "177-180",
+        "scene": "Three-second KFF end card; verify website and current social URLs at production time."
+      }
+    ],
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "rights": "Original/licensed image, footage and audio required with retained commercial reuse documentation. No finished video or asset is cleared by this brief."
+  }
+}
