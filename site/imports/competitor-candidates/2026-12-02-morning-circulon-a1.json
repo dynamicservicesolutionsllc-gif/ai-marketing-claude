@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-02",
+  "batch": "morning",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft_only",
+  "methodology": {
+    "access": "Selected search-indexed individual public records only. No direct fetch when rules were not established; no bulk crawl, Amazon listing request/scrape, Special Link click, purchase, paid credits or Creators API connection.",
+    "dedup": {
+      "main_files": [
+        "site/products.json",
+        "site/imports/sitestripe.json"
+      ],
+      "main_missing_paths": [
+        "site/imports/competitor-candidates.json",
+        "site/imports/pinterest-research-batch-50.json"
+      ],
+      "draft_files": [
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "open_prs": [
+        137,
+        136,
+        135,
+        134,
+        133,
+        132,
+        131,
+        130,
+        129,
+        128,
+        127,
+        126,
+        125,
+        124,
+        123,
+        122,
+        121,
+        120,
+        119,
+        118,
+        117,
+        116,
+        115,
+        114,
+        113,
+        112,
+        111,
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        104,
+        103,
+        102,
+        101,
+        100,
+        99,
+        98,
+        95,
+        94,
+        93,
+        90,
+        89,
+        88,
+        86,
+        85,
+        84,
+        80,
+        74,
+        73,
+        72,
+        70,
+        67,
+        64,
+        63,
+        62,
+        61,
+        59,
+        57
+      ],
+      "prior_desk_asins": 104,
+      "result": "ASIN, Circulon family and model 81839 absent; no prior batch repeated."
+    },
+    "scoring_weights": {
+      "demand": 0.25,
+      "audience_fit": 0.25,
+      "purchase_intent": 0.2,
+      "content_gap": 0.15,
+      "affiliate_editorial_suitability": 0.15
+    },
+    "evidence_limits": "Historical ranks, manufacturer specs/materials and editorial testing context are separated. Unknown offer, exact-ASIN test and sales fields remain null. No prices, ratings, reviews, competitor descriptions or images copied. Unverified lookalike support.thecirculon.shop result excluded.",
+    "publication": "Draft intake only; main, live catalog, approved SiteStripe and social channels unchanged."
+  },
+  "candidates": [
+    {
+      "name": "Circulon A1 Series with ScratchDefense Nonstick Induction Pots and Pans Cookware Set, 9-Piece, Graphite",
+      "asin": "B0C47JLG3S",
+      "model": "81839",
+      "variant": "9-Piece / Graphite; manufacturer SKU confirmed, Amazon current package/offer unverified.",
+      "category": "Cookware / Nonstick cookware sets",
+      "keyword": "Circulon A1 9 piece graphite cookware set buying guide",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/weekly/",
+          "published": "2026-12-02",
+          "updated": "2026-12-02",
+          "accessed": "2026-12-02",
+          "access_method": "Search-indexed public record only; no direct page request or outbound product link followed because direct-page access rules were not established.",
+          "evidence": "Dec 2 UTC weekly report places B0C47JLG3S at 94 in Cookware and marks it absent from the Nov 25 baseline. Absence is not a new launch or measured sales growth. Historical third-party rank, not authorized current Amazon data. Publisher collection permissions were not independently audited."
+        },
+        {
+          "publisher": "Circulon",
+          "url": "https://circulon.com/products/a1-series-9pc-nonstick-cookware-set",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-02",
+          "access_method": "Search-indexed public record only; no direct page request or outbound product link followed because direct-page access rules were not established.",
+          "evidence": "Manufacturer identifies nine-piece Graphite SKU 81839, aluminum body, silicone/stainless handles, glass lids and induction suitability. Indexed full contents were not independently confirmed; do not use the ten-piece page or conflicting editorial package list as exact contents. Do not repeat manufacturer's absolute scratch-proof or longevity claims."
+        },
+        {
+          "publisher": "Circulon product disclosure",
+          "url": "https://disclosures.circulon.com/products/81839",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-02",
+          "access_method": "Search-indexed public record only; no direct page request or outbound product link followed because direct-page access rules were not established.",
+          "evidence": "Manufacturer material disclosure for exact SKU 81839 identifies fluoropolymer coating constituents including PTFE and intentionally added PFAS. Conflicting secondary 'PTFE-free/PFAS-free' attributes are rejected. This material identification is not a health-risk or safety verdict."
+        },
+        {
+          "publisher": "BasketPrice",
+          "url": "https://www.basketprice.com/p/circulon-a1-series-induction-pots-and-pans-cookware-set-9",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-02",
+          "access_method": "Search-indexed public record only; no direct page request or outbound product link followed because direct-page access rules were not established.",
+          "evidence": "Secondary identity record associates B0C47JLG3S with Graphite nine-piece model 81839 and EAN 0051153818394. Its offer observation is dated Nov 9; no seller, price, availability, weight or dimensions adopted as current."
+        },
+        {
+          "publisher": "Good Housekeeping",
+          "url": "https://www.goodhousekeeping.com/what-to-buy/g71665522/best-cookware-set/",
+          "published": null,
+          "updated": "2026-11-23",
+          "accessed": "2026-12-02",
+          "access_method": "Search-indexed public record only; no direct page request or outbound product link followed because direct-page access rules were not established.",
+          "evidence": "Dated editorial testing roundup includes the Circulon A1 nine-piece set and describes testing over time. This is set-family test coverage, not proof of the exact Amazon ASIN or current offered units. Its indexed list indicates two saucepans, stockpot, saute and two fry pans with three lids. Exact package confirmation remains pending; no performance verdict, measurements or review prose copied."
+        },
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "published": "2026-12-01",
+          "updated": "2026-12-01",
+          "accessed": "2026-12-02",
+          "access_method": "Search-indexed public record only; no direct page request or outbound product link followed because direct-page access rules were not established.",
+          "evidence": "Search index still exposes Dec 1 snapshot at 76, versus 70 Nov 30, with three consecutive observations then. The Dec 2 weekly report now gives 94. Different dated snapshots indicate a worsening position, not a verified sales decline. Do not label Dec 1 row current."
+        }
+      ],
+      "purpose": "A coated cookware-set candidate for cooks considering a collection for routine stovetop meals and comparing nonstick maintenance with stainless alternatives.",
+      "audience_fit": "Busy households considering nonstick cookware who want to understand coating type, comfortable handling and which pieces are actually included. Distinct from existing uncoated stainless and hybrid-pan drafts; avoid presenting one material as universally better.",
+      "buying_objections": [
+        "Material preference: manufacturer discloses PTFE-based coating; unsuitable for a buyer specifically seeking PTFE-free cookware.",
+        "Manufacturer marketing is not evidence of unlimited scratch resistance or real-world lifetime.",
+        "Exact vessel sizes and lid count must be matched to SKU 81839/current Amazon package; similarly named nine- and ten-piece editorial lists differ.",
+        "Weight, handles, storage and cleaning preferences may matter more than piece count. Exact current unit weight and dimensions remain unknown."
+      ],
+      "score": {
+        "scale": "0 to 5 comparative research heuristic, not a sales forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.4,
+          "audience_fit": 4.3,
+          "purchase_intent": 4.2,
+          "content_gap": 3.2,
+          "affiliate_editorial_suitability": 3.8
+        },
+        "weighted_total": 3.82,
+        "rationale": "Recent exact-ASIN rank presence and Nov 23 set-family editorial testing support a research draft. Latest position worsens, so no momentum claim. Manufacturer SKU/material clarity supports fit, while crowded cookware coverage, uncertain contents and unverified current Amazon offer limit confidence."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "micrositeUrl": "https://cookware-sets-busy-families.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Circulon A1 9 Piece Cookware: Check the Coating and Contents",
+        "description": "Choosing nonstick cookware? Start with your coating preference, then check the exact set contents, handling and storage space. Save this checklist for comparing similar cookware bundles. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/circulon-a1-scratchdefense-9-piece-graphite-81839/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Cookware Sets & Kitchen Buying Guides",
+        "image_brief": "Original 1000 x 1500 illustration of generic dark cookware silhouettes beside three blank checklist cards for material, contents and storage. Label 'Similar item shown'. Do not reproduce Circulon's raised surface pattern, exact trade dress, logos, Amazon photos or competitor layouts. Retain creator/license documentation for commercial site, Pin and video reuse; final asset suitability and rights review pending.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute buyer guide: Read the Coating Label Before the Piece Count. Explain how to identify the exact model and material disclosure, plan handling/storage and compare bundles without adopting absolute durability or health claims.",
+      "publication_holds": [
+        "Authorized Amazon confirmation of ASIN B0C47JLG3S / model 81839, nine-piece Graphite variant, exact contents and current US seller/offer",
+        "Resolve package-list discrepancy and exact-model pan/lid instructions before technical claims",
+        "Matching pick destination must exist and pass review",
+        "Original/licensed media must be produced and cleared for commercial reuse"
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B0C47JLG3S",
+    "title": "Read the Coating Label Before the Piece Count",
+    "duration_seconds": 180,
+    "status": "production_brief_only",
+    "creative_approach": "Original planning footage or realistic original illustrations with minimal text. Generic cookware clearly labeled 'Similar item shown'. No implied hands-on test.",
+    "timeline": [
+      {
+        "seconds": "0-20",
+        "scene": "Hook: show a generic cookware silhouette and model-checklist card. Explain that similar names can refer to different packages."
+      },
+      {
+        "seconds": "20-55",
+        "scene": "Demonstrate a source-checking checklist with original graphics: model identifier, manufacturer material disclosure and offered variant. No copied webpage screenshots."
+      },
+      {
+        "seconds": "55-90",
+        "scene": "State that manufacturer SKU 81839 disclosure identifies a PTFE-based coating. Treat this as material identification, not a health or safety conclusion. Explain that the buyer's material preference comes first."
+      },
+      {
+        "seconds": "90-125",
+        "scene": "Use blank inventory cards to count vessels and lids only after exact contents are confirmed; compare what the household already owns."
+      },
+      {
+        "seconds": "125-155",
+        "scene": "Plan comfortable handling, storage and cleaning routine with empty generic props. Avoid exact measurements, heat demonstrations and durability promises."
+      },
+      {
+        "seconds": "155-177",
+        "scene": "Recap model, material, contents and space checks; include affiliate disclosure and route to the reviewed pick destination once it exists."
+      },
+      {
+        "seconds": "177-180",
+        "scene": "Three-second KFF end card; verify website and social URLs at production time."
+      }
+    ],
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "rights": "No finished media created. Original/licensed visuals, footage and audio with retained commercial site, Pin and video reuse rights required."
+  }
+}
