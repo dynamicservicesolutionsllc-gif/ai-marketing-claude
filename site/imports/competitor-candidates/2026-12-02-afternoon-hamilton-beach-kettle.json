@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-02",
+  "batch": "afternoon",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft_only",
+  "methodology": {
+    "access": "Selected search-indexed public manufacturer, model and editorial records only. No direct fetch when reading rules were not established; no bulk crawl, Amazon scrape/listing request, Special Link click, purchase, paid credits or Creators API connection.",
+    "dedup": {
+      "main_files": [
+        "site/products.json",
+        "site/imports/sitestripe.json"
+      ],
+      "main_missing_paths": [
+        "site/imports/competitor-candidates.json",
+        "site/imports/pinterest-research-batch-50.json"
+      ],
+      "draft_files": [
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "open_prs": [
+        138,
+        137,
+        136,
+        135,
+        134,
+        133,
+        132,
+        131,
+        130,
+        129,
+        128,
+        127,
+        126,
+        125,
+        124,
+        123,
+        122,
+        121,
+        120,
+        119,
+        118,
+        117,
+        116,
+        115,
+        114,
+        113,
+        112,
+        111,
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        104,
+        103,
+        102,
+        101,
+        100,
+        99,
+        98,
+        95,
+        94,
+        93,
+        90,
+        89,
+        88,
+        86,
+        85,
+        84,
+        80,
+        74,
+        73,
+        72,
+        70,
+        67,
+        64,
+        63,
+        62,
+        61,
+        59,
+        57
+      ],
+      "prior_desk_asins": 105,
+      "result": "ASIN B0F2NDN9SH and model40853 family absent. Existing hand mixer and GoodCook pan/rack excluded as duplicates; no earlier kettle variant repeated."
+    },
+    "scoring_weights": {
+      "demand": 0.25,
+      "audience_fit": 0.25,
+      "purchase_intent": 0.2,
+      "content_gap": 0.15,
+      "affiliate_editorial_suitability": 0.15
+    },
+    "evidence_limits": "Ranks are dated third-party observations, not sales/current offers. Manufacturer specifications are separated from secondary identity and editorial desk research. Unknown exact-ASIN physical testing, current seller, offer and unit sales remain null. No prices, ratings, review text, competitor descriptions/images or marketing claims adopted.",
+    "publication": "Draft intake only; no main/live catalog, approved SiteStripe or social publication."
+  },
+  "candidates": [
+    {
+      "name": "Hamilton Beach Easy-View Glass Kettle, 1.8 Liter, 40853C",
+      "asin": "B0F2NDN9SH",
+      "model": "40853C",
+      "variant": "1.8-liter Easy-View clear glass electric kettle with serving base; manufacturer model supported, Amazon offer/package unverified.",
+      "category": "Small appliances / Electric kettles",
+      "keyword": "Hamilton Beach 40853C glass kettle boil only buying guide",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289742-coffee-tea-and-espresso-appliances/",
+          "published": "2026-12-02",
+          "updated": "2026-12-02",
+          "accessed": "2026-12-02",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound listing/affiliate link was followed.",
+          "evidence": "Dec 2 UTC Coffee, Tea & Espresso Appliances snapshot records B0F2NDN9SH at 38, versus 35 in the preceding daily snapshot, with seven consecutive observations in its seven-day window. Third-party observed rank is not unit sales, sales acceleration or an authorized current Amazon offer. Publisher collection permissions were not independently audited."
+        },
+        {
+          "publisher": "Hamilton Beach",
+          "url": "https://hamiltonbeach.com/easy-view-glass-kettle-40853c",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-02",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound listing/affiliate link was followed.",
+          "evidence": "Manufacturer identifies 40853C as Easy-View Glass Kettle, 1.8-liter maximum and 1500 watts, with lift-out lid, simple on/off operation and removable serving jug/base arrangement. Stated rapid-boil marketing is qualified by a 0.5-liter fill; no speed, relative-safety or full-water-path material claim adopted."
+        },
+        {
+          "publisher": "Device.report",
+          "url": "https://device.report/hamilton-beach/40853c",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-02",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound listing/affiliate link was followed.",
+          "evidence": "Secondary model identity record associates Hamilton Beach 40853C with B0F2NDN9SH. This is a provisional ASIN/model bridge rather than authorized Amazon variant, seller or offer verification."
+        },
+        {
+          "publisher": "CountertopCheck",
+          "url": "https://countertopcheck.com/comparisons/which-electric-kettles-have-no-plastic-touching-the-water/",
+          "published": "2026-11-28",
+          "updated": null,
+          "accessed": "2026-12-02",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound listing/affiliate link was followed.",
+          "evidence": "Dated editorial comparison includes ASIN B0F2NDN9SH / model 40853C and explicitly describes desk research rather than physical tests. Original KFF objection derived from the comparison: a material preference requires an exact parts check; glass walls or BPA-free wording alone do not establish a completely plastic-free water path. No source ranking, description, offer or performance claim copied."
+        },
+        {
+          "publisher": "KettleScout",
+          "url": "https://kettlescout.com/reviews/hamilton-beach-40853c/",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-02",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound listing/affiliate link was followed.",
+          "evidence": "Assessment labels sources checked Oct 22, 2026 and considers the exact 40853C as a simple boiling kettle. It is research context, not an independently dated physical test or current offer. Direct exact-model manual confirmation remains pending before using minimum-fill, heat, cleaning or timing instructions."
+        }
+      ],
+      "purpose": "A straightforward electric water-boiling appliance candidate for tea, French press preparation and household hot-water routines.",
+      "audience_fit": "Home cooks wanting visible filling access and a removable lid, who prefer a simple boiling cycle over a temperature-programming workflow. Distinct from existing Soho and infuser kettle drafts; compare the control routine before choosing.",
+      "buying_objections": [
+        "Buyers needing a selectable brewing temperature or keep-warm function should confirm those requirements rather than assuming blue illumination is a temperature display.",
+        "A 1.8-liter maximum does not establish suitability for very small fill volumes; confirm minimum fill in the exact current manual.",
+        "Check handling, storage and material preferences; glass-body visibility is not proof of a fully plastic-free water path.",
+        "Manufacturer boil-time marketing applies to a stated partial fill, not every full jug or household condition."
+      ],
+      "score": {
+        "scale": "0 to 5 comparative research heuristic; not expected sales or conversion",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.5,
+          "audience_fit": 4.3,
+          "purchase_intent": 4.2,
+          "content_gap": 3.2,
+          "affiliate_editorial_suitability": 3.7
+        },
+        "weighted_total": 3.83,
+        "rationale": "Seven-day exact-ASIN rank presence and manufacturer model clarity support draft review. Latest daily rank declines. Relevant boiling-versus-temperature-control intent is moderated by adjacent kettle content, desk-research-only editorial coverage and no confirmed exact-ASIN physical test/current offer."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "pinterest": {
+        "title": "Hamilton Beach Glass Kettle: Boil-Only or Temperature Control?",
+        "description": "Choosing a glass electric kettle? Compare filling access, the control routine and the amount of water you usually heat. Save this checklist before deciding between simple boiling and temperature settings. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/hamilton-beach-easy-view-glass-kettle-40853c/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Coffee & Tea Station Ideas",
+        "image_brief": "Create an original 1000 x 1500 illustration of a generic glass kettle silhouette beside a removable-lid outline, tea cup and two blank control-checklist cards. Label 'Similar item shown'. Avoid Hamilton Beach logos, exact trade dress, competitor layouts and Amazon/competitor photos. Retain creator/license documentation for commercial site, Pin and video reuse; final asset suitability and rights review pending.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute buyer planning video: Do You Need Boiling Water or a Temperature Setting? Compare simple switch operation with the requirements of the viewer's beverage routine, filling access, minimum-fill checks and storage. No timed boil, taste or safety demonstration.",
+      "publication_holds": [
+        "Authorized Amazon ASIN/model/1.8-liter variant, exact package and current US seller/offer verification",
+        "Read exact-model current manual before using minimum-fill, cleaning, heat or operating claims",
+        "Matching pick page must exist and destination be reviewed",
+        "Original/licensed media must be produced and commercial reuse rights cleared"
+      ],
+      "micrositeUrl": "https://electric-kettles-first-apartments.kitchenfindsfavorites.com/"
+    }
+  ],
+  "strongest_video": {
+    "asin": "B0F2NDN9SH",
+    "title": "Do You Need Boiling Water or a Temperature Setting?",
+    "duration_seconds": 180,
+    "status": "production_brief_only",
+    "approach": "Original footage or realistic original illustrations with minimal text. Generic kettle clearly labeled 'Similar item shown'. No implied ownership or hands-on test.",
+    "timeline": [
+      {
+        "seconds": "0-20",
+        "scene": "Hook: arrange a tea cup, French press silhouette and a blank appliance-needs checklist; ask what control routine the viewer actually wants."
+      },
+      {
+        "seconds": "20-55",
+        "scene": "Explain simple boiling versus a selected-temperature workflow using original icons. Do not promise any beverage tastes better."
+      },
+      {
+        "seconds": "55-90",
+        "scene": "Show a generic removable-lid outline and discuss filling access and the separate lid to store. No exact-model physical demonstration."
+      },
+      {
+        "seconds": "90-125",
+        "scene": "Plan typical water volumes; distinguish maximum capacity from minimum fill. Use no minimum-fill number until exact current instructions are confirmed."
+      },
+      {
+        "seconds": "125-155",
+        "scene": "Discuss handling, storage and material preferences with empty props. Do not claim a glass jug is wholly plastic-free, or repeat speed or relative-safety claims."
+      },
+      {
+        "seconds": "155-177",
+        "scene": "Recap controls, access, fill and space checks. Include exact affiliate disclosure and route to a reviewed KFF destination once it exists."
+      },
+      {
+        "seconds": "177-180",
+        "scene": "Three-second KFF end card; verify website and current social URLs during production."
+      }
+    ],
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "rights": "No finished media created or cleared. Original/licensed visuals, footage and audio with retained commercial site, Pin and video rights required."
+  }
+}
