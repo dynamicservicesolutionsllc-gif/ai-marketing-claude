@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-03",
+  "batch": "morning",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft_only",
+  "methodology": {
+    "access": "Selected search-indexed public records only. No direct fetch when rules not established, bulk crawl, Amazon listing request/scrape, Special Link click, paid access, purchase or Creators API connection.",
+    "dedup": {
+      "main_files": [
+        "site/products.json",
+        "site/imports/sitestripe.json"
+      ],
+      "main_missing_paths": [
+        "site/imports/competitor-candidates.json",
+        "site/imports/pinterest-research-batch-50.json"
+      ],
+      "draft_files": [
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "open_prs": [
+        140,
+        139,
+        138,
+        137,
+        136,
+        135,
+        134,
+        133,
+        132,
+        131,
+        130,
+        129,
+        128,
+        127,
+        126,
+        125,
+        124,
+        123,
+        122,
+        121,
+        120,
+        119,
+        118,
+        117,
+        116,
+        115,
+        114,
+        113,
+        112,
+        111,
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        104,
+        103,
+        102,
+        101,
+        100,
+        99,
+        98,
+        95,
+        94,
+        93,
+        90,
+        89,
+        88,
+        86,
+        85,
+        84,
+        80,
+        74,
+        73,
+        72,
+        70,
+        67,
+        64,
+        63,
+        62,
+        61,
+        59,
+        57
+      ],
+      "prior_desk_asins": 107,
+      "result": "ASIN and bottle-brush family absent; no repeat of existing Owala drinkware variants or prior batches."
+    },
+    "scoring_weights": {
+      "demand": 0.25,
+      "audience_fit": 0.25,
+      "purchase_intent": 0.2,
+      "content_gap": 0.15,
+      "affiliate_editorial_suitability": 0.15
+    },
+    "evidence_limits": "Latest rank explicitly Dec2, not Dec3. Accessories category, not Kitchen department. Activity counts and modeled sales excluded. Manufacturer family details distinct from secondary model/color identity; exact-ASIN physical testing and current offer unknown. No prices, ratings, reviews, competitor copy or images imported.",
+    "publication": "Draft intake only; main/live catalog, approved SiteStripe and social channels unchanged."
+  },
+  "candidates": [
+    {
+      "name": "Owala 2-in-1 Water Bottle Brush Cleaner and Straw Cleaner, Smokey Blue",
+      "asin": "B08SBRRMQF",
+      "model": "C04745 (secondary-source identity)",
+      "variant": "One integrated bottle/straw brush, Smokey Blue in secondary records. Manufacturer page names Blue and offers Bottle Brush versus Replacement Brush Heads; exact Amazon color/pack mapping pending.",
+      "category": "Kitchen tools / Bottle cleaning brushes",
+      "keyword": "Owala 2 in 1 bottle brush and straw cleaner fit guide",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/asin/B08SBRRMQF/",
+          "published": null,
+          "updated": "2026-12-02",
+          "accessed": "2026-12-03",
+          "access_method": "Search-indexed public evidence only; no direct fetch or outbound listing link followed because direct-page reading rules were not established.",
+          "evidence": "Latest dated rank block is 100 in Accessories on Dec 2; baseline 58 Nov 25, observed on eight of eight recent recorded dates. This is a worsening historical list position, not a sales quantity or growth signal. Separate Dec3 activity counts are not product ranks. Sales-model estimates and AI-fetch metrics are excluded; publisher collection permissions not independently audited."
+        },
+        {
+          "publisher": "Owala",
+          "url": "https://owalalife.com/products/2-in-1-bottle-brush?Color=Blue&Style=Bottle+Brush&selectionType=local",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-03",
+          "access_method": "Search-indexed public evidence only; no direct fetch or outbound listing link followed because direct-page reading rules were not established.",
+          "evidence": "Manufacturer selected style is Bottle Brush, not replacement heads. Product family has a removable main brush head, straw brush stored in the handle and hanging loop. Primary label is Blue; no confirmed C04745/Smokey Blue-to-Amazon bridge. Do not adopt antimicrobial, germ-removal or disease-prevention claims."
+        },
+        {
+          "publisher": "Desertcart",
+          "url": "https://botswana.desertcart.com/products/303064038-2-in-1-water-bottle-brush-cleaner-and-water-bottle",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-03",
+          "access_method": "Search-indexed public evidence only; no direct fetch or outbound listing link followed because direct-page reading rules were not established.",
+          "evidence": "Secondary identity associates B08SBRRMQF with C04745, Smokey Blue, one integrated brush and UPC847280068050. Not US Amazon listing/variant/current offer verification; no regional prices, ranks, ratings, reviews or measurements imported."
+        },
+        {
+          "publisher": "Food & Wine",
+          "url": "https://www.foodandwine.com/bottle-bright-water-bottle-cleaning-tablets-amazon-12177545",
+          "published": "2026-10-18",
+          "updated": null,
+          "accessed": "2026-12-03",
+          "access_method": "Search-indexed public evidence only; no direct fetch or outbound listing link followed because direct-page reading rules were not established.",
+          "evidence": "Dated editorial roundup includes Owala's two-in-one bottle/straw brush among cleaning-tool alternatives. This is product-family editorial selection, not an exact-ASIN physical test, independent hygiene study or sales measure. Tablet claims and quoted shopper experiences do not apply to this brush."
+        },
+        {
+          "publisher": "Food & Wine",
+          "url": "https://www.foodandwine.com/owala-bottle-brush-cleaner-review-amazon-8751679",
+          "published": "2024-11-26",
+          "updated": null,
+          "accessed": "2026-12-03",
+          "access_method": "Search-indexed public evidence only; no direct fetch or outbound listing link followed because direct-page reading rules were not established.",
+          "evidence": "Older dedicated shopping article identifies the bottle/straw-brush family. Historical context only, not current trend/offer evidence or independent exact-ASIN testing. No descriptions, shopper quotations, ratings or performance claims copied."
+        }
+      ],
+      "purpose": "A manual cleaning-tool candidate combining a larger bottle brush and a stored narrow straw brush.",
+      "audience_fit": "Reusable-bottle and tumbler households planning a compact sink-side cleaning setup. Complements existing drinkware without repeating a bottle color variant; buyer usefulness depends on fit to the vessel opening and straw.",
+      "buying_objections": [
+        "Confirm main-head and straw-brush fit; no universal bottle, straw or lid compatibility promise.",
+        "One integrated tool is different from a replacement-head pack; check the selected style and package.",
+        "Exact care and replacement-head compatibility need current instructions; do not assume all parts share the same cleaning method.",
+        "Antimicrobial marketing is not evidence that a brush disinfects a bottle or replaces the bottle maker's cleaning instructions."
+      ],
+      "score": {
+        "scale": "0 to 5 comparative research heuristic, not a sales forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.1,
+          "audience_fit": 4.3,
+          "purchase_intent": 4.1,
+          "content_gap": 3.8,
+          "affiliate_editorial_suitability": 3.8
+        },
+        "weighted_total": 3.81,
+        "rationale": "Recent exact-ASIN historical rank presence and Oct18 editorial inclusion support draft intake. Ranking worsens and is Accessories rather than a kitchen-department comparison. Strong accessory fit/content opportunity is moderated by provisional exact color/style bridge and no confirmed physical test or current Amazon offer."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "micrositeUrl": "https://gadget.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Owala Bottle Brush: Check Bottle and Straw Fit Before You Choose",
+        "description": "Planning a bottle-cleaning setup? Check the opening, straw size and care instructions, then compare a complete brush with replacement heads. Save this sink-side checklist. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/owala-2-in-1-bottle-straw-brush-smokey-blue/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Kitchen Cleaning & Sink Organization",
+        "image_brief": "Original 1000 x 1500 illustration of generic unbranded bottle and straw brushes beside a bottle-mouth outline, straw outline and hanging hook. Clearly label 'Similar item shown'. Avoid Owala logos, exact trade dress, competitor layouts or Amazon/competitor photos. Retain creator/license records for commercial site, Pin and video reuse; final asset suitability and rights review pending.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute buyer planning video: Will the Brush Reach and Fit? Compare bottle opening, straw opening, removable parts and drying/storage routine, while distinguishing a complete brush from replacement heads. No cleaning-performance or antimicrobial demonstration.",
+      "publication_holds": [
+        "Authorized US Amazon ASIN/C04745/Smokey Blue/full-brush package and current seller/offer verification",
+        "Resolve manufacturer Blue versus secondary Smokey Blue label and verify care/fit instructions",
+        "Matching pick destination must exist and pass review",
+        "Produce and clear original/licensed media with commercial reuse documentation"
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B08SBRRMQF",
+    "title": "Will the Brush Reach and Fit?",
+    "duration_seconds": 180,
+    "status": "production_brief_only",
+    "approach": "Original real footage or realistic original illustrations; minimal text. Generic items labeled 'Similar item shown'. No implied exact-product use or cleaning test.",
+    "timeline": [
+      {
+        "seconds": "0-20",
+        "scene": "Hook: show generic bottle-mouth and straw outlines with a blank fit checklist. Ask whether a brush fits the drinkware already owned."
+      },
+      {
+        "seconds": "20-55",
+        "scene": "Explain the different access needs of bottle walls and a narrow straw using original illustrations. No claim of cleaning efficacy."
+      },
+      {
+        "seconds": "55-90",
+        "scene": "Distinguish complete integrated brush from replacement-head packs using blank package-inventory cards. Verify exact package before product-specific visuals."
+      },
+      {
+        "seconds": "90-125",
+        "scene": "Plan reach, opening clearance and comfortable grip using generic props. No dimensions or universal fit claims."
+      },
+      {
+        "seconds": "125-155",
+        "scene": "Plan separated parts, drying and sink storage while deferring to exact brush and bottle care instructions. Do not imply disinfection or use antimicrobial claims."
+      },
+      {
+        "seconds": "155-177",
+        "scene": "Recap fit, package and care. Include affiliate disclosure and direct viewers to the checked KFF page only after it exists."
+      },
+      {
+        "seconds": "177-180",
+        "scene": "Three-second KFF end card; verify website and current social URLs during production."
+      }
+    ],
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "rights": "No media produced or cleared. Original/licensed visuals, footage and audio with retained commercial site, Pin and video rights required."
+  }
+}
