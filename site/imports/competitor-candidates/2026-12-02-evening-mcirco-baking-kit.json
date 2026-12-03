@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-02",
+  "batch": "evening",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft_only",
+  "methodology": {
+    "access": "Selected search-indexed public records only; no direct fetch when rules not established, bulk crawl, Amazon listing request/scrape, Special Link click, purchase, paid credits or Creators API connection.",
+    "dedup": {
+      "main_files": [
+        "site/products.json",
+        "site/imports/sitestripe.json"
+      ],
+      "main_missing_paths": [
+        "site/imports/competitor-candidates.json",
+        "site/imports/pinterest-research-batch-50.json"
+      ],
+      "draft_files": [
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "open_prs": [
+        139,
+        138,
+        137,
+        136,
+        135,
+        134,
+        133,
+        132,
+        131,
+        130,
+        129,
+        128,
+        127,
+        126,
+        125,
+        124,
+        123,
+        122,
+        121,
+        120,
+        119,
+        118,
+        117,
+        116,
+        115,
+        114,
+        113,
+        112,
+        111,
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        104,
+        103,
+        102,
+        101,
+        100,
+        99,
+        98,
+        95,
+        94,
+        93,
+        90,
+        89,
+        88,
+        86,
+        85,
+        84,
+        80,
+        74,
+        73,
+        72,
+        70,
+        67,
+        64,
+        63,
+        62,
+        61,
+        59,
+        57
+      ],
+      "prior_desk_asins": 106,
+      "result": "ASIN and sheet/rack/mat configuration absent. Existing MCIRCO glass bakeware and GoodCook pan/rack not repeated. ThermiChef steel excluded as already drafted."
+    },
+    "scoring_weights": {
+      "demand": 0.25,
+      "audience_fit": 0.25,
+      "purchase_intent": 0.2,
+      "content_gap": 0.15,
+      "affiliate_editorial_suitability": 0.15
+    },
+    "evidence_limits": "Rank is a dated one-day observation, not sales or momentum. Manufacturer identity and historical editorial context are separate. No exact-ASIN test confirmed; unknown model number/current seller/offer/heat limits remain unknown. No prices, ratings, reviews or competitor descriptions/images imported.",
+    "publication": "Draft intake only; main, live catalog, approved SiteStripe and social channels unchanged."
+  },
+  "candidates": [
+    {
+      "name": "M MCIRCO Stainless Steel Baking Sheet Tray Cooling Rack with Silicone Baking Mat Set, Set of 9",
+      "asin": "B08N4DFRYP",
+      "model": null,
+      "variant": "Nine-piece bundle: three stainless steel baking sheets, three racks and three silicone baking mats; manufacturer explicitly names ASIN. Separate model number unknown; current Amazon package unverified.",
+      "category": "Bakeware / Baking sheet and rack sets",
+      "keyword": "MCIRCO 9 piece baking sheet rack mat set buying guide",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289668-bakeware/",
+          "published": "2026-12-02",
+          "updated": "2026-12-02",
+          "accessed": "2026-12-02",
+          "access_timezone": "America/New_York",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound listing link followed.",
+          "evidence": "Dec 2 UTC Bakeware snapshot records B08N4DFRYP at 98, marked absent in the preceding daily snapshot, with one consecutive observation. This is limited single-day rank evidence, not a product launch, sales estimate or proven momentum. Third-party publisher collection permissions not independently audited."
+        },
+        {
+          "publisher": "M MCIRCO",
+          "url": "https://www.mcirco.com/product-page/m-mcirco-stainless-steel-baking-sheet-tray-cooling-rack-with-baking-mat-set",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-02",
+          "access_timezone": "America/New_York",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound listing link followed.",
+          "evidence": "Brand product page explicitly identifies B08N4DFRYP and three sheets, three cooling racks and three silicone mats. It supports bundle identity and material type, but does not establish current Amazon seller, offer, exact dimensions, material grade or separate component heat limits."
+        },
+        {
+          "publisher": "Paisa's Pizza",
+          "url": "https://paisaspizza.com/best-baking-sheet/",
+          "published": "2026-08-21",
+          "updated": null,
+          "accessed": "2026-12-02",
+          "access_timezone": "America/New_York",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound listing link followed.",
+          "evidence": "Dated editorial comparison includes the M MCIRCO nine-piece bundle and states its source specifications were read Aug 21. This is historical desk-research context, not exact-ASIN physical testing. It identifies an unresolved published pan heat limit. No source performance, safety, rating, pricing or durability claims adopted."
+        },
+        {
+          "publisher": "Galleon",
+          "url": "https://www.galleon.ph/product/m-mcirco-baking-sheet-with-cooling-rack-baking-mat-set-set-of-9-B08N4DFRYP",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-02",
+          "access_timezone": "America/New_York",
+          "access_method": "Search-indexed public evidence only; direct-page access rules were not established, so no direct page fetch or outbound listing link followed.",
+          "evidence": "Secondary public product record identifies the nine-piece baking-sheet/rack/mat bundle with B08N4DFRYP. Identity corroboration only; no current offer, seller, imported reviews or specifications adopted."
+        }
+      ],
+      "purpose": "A bundled selection of sheet pans, racks and reusable liners for household baking preparation and cooling routines.",
+      "audience_fit": "New-kitchen and home-baking buyers comparing a complete kit with the pans, racks and liners they already own. Distinct from KFF's M MCIRCO glass baking-dish set and existing GoodCook pan/rack product; focus on three different component roles and avoiding duplicate equipment.",
+      "buying_objections": [
+        "Nine pieces is three pans plus accessories, not nine baking pans.",
+        "Exact outside pan dimensions, rack fit and storage space need confirmation before purchase.",
+        "A cooling rack's presence does not establish that it is oven-safe; pan, rack and mat instructions must be checked separately.",
+        "No verified component heat limits, food-release result, warp resistance, material grade or durability promise from this research."
+      ],
+      "score": {
+        "scale": "0 to 5 comparative research heuristic, not a sales/conversion forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3,
+          "audience_fit": 4.3,
+          "purchase_intent": 4.2,
+          "content_gap": 3.2,
+          "affiliate_editorial_suitability": 3.7
+        },
+        "weighted_total": 3.7,
+        "rationale": "Manufacturer explicitly names the ASIN and nine-piece bundle, supporting research identity. Single-day rank at98 limits demand confidence; older editorial inclusion is context rather than momentum. Component-role buying intent is useful but overlaps existing baking content, and current offer/component specifications remain unknown."
+      },
+      "confidence": "Medium",
+      "demand_confidence": "Low",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "pinterest": {
+        "title": "MCIRCO Baking Sheet Set: Pan, Rack or Mat—Which Job Needs Which?",
+        "description": "Building a baking kit? Count the pans separately from racks and liners, check oven fit, and compare each component's care instructions. Save this checklist before choosing a bundled set. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/mcirco-9-piece-baking-sheet-rack-mat-set/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Baking Tools & Kitchen Essentials",
+        "image_brief": "Create an original 1000 x 1500 illustration with three generic baking-pan silhouettes, three wire-rack outlines and three plain liner shapes, arranged in separate functional groups. Label 'Similar item shown'. Avoid MCIRCO logos, exact mat patterns, competitor layouts and Amazon/competitor photos. Retain creator/license records for commercial site, Pin and video reuse; final image suitability and rights review pending.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute buyer guide: A Pan, a Rack and a Mat Have Different Jobs. Build a bake-prep-cool checklist and explain why package count, outside dimensions and component-specific instructions matter. No food-performance or heat demonstrations before exact instructions and real assets are verified.",
+      "publication_holds": [
+        "Authorized Amazon exact ASIN/bundle/current US seller and offer verification",
+        "Exact pan dimensions and separate pan/rack/mat use, care and heat instructions",
+        "Matching pick page must exist and destination be reviewed",
+        "Original/licensed media must be produced with retained commercial reuse rights"
+      ],
+      "micrositeUrl": "https://baking-pans-first-apartments.kitchenfindsfavorites.com/"
+    }
+  ],
+  "strongest_video": {
+    "asin": "B08N4DFRYP",
+    "title": "A Pan, a Rack and a Mat Have Different Jobs",
+    "duration_seconds": 180,
+    "status": "production_brief_only",
+    "approach": "Original realistic visuals or original footage, minimal text. Generic equipment clearly labeled 'Similar item shown'; no implied exact-product use or hands-on test.",
+    "timeline": [
+      {
+        "seconds": "0-20",
+        "scene": "Hook: three generic silhouettes—pan, rack, liner—beside a baking-plan card. Ask what the kitchen is actually missing."
+      },
+      {
+        "seconds": "20-55",
+        "scene": "Explain package count with blank inventory cards. The bundle names three of each component; do not call it nine pans."
+      },
+      {
+        "seconds": "55-90",
+        "scene": "Discuss a rack's cooling role using empty props. Do not show a rack in a hot oven unless exact instructions confirm that use."
+      },
+      {
+        "seconds": "90-125",
+        "scene": "Plan outside pan measurements, oven-rack clearance and cabinet storage with generic measuring props. No unverified candidate dimensions."
+      },
+      {
+        "seconds": "125-155",
+        "scene": "Create a separate instructions checklist for metal pan, rack and silicone liner. Do not transfer heat limits or cleaning rules between components."
+      },
+      {
+        "seconds": "155-177",
+        "scene": "Recap inventory, fit and instructions. Include affiliate disclosure and direct viewers to the checked KFF pick page only after it exists."
+      },
+      {
+        "seconds": "177-180",
+        "scene": "Three-second KFF end card; verify website and current social URLs during production."
+      }
+    ],
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "rights": "No finished media produced or cleared. Original/licensed visuals, footage and audio with retained commercial site, Pin and video rights required."
+  }
+}
