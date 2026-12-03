@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-03",
+  "batch": "afternoon",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft_only",
+  "methodology": {
+    "access": "Selected search-indexed public records only. No direct fetch when reading rules not established, bulk crawl, Amazon listing request/scrape, Special Link click, purchase, paid credits or Creators API connection.",
+    "dedup": {
+      "main_files": [
+        "site/products.json",
+        "site/imports/sitestripe.json"
+      ],
+      "main_missing_paths": [
+        "site/imports/competitor-candidates.json",
+        "site/imports/pinterest-research-batch-50.json"
+      ],
+      "draft_files": [
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "open_prs": [
+        141,
+        140,
+        139,
+        138,
+        137,
+        136,
+        135,
+        134,
+        133,
+        132,
+        131,
+        130,
+        129,
+        128,
+        127,
+        126,
+        125,
+        124,
+        123,
+        122,
+        121,
+        120,
+        119,
+        118,
+        117,
+        116,
+        115,
+        114,
+        113,
+        112,
+        111,
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        104,
+        103,
+        102,
+        101,
+        100,
+        99,
+        98,
+        95,
+        94,
+        93,
+        90,
+        89,
+        88,
+        86,
+        85,
+        84,
+        80,
+        74,
+        73,
+        72,
+        70,
+        67,
+        64,
+        63,
+        62,
+        61,
+        59,
+        57
+      ],
+      "prior_desk_asins": 108,
+      "result": "ASIN and41045/41047 compact-gooseneck family absent. Earlier1.8-liter Easy-View and other kettle drafts distinguished in buyer-fit notes; no color-only duplication."
+    },
+    "scoring_weights": {
+      "demand": 0.25,
+      "audience_fit": 0.25,
+      "purchase_intent": 0.2,
+      "content_gap": 0.15,
+      "affiliate_editorial_suitability": 0.15
+    },
+    "evidence_limits": "Historical third-party rank separated from specs, secondary identity and editorial desk research. Unknown exact-ASIN physical tests, seller and current offer remain null. No prices, ratings, customer reviews, competitor descriptions or images imported.",
+    "publication": "Draft intake only; main/live catalog, approved SiteStripe and social channels unchanged."
+  },
+  "candidates": [
+    {
+      "name": "Hamilton Beach Compact Gooseneck Kettle, 0.6 Liter / 20 oz., Kitchen Makeover Blue, 41047",
+      "asin": "B0GQC7HGXP",
+      "model": "41047 (secondary identity; manufacturer related model41045)",
+      "variant": "Kitchen Makeover Blue / 0.6-liter compact gooseneck configuration supported by secondary product records; exact Amazon offer/package pending.",
+      "category": "Small appliances / Electric kettles",
+      "keyword": "Hamilton Beach 41047 compact gooseneck kettle buying guide",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289742-coffee-tea-and-espresso-appliances/",
+          "published": "2026-12-03",
+          "updated": "2026-12-03",
+          "accessed": "2026-12-03",
+          "access_method": "Search-indexed public evidence only; direct-page reading rules were not established, so no direct page fetch or outbound product link followed.",
+          "evidence": "Dec3 UTC Coffee, Tea & Espresso Appliances observation places B0GQC7HGXP at78 versus63 Dec2, with seven consecutive observations. This is a worsening historical list position, not sales volume, growth or current Amazon offer data. Publisher collection permissions not independently audited."
+        },
+        {
+          "publisher": "Hamilton Beach",
+          "url": "https://hamiltonbeach.com/compact-gooseneck-kettle-41045",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-03",
+          "access_method": "Search-indexed public evidence only; direct-page reading rules were not established, so no direct page fetch or outbound product link followed.",
+          "evidence": "Manufacturer page confirms related Compact Gooseneck model41045 with shaped pouring spout and serving-base arrangement. It does not verify blue model41047 or its ASIN. Do not transfer measurements, heatup, warranty or technical figures between models without confirmation."
+        },
+        {
+          "publisher": "BasketPrice",
+          "url": "https://www.basketprice.com/p/hamilton-beach-compact-gooseneck-kettle-0-6-liter-20-oz",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-03",
+          "access_method": "Search-indexed public evidence only; direct-page reading rules were not established, so no direct page fetch or outbound product link followed.",
+          "evidence": "Secondary identity maps B0GQC7HGXP to41047, Kitchen Makeover Blue and20oz, EAN0040094410477. Source offer observation explicitly Nov24; historical seller/price/availability/offer not treated as current."
+        },
+        {
+          "publisher": "Newegg",
+          "url": "https://www.newegg.com/hamilton-beach-compact-20-oz-0-6-liter-gooseneck-electric-kettle-for-boiling-water-20-fluid-ounces-capacity/p/1BB-03X4-00266",
+          "published": null,
+          "updated": null,
+          "accessed": "2026-12-03",
+          "access_method": "Search-indexed public evidence only; direct-page reading rules were not established, so no direct page fetch or outbound product link followed.",
+          "evidence": "Secondary retailer identifies Hamilton Beach part41047, Kitchen Makeover Blue and0.6-liter capacity; first-listed date July22,2026 is retailer history rather than a product launch. Identity corroboration only, not authorized Amazon verification or seller information."
+        },
+        {
+          "publisher": "Julia's Mexican Restaurant",
+          "url": "https://juliasmex.com/best-kitchen-gifts-for-grandpa/",
+          "published": "2026-11-24",
+          "updated": null,
+          "accessed": "2026-12-03",
+          "access_method": "Search-indexed public evidence only; direct-page reading rules were not established, so no direct page fetch or outbound product link followed.",
+          "evidence": "Dated affiliate editorial roundup includes compact blue41047 for smaller hot-drink routines, and says its recommendations derive from specifications/listing/maker records. This is desk research, not exact-ASIN physical testing. Its equivalence statement to41045 is not independently confirmed; historical seller and performance claims not adopted."
+        }
+      ],
+      "purpose": "A small-capacity electric kettle candidate with a narrow pouring spout for buyers planning a modest hot-water routine.",
+      "audience_fit": "Small-kitchen and solo-drink buyers comparing pour control, refill frequency and storage needs. Distinct from the earlier1.8-liter Easy-View kettle; focus on capacity trade-offs rather than finish or unsupported brewing benefits.",
+      "buying_objections": [
+        "Small maximum capacity may mean extra refills for larger beverage batches; serving counts depend on real cup size.",
+        "A gooseneck spout is not evidence of programmable temperature or holding controls.",
+        "Manufacturer evidence is for related41045; exact blue41047 instructions, dimensions and package must be checked.",
+        "Minimum fill, comfortable handling, lid access and care need exact-model confirmation; no speed, precision, health or relative-safety claims."
+      ],
+      "score": {
+        "scale": "0 to5 comparative research heuristic, not a sales/conversion forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.3,
+          "audience_fit": 4.1,
+          "purchase_intent": 4.1,
+          "content_gap": 3,
+          "affiliate_editorial_suitability": 3.4
+        },
+        "weighted_total": 3.63,
+        "rationale": "Recent exact-ASIN rank presence, multiple secondary model/color records and dated editorial inclusion support draft research. Current daily rank worsens; exact manufacturer blue-variant bridge remains unconfirmed. Adjacent existing kettle drafts and desk-research-only editorial evidence limit opportunity and confidence."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "micrositeUrl": "https://electric-kettles-small-apartments.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Compact Gooseneck Kettle: Plan Capacity Before You Choose",
+        "description": "Shopping for a small kettle? Compare the water you usually heat, refill frequency and pouring needs before choosing a compact gooseneck. Save this coffee-station planning checklist. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/hamilton-beach-compact-gooseneck-kettle-41047-blue/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Small Kitchen Coffee & Tea Stations",
+        "image_brief": "Original1000x1500 illustration of a generic blue gooseneck kettle, two blank cup outlines and a refill-planning card. Clearly label 'Similar item shown'. No Hamilton Beach logo, exact trade dress, copied competitor layout or Amazon/competitor imagery. Retain creator/license documentation for commercial site, Pin and video reuse; final asset suitability and rights review pending.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute buyer planning video: Small Reservoir, More Refills? Compare usual water needs, filling access and pouring routine before choosing a compact gooseneck. No timed boil, taste, exact pouring-precision or safety demonstration.",
+      "publication_holds": [
+        "Authorized US Amazon ASIN B0GQC7HGXP / model41047 / blue variant/package and current seller/offer verification",
+        "Resolve manufacturer41045 versus secondary41047 mapping; confirm exact-model manual, dimensions and minimum fill",
+        "Matching pick destination must exist and pass review",
+        "Original/licensed media must be produced and commercial reuse rights cleared"
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B0GQC7HGXP",
+    "title": "Small Reservoir, More Refills?",
+    "duration_seconds": 180,
+    "status": "production_brief_only",
+    "approach": "Original realistic visuals or original footage, minimal text. Generic kettle clearly labeled 'Similar item shown'; no implied exact-product use or testing.",
+    "timeline": [
+      {
+        "seconds": "0-20",
+        "scene": "Hook: generic compact kettle silhouette and blank cup-planning cards. Ask how much hot water the viewer normally needs."
+      },
+      {
+        "seconds": "20-55",
+        "scene": "Compare one preparation routine with multiple drinks using volume-planning graphics. Do not promise a fixed serving count."
+      },
+      {
+        "seconds": "55-90",
+        "scene": "Discuss refill frequency versus storage needs. Separate maximum capacity from minimum fill; do not give unverified minimum-fill figures."
+      },
+      {
+        "seconds": "90-125",
+        "scene": "Explain a shaped pouring spout versus a general jug spout using generic diagrams. No measured precision or better-tasting-coffee claim."
+      },
+      {
+        "seconds": "125-155",
+        "scene": "Create exact-model checks for lid access, handling, controls and care. Do not infer temperature programs or copy model41045 dimensions onto41047."
+      },
+      {
+        "seconds": "155-177",
+        "scene": "Recap usual water needs, access and refill preference; include affiliate disclosure and route to the reviewed KFF pick destination after it exists."
+      },
+      {
+        "seconds": "177-180",
+        "scene": "Three-second KFF end card; verify website and current social URLs during production."
+      }
+    ],
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "rights": "No finished media produced or cleared. Original/licensed visuals, footage and audio with retained commercial site, Pin and video reuse rights required."
+  }
+}
