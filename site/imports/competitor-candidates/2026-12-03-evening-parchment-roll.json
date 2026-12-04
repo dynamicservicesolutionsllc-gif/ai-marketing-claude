@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-03",
+  "batch": "evening",
+  "marketplace": "US",
+  "status": "research_draft",
+  "candidate_count": 1,
+  "methodology": {
+    "scoring": "Existing 50-item batch weights retained; 0–5 subjective factors. Missing factual sales/review/testing data remain unknown.",
+    "access": "Search-indexed public evidence only; no direct publisher/Amazon page retrieval or automatic Special Link clicks, paid credits or API connection.",
+    "dedup": "Checked main products and SiteStripe ledger; competitor and 50-item ledgers from open PR heads because absent on main; all 66 open PR snapshots and 109 Workflow Desk prior ASINs. Existing Reynolds air fryer liners B0BKR66QGC are a distinct form; no duplicate roll found.",
+    "publication": "Draft intake only; no approved import, main change, deployment or social post."
+  },
+  "candidates": [
+    {
+      "name": "Reynolds Kitchens Unbleached Parchment Paper Roll, 45 Sq Ft",
+      "asin": "B07PFYT8MC",
+      "model": {
+        "value": "G74211",
+        "status": "Secondary identity evidence only; not manufacturer-to-ASIN or current Amazon confirmation."
+      },
+      "variant": {
+        "size": "45 Sq Ft",
+        "pack_count": 1,
+        "width": "12 inches",
+        "status": "Supported by secondary indexed identity; exact current US Amazon selection needs verification."
+      },
+      "category": "Baking accessories",
+      "keyword": "cut to fit parchment paper roll for baking pans",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289668-bakeware/",
+          "updated": "2026-12-03",
+          "accessed": "2026-12-03",
+          "access_method": "Public search-indexed information only; individual page access rules not established, so no direct page retrieval.",
+          "evidence": "Publisher-observed Bakeware position #2 in the December 3 UTC snapshot, with a three-place improvement and seven recorded daily observations spanning November 27–December 3. This is a dated third-party rank observation, not verified Amazon API data or unit sales."
+        },
+        {
+          "publisher": "Reynolds Brands",
+          "url": "https://www.reynoldsbrands.com/products/parchment-paper/unbleached-parchment-paper-rolls",
+          "updated": null,
+          "accessed": "2026-12-03",
+          "access_method": "Public search-indexed information only; individual page access rules not established, so no direct page retrieval.",
+          "evidence": "Manufacturer identifies the unbleached parchment roll family for lining pans and making packets. Indexed primary evidence does not establish ASIN, model G74211 or current single-roll offer; primary page update date unknown."
+        },
+        {
+          "publisher": "America's Test Kitchen",
+          "url": "https://www.americastestkitchen.com/equipment-reviews/1862",
+          "updated": "2026-04-08",
+          "accessed": "2026-12-03",
+          "access_method": "Public search-indexed information only; individual page access rules not established, so no direct page retrieval.",
+          "evidence": "Dated editorial roundup lists Reynolds Kitchens Unbleached Parchment Paper as its roll selection. This supports editorial relevance; the indexed excerpt does not establish that the exact 45-square-foot ASIN was tested. No test outcome, competitor wording, image, rating or claim is adopted."
+        },
+        {
+          "publisher": "Desertcart",
+          "url": "https://www.desertcart.in/products/128391356-reynolds-kitchens-unbleached-parchment-paper-roll-45sq-ft",
+          "updated": null,
+          "accessed": "2026-12-03",
+          "access_method": "Public search-indexed information only; individual page access rules not established, so no direct page retrieval.",
+          "evidence": "Secondary identity associates B07PFYT8MC with G74211, UPC 010900760010, a single 45-square-foot roll and 12-inch width. Regional reseller data is not US offer, seller or current Amazon variant confirmation. Source update date unknown."
+        },
+        {
+          "publisher": "Slickdeals",
+          "url": "https://slickdeals.net/f/19994967-sns-ac-2-33-45-sq-ft-reynolds-kitchens-unbleached-parchment-paper-roll-at-amazon",
+          "updated": null,
+          "accessed": "2026-12-03",
+          "access_method": "Public search-indexed information only; individual page access rules not established, so no direct page retrieval.",
+          "evidence": "Public search index exposes amazon.com/dp/B07PFYT8MC for the 45-square-foot roll. Used solely to obtain the bare ASIN from a public product link. Publication date only shown relatively as two months ago; exact date unknown. Historical deal terms, price and offer are excluded."
+        }
+      ],
+      "purpose": "A cut-to-fit pan liner for bakers who use several pan sizes.",
+      "audience_fit": "Home bakers and first-apartment cooks comparing a flexible roll with pre-cut sheets. Fits the existing baking-pans content through a pan-sizing decision rather than another appliance recommendation.",
+      "buying_objections": [
+        "Cutting and flattening a roll adds preparation; pre-cut sheets may suit repeated same-size baking.",
+        "Confirm the pan's usable dimensions against the roll width before buying.",
+        "A disposable consumable needs replacement; suitability depends on baking frequency.",
+        "Read the current package and appliance instructions before any heated use; this brief authorizes cold-pan illustration only."
+      ],
+      "score": {
+        "scale": "0–5 comparative editorial judgment, not a conversion forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 4.2,
+          "audience_fit": 4,
+          "purchase_intent": 3.8,
+          "content_gap": 3.4,
+          "affiliate_editorial_suitability": 3.7
+        },
+        "weighted_total": 3.88,
+        "rationale": "Recent third-party rank plus a dated independent editorial selection supports demand confidence. A pan-fit decision gives clear buying intent, but related air fryer liner coverage reduces content-gap value. Consumable format and pending exact identity/asset clearance limit suitability."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "micrositeUrl": "https://baking-pans-first-apartments.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Parchment Paper Roll or Pre-Cut Sheets? Start With Your Baking Pan",
+        "description": "Choosing parchment paper for different baking pans? Plan the fit before you cut, then compare a roll with pre-cut sheets for your kitchen routine. Save this pan-sizing idea for your next baking day. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/reynolds-unbleached-parchment-paper-roll-45-sq-ft/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Baking Tools & Pan Prep",
+        "image_brief": "Create an original 1000×1500 illustration of an unbranded parchment roll beside two empty, cold baking pans and a measuring tape. Label prominently “Similar item shown”. No packaging imitation, Amazon imagery or competitor imagery. Keep source/creator and commercial site, Pin and video reuse rights records before production; no asset is cleared yet.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute production brief: Measure the pan before choosing a roll or pre-cut sheets. Use original cold-pan visuals to show the buying decision and discuss trimming, storage and repeat-use convenience; no invented performance test, savings or sales claim.",
+      "publication_holds": [
+        "needs_amazon_verification: exact ASIN/model/variant and current US seller/offer remain unconfirmed.",
+        "Original or commercially licensed image and footage are not yet produced or cleared.",
+        "Planned /picks/ destination remains pending; an existing microsite match is not the matching product page."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "title": "Measure the Pan Before You Choose Parchment",
+    "duration_seconds": 180,
+    "status": "production_brief_only",
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "brief": "Hook: original cold-pan view asks which liner format fits your baking routine. Display and voice affiliate disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "brief": "Measure the usable base of two empty pans. Mark all visuals illustrative; no exact product demonstration unless identity and asset rights are cleared."
+      },
+      {
+        "seconds": "55–90",
+        "brief": "Illustrate a cut-to-fit roll and pre-cut rectangle; explain that width and pan shape determine whether trimming is needed. Do not fabricate dimensions."
+      },
+      {
+        "seconds": "90–125",
+        "brief": "Compare buyer routines: varied pans versus repeating one pan size. Cover extra cutting, paper curl and storage as questions to assess, without asserting this ASIN's measured performance."
+      },
+      {
+        "seconds": "125–155",
+        "brief": "Explain who might consider each format. Do not claim health, environmental, speed or cost superiority. Follow current package/appliance instructions before heated footage."
+      },
+      {
+        "seconds": "155–177",
+        "brief": "Recap fit checklist and point to the planned KFF guide only after its matching destination exists. Rank is a dated publisher observation and never a sales forecast."
+      },
+      {
+        "seconds": "177–180",
+        "brief": "Three-second end card with KFF URL and all verified current social profile links; confirm those URLs during production."
+      }
+    ],
+    "media": "Original or commercially licensed real footage/illustration only. Retain attribution and rights for site, Pin and video; generic stand-ins must read Similar item shown."
+  }
+}
