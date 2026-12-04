@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-04",
+  "batch": "afternoon",
+  "marketplace": "US",
+  "status": "research_draft",
+  "candidate_count": 1,
+  "methodology": {
+    "access": "Selected public search-indexed evidence only; no direct Amazon or publisher-page requests, scraping, bypass, Special Link clicks, purchase, paid credits or new API connection.",
+    "dedup": "Fresh main products/SiteStripe, competitor and50-item research ledgers at PR62/63 heads because absent on main, all68 open PR snapshots and111 prior Desk ASINs; exact model and product form checked.",
+    "scoring": "Existing50-item25/25/20/15/15 weights retained. Unknown sales, reviews and exact-ASIN testing remain null, not zero. Heuristic factors are editorial judgment.",
+    "rank_limits": "December4 UTC category rank and day-to-day decline are historical third-party observations, not unit sales, sales acceleration or a current offer. Historical November22 merchant fields excluded.",
+    "publication": "Research intake only; no main/live catalog, approved SiteStripe, deployment or social changes."
+  },
+  "candidates": [
+    {
+      "name": "Calphalon Brushed 3-Ply Stainless Steel 10-Inch Fry Pan",
+      "asin": "B0FQD5HVRR",
+      "category": "Frying pans",
+      "keyword": "10 inch tri ply stainless steel frying pan",
+      "status": "needs_amazon_verification",
+      "model": {
+        "value": "2214233",
+        "status": "Corroborated by manufacturer model URL, retail item and secondary ASIN identity; current US Amazon model/generation not directly confirmed."
+      },
+      "variant": {
+        "size": "10-inch fry pan",
+        "color": "Brushed Stainless Silver",
+        "pack_count": null,
+        "lid_included": null,
+        "status": "Indexed secondary ASIN identity and matching manufacturer/retailer support size/model/finish; exact current Amazon package unconfirmed."
+      },
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "updated": "2026-12-04",
+          "evidence": "December4 UTC Cookware #61, down11 positions from previous daily snapshot, two consecutive observations in free window. Rank is third-party observation, not sales or growing demand. No ratings/reviews/prices imported.",
+          "accessed": "2026-12-04",
+          "access_method": "Public search-indexed information only; direct-page reading rules not established, so no individual page was fetched."
+        },
+        {
+          "publisher": "Calphalon",
+          "url": "https://www.calphalon.com/cookware/cookware-by-material/stainless-steel-cookware/calphalon-stainless-steel-10-fry-pan/SAP_2214233.html",
+          "updated": null,
+          "evidence": "Indexed manufacturer model2214233 identifies a10-inch stainless fry pan with three-layer construction and aluminum core. This supports construction/form, not current Amazon package, seller or offer. Maker's speed comparison, safety language, performance and thermal claims are not adopted.",
+          "accessed": "2026-12-04",
+          "access_method": "Public search-indexed information only; direct-page reading rules not established, so no individual page was fetched."
+        },
+        {
+          "publisher": "BasketPrice",
+          "url": "https://www.basketprice.com/p/calphalon-brushed-3-ply-stainless-steel-cookware-w-turbo",
+          "updated": "2026-11-22",
+          "evidence": "Secondary identity dated November22,23:46UTC associates ASIN B0FQD5HVRR with model2214233,10-inch fry pan and Silver finish. Historical seller/offer fields are excluded and never treated as current.",
+          "accessed": "2026-12-04",
+          "access_method": "Public search-indexed information only; direct-page reading rules not established, so no individual page was fetched."
+        },
+        {
+          "publisher": "EatingWell",
+          "url": "https://www.eatingwell.com/best-amazon-black-friday-deals-2026-12215251",
+          "updated": "2026-11-27",
+          "evidence": "Dated independent editorial roundup includes the Calphalon Brushed3-Ply stainless frying pan. Exact model/ASIN tested is not established by indexed text. Source provides editorial context only; sale terms, test verdict and health/performance claims not imported.",
+          "accessed": "2026-12-04",
+          "access_method": "Public search-indexed information only; direct-page reading rules not established, so no individual page was fetched."
+        },
+        {
+          "publisher": "Newqiro",
+          "url": "https://newqiro.com/article/2503",
+          "updated": "2026-11-27",
+          "evidence": "Search-indexed public page exposes Amazon product link /Calphalon-Brushed-Stainless-Cookware-Induction/dp/B0FQD5HVRR. Used solely to extract bare ASIN; attributed/syndicated article text is not an additional independent demand source. Tracking parameters removed; no linked Amazon request made.",
+          "accessed": "2026-12-04",
+          "access_method": "Public search-indexed information only; direct-page reading rules not established, so no individual page was fetched."
+        },
+        {
+          "publisher": "Crate & Barrel",
+          "url": "https://www.crateandbarrel.com/calphalon-tri-ply-stainless-steel-10-fry-pan/s388110",
+          "updated": null,
+          "evidence": "Retail identity names a10-inch tri-ply stainless pan, item2214233. Corroborates model/form; not current Amazon offer evidence.",
+          "accessed": "2026-12-04",
+          "access_method": "Public search-indexed information only; direct-page reading rules not established, so no individual page was fetched."
+        }
+      ],
+      "purpose": "A stainless frying pan for cooks comparing a three-layer skillet with other construction types and existing cookware.",
+      "audience_fit": "Home cooks and first-apartment buyers choosing a stainless skillet by construction, cooktop fit and care routine rather than a multi-piece set or a coating-related promise.",
+      "buying_objections": [
+        "Stainless cookware calls for cooking technique and a care routine that may differ from a coated pan; confirm the manufacturer's instructions fit the intended meals.",
+        "Nominal diameter is not usable cooking area; confirm dimensions, burner fit and handle clearance.",
+        "Confirm whether the selected Amazon package contains a lid or additional pieces.",
+        "Construction terminology does not establish faster or more even cooking for KFF's audience; avoid transferring the maker's comparison claim."
+      ],
+      "dedup_note": "Unique ASIN/model against main products and SiteStripe, both prior research ledgers at PR62/63 heads,68 open PR snapshots and111 prior Desk ASINs. Existing Calphalon Classic10-piece set B00HQWONBW is a different construction/set family; recent Caraway single pan is ceramic-coated, not this stainless design.",
+      "score": {
+        "scale": "0–5 comparative research heuristic, not predicted conversion",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.5,
+          "audience_fit": 4.1,
+          "purchase_intent": 4,
+          "content_gap": 3.5,
+          "affiliate_editorial_suitability": 3.9
+        },
+        "weighted_total": 3.81,
+        "rationale": "Dated rank plus independent editorial inclusion supports intake, but worsening rank and two-day persistence limit demand confidence. Construction-focused buying intent fits KFF; related cookware drafts reduce content-gap value. Exact current offer/package and media rights remain gates."
+      },
+      "confidence": "Medium",
+      "demand_confidence": "Low",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "micrositeUrl": "https://cookware-sets-first-apartments.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Tri-Ply Stainless Steel Frying Pan: What to Check Before Buying",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Comparing a 10-inch stainless skillet? Check construction, usable cooking area, cooktop fit and care instructions before you choose. Save this pan-buying checklist for your kitchen upgrade.",
+        "destination": "https://kitchenfindsfavorites.com/picks/calphalon-brushed-3-ply-stainless-10-inch-fry-pan/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Cookware Comparisons & Kitchen Upgrades",
+        "image_brief": "Create an original1000×1500 realistic illustration of an unbranded stainless skillet beside a clearly schematic three-layer cross-section and cabinet/burner outlines. Prominently label Similar item shown; label the cross-section illustrative, not an exact engineering diagram. No Amazon or competitor imagery. Retain creator/license/attribution permitting commercial site, Pin and video reuse. No media cleared yet.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute production brief: Read the Pan's Construction Before Buying. Original schematic and cold-pan visuals explain nominal size versus cooking area, three-layer terminology, burner/handle fit, lid/package and care questions. No invented performance test, speed claim, heat limit or implication of personal use.",
+      "publication_holds": [
+        "Authorized current US Amazon ASIN/model/generation, exact package/variant, seller and offer verification.",
+        "Exact-model current instructions and usable cooking dimensions before operating/specification claims.",
+        "Matching /picks/ destination pending; related microsite is context only.",
+        "Original/licensed media and commercial reuse rights documentation pending."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "title": "Read the Pan's Construction Before Buying",
+    "duration_seconds": 180,
+    "status": "production_brief_only",
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "brief": "Hook with a cold stainless skillet and clearly illustrative layer sketch. Display and voice affiliate disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "brief": "Explain why construction terminology is a buying question, not proof of better cooking. Label schematic generic; no exact cross-section implied."
+      },
+      {
+        "seconds": "55–90",
+        "brief": "Show nominal diameter versus usable cooking area concept; verify exact dimensions before product-specific overlays."
+      },
+      {
+        "seconds": "90–125",
+        "brief": "Illustrate burner, handle and cabinet clearance using cold-pan visuals, not a cooking demonstration."
+      },
+      {
+        "seconds": "125–155",
+        "brief": "Cover package/lid, exact model and current care instructions. No speed, heat, safety, health or durability claims."
+      },
+      {
+        "seconds": "155–177",
+        "brief": "Recap construction/fit/care checklist and route to the exact KFF product page only once it exists. Dated rank is not sales."
+      },
+      {
+        "seconds": "177–180",
+        "brief": "Three-second end card with kitchenfindsfavorites.com plus all verified current social URLs; check profile links during production."
+      }
+    ],
+    "media": "Original/licensed real footage or realistic visuals only. Generic stand-ins labeled Similar item shown; retain commercial site/Pin/video rights and attribution."
+  }
+}
