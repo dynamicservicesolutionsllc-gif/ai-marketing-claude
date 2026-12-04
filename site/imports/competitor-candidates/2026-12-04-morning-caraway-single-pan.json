@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-04",
+  "batch": "morning",
+  "marketplace": "US",
+  "status": "research_draft",
+  "candidate_count": 1,
+  "methodology": {
+    "access": "Selected public search-indexed records only; no direct Amazon/publisher-page requests, scraping, access bypass, Special Link clicks, purchases, paid credits or new API connection.",
+    "dedup": "Current main products/SiteStripe; competitor/50-item ledgers at PR62/63 heads because absent on main; all67 open PR snapshots and110 Desk prior ASINs. Existing Caraway set acknowledged; single-pan purchase form is distinct.",
+    "scoring": "User's50-item weights25/25/20/15/15 retained. Missing sales/review/exact-ASIN-test facts unknown. Factors are editorial judgment, not forecast.",
+    "rank_limits": "December4 UTC single-day rank does not establish sales, sustained momentum or a new launch. Older cached product-page rank is not current.",
+    "publication": "Research draft only; no main/live catalog, approved ledger, deployment or social changes."
+  },
+  "candidates": [
+    {
+      "name": "Caraway Non-Stick Ceramic Frying Pan, 2.7 Qt, 10.5 Inch, Navy",
+      "asin": "B09SS34H3K",
+      "category": "Frying pans",
+      "keyword": "single ceramic frying pan versus cookware set",
+      "status": "needs_amazon_verification",
+      "model": {
+        "value": "CW-FRYP-NVY",
+        "status": "Retailer identifier; secondary ASIN record ambiguously lists CW-BND4-102 or CW-FRYP-NVY. Exact manufacturer-to-ASIN mapping unresolved."
+      },
+      "variant": {
+        "diameter": "10.5 inches",
+        "capacity": "2.7 quarts",
+        "color": "Navy",
+        "pack_count": null,
+        "lid_included": null,
+        "status": "Indexed product identity supports size/capacity/color; exact Amazon package and generation unconfirmed."
+      },
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "updated": "2026-12-04",
+          "evidence": "December4 UTC Cookware #38, absent prior daily snapshot, one consecutive observation in free window. This is entry/re-entry, not new launch, sustained growth, unit sales, official API data or current offer.",
+          "accessed": "2026-12-04",
+          "access_method": "Search-indexed public information only. Direct-page access rules not established; no individual page fetched."
+        },
+        {
+          "publisher": "Caraway",
+          "url": "https://carawayhome.com/products/fry-pan?Color=Navy",
+          "updated": null,
+          "evidence": "Indexed maker selector identifies Navy 10.5-inch ceramic-coated fry pan with optional lid choices. Does not establish exact ASIN package or generation. No thermal, health or free-from claim adopted.",
+          "accessed": "2026-12-04",
+          "access_method": "Search-indexed public information only. Direct-page access rules not established; no individual page fetched."
+        },
+        {
+          "publisher": "Good Housekeeping",
+          "url": "https://www.goodhousekeeping.com/what-to-buy/g70795944/best-nonstick-pan/",
+          "updated": "2026-10-20",
+          "evidence": "Lizzy Briskin's dated comparison includes the Caraway ceramic frying pan among additional evaluated models, rather than its five leading picks. Independent editorial context with tradeoffs; exact Navy ASIN testing unconfirmed. No performance verdict or customer claim copied.",
+          "accessed": "2026-12-04",
+          "access_method": "Search-indexed public information only. Direct-page access rules not established; no individual page fetched."
+        },
+        {
+          "publisher": "Crate & Barrel",
+          "url": "https://www.crateandbarrel.com/caraway-navy-ceramic-nonstick-10.5-fry-pan/f1005483",
+          "updated": null,
+          "evidence": "Retail identity names Navy10.5-inch pan and item CW-FRYP-NVY. Corroborates form/color, not exact Amazon package, identity or seller.",
+          "accessed": "2026-12-04",
+          "access_method": "Search-indexed public information only. Direct-page access rules not established; no individual page fetched."
+        },
+        {
+          "publisher": "HiBid",
+          "url": "https://hibid.com/lot/255684385/caraway-nonstick-ceramic-frying-pan--2-7-qt--10-5-",
+          "updated": null,
+          "evidence": "Historical auction record exposes https://www.amazon.com/dp/B09SS34H3K for Navy2.7-quart/10.5-inch identity. Used only for bare ASIN from public product link; condition, offer, merchant and copied listing prose excluded. Publication date unknown.",
+          "accessed": "2026-12-04",
+          "access_method": "Search-indexed public information only. Direct-page access rules not established; no individual page fetched."
+        },
+        {
+          "publisher": "Desertcart",
+          "url": "https://www.desertcart.in/products/485710806-caraway-nonstick-ceramic-frying-pan-2-7-qt-10-5-non-toxic-ptfe-pfoa-free-oven-safe-compatible-with-all-stovetops-gas-electric-induction-navy",
+          "updated": null,
+          "evidence": "Secondary ASIN record ambiguously names CW-BND4-102 or CW-FRYP-NVY. Resolve model/package before approval; no regional offer, seller, ratings, reviews or claims adopted.",
+          "accessed": "2026-12-04",
+          "access_method": "Search-indexed public information only. Direct-page access rules not established; no individual page fetched."
+        }
+      ],
+      "purpose": "Standalone ceramic-coated frying pan for a buyer deciding whether to replace one skillet or acquire a cookware set.",
+      "audience_fit": "First-apartment and small-kitchen cooks needing one replacement rather than several pots. Link the decision to existing cookware-set coverage without repeating it.",
+      "buying_objections": [
+        "If existing cookware meets the same need, another pan consumes storage without a clear purpose.",
+        "Nominal diameter differs from usable cooking area; confirm cooking surface, handle clearance and cabinet fit.",
+        "Confirm whether the exact Amazon package includes a lid.",
+        "Confirm current manufacturer care instructions fit the cooking routine; appearance and editorial coverage do not establish longevity or universal suitability."
+      ],
+      "dedup_note": "Absent by ASIN/standalone form from main products/SiteStripe, competitor and50-item ledgers, all67 open PR snapshots and110 prior Desk ASINs. Existing B08XM1B6ZX is a12-piece Caraway set. This is a standalone purchasing decision, not a color-only repeat; related coverage reduces gap score.",
+      "score": {
+        "scale": "0–5 comparative heuristic, not predicted conversion",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.5,
+          "audience_fit": 4,
+          "purchase_intent": 4,
+          "content_gap": 2.8,
+          "affiliate_editorial_suitability": 3.6
+        },
+        "weighted_total": 3.64,
+        "rationale": "Recent rank and dated independent editorial attention support draft intake; one consecutive observation limits persistence confidence. A one-pan-versus-set decision offers buying intent but prior family coverage limits the gap. Pending identity, offer and media clearance prevent publication."
+      },
+      "confidence": "Medium",
+      "demand_confidence": "Low",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "micrositeUrl": "https://cookware-sets-first-apartments.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Single Frying Pan or Cookware Set? A Small-Kitchen Buying Checklist",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Need one replacement pan or a full cookware set? Start with the meals you cook, usable cooking space, lid needs and cabinet fit. Save this checklist before adding another skillet.",
+        "destination": "https://kitchenfindsfavorites.com/picks/caraway-ceramic-frying-pan-10-5-inch-navy/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Cookware Comparisons & Small Kitchen Ideas",
+        "image_brief": "Original1000×1500 illustration: unbranded blue skillet beside pot silhouettes and a cabinet outline. Prominent label Similar item shown. No competitor/Amazon-hosted imagery or manufacturer packaging imitation. Retain creator, license and attribution allowing commercial site, Pin and video reuse. No asset created or cleared yet.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute buyer-planning video: Replace One Pan or Buy a Set? Compare meal needs, usable cooking area, handle/cabinet fit, lid/package questions and care routine using original cold-pan illustrations. No invented performance demonstration or implied KFF hands-on experience. Route only to an existing matching KFF product page.",
+      "publication_holds": [
+        "Authorized current US Amazon exact ASIN/model/generation, Navy variant, package/lid, seller and offer verification.",
+        "Resolve ambiguous secondary model identifiers and verify current exact-model dimensions/instructions before specifications are imported.",
+        "Matching /picks/ page pending; existing microsite is topical context only.",
+        "Original/licensed media and documented commercial reuse rights pending."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "title": "Replace One Pan or Buy a Set?",
+    "duration_seconds": 180,
+    "status": "production_brief_only",
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "brief": "Hook: what need should the next pan solve? Show original cold-pan/cabinet visuals; display and voice disclosure."
+      },
+      {
+        "seconds": "20–50",
+        "brief": "Map regular meals to one pan versus several pots; acknowledge existing Caraway set coverage."
+      },
+      {
+        "seconds": "50–85",
+        "brief": "Illustrate nominal diameter versus usable surface, handle clearance and cabinet space. No exact dimensions until verified."
+      },
+      {
+        "seconds": "85–120",
+        "brief": "Explain lid/package questions and why maker options do not confirm Amazon selection."
+      },
+      {
+        "seconds": "120–150",
+        "brief": "Ask whether exact-model care instructions fit the buyer's routine. No heat limits, health claims, longevity promises or borrowed performance verdicts."
+      },
+      {
+        "seconds": "150–177",
+        "brief": "Recap one-pan-versus-set checklist; use KFF destination only after matching page exists. Explain dated third-party rank is not sales."
+      },
+      {
+        "seconds": "177–180",
+        "brief": "Three-second end card with kitchenfindsfavorites.com and all verified current social URLs; confirm profiles during production."
+      }
+    ],
+    "media": "Original/licensed real footage or realistic illustrations; label stand-ins Similar item shown and retain commercial site/Pin/video rights and attribution."
+  }
+}
