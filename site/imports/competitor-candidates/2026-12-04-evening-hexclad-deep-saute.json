@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-04",
+  "batch": "evening",
+  "marketplace": "US",
+  "status": "research_draft",
+  "candidate_count": 1,
+  "methodology": {
+    "access": "Selected public search-indexed evidence only; no direct Amazon/publisher-page requests, scraping, bypass, Special Link clicks, purchase, paid credit or new API connection.",
+    "dedup": "Fresh main products/SiteStripe; competitor and50-item research ledgers at PR62/63 heads because absent on main; all69 open PR snapshots and112 Desk prior ASINs; exact deep-vessel form checked.",
+    "scoring": "User's existing50-item weights25/25/20/15/15 retained. Missing sales/review/exact-ASIN-test facts unknown, not zero; factors are editorial judgment.",
+    "rank_limits": "Latest retrieved rank is December4 UTC, not December5. One consecutive observation signals entry/re-entry, not new launch, sustained momentum or sales. Search/AI activity is not product sales evidence.",
+    "publication": "Draft only; no main/live catalog, approved import ledger, deployment or social publication."
+  },
+  "candidates": [
+    {
+      "name": "HexClad 4.5 Qt Hybrid Nonstick Deep Sauté Frying Pan & Lid",
+      "asin": "B0D6HLG8V1",
+      "category": "Sauté pans",
+      "keyword": "4.5 quart deep saute pan with lid",
+      "status": "needs_amazon_verification",
+      "model": {
+        "value": null,
+        "status": "Exact US model unresolved. Secondary record gives QTSAUTE and CWSPLD45-C_UK; do not use a UK suffix as US model confirmation."
+      },
+      "variant": {
+        "capacity": "4.5 quarts",
+        "package": "One deep sauté pan and one glass lid",
+        "finish": "Silver/Stainless Steel",
+        "status": "Capacity/form and lid supported by indexed manufacturer family and secondary identity; exact current US Amazon package/coating generation not confirmed."
+      },
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "updated": "2026-12-04",
+          "evidence": "December4 UTC Cookware #7, absent prior daily snapshot; one consecutive observation within free window. Public product row exposes bare ASIN B0D6HLG8V1 beside its Amazon product link. This is entry/re-entry, not a launch, unit sales or sustained momentum; no Special Link clicked.",
+          "accessed": "2026-12-04",
+          "access_method": "Public search-indexed information only. Direct-page reading rules not established; no individual publisher or Amazon page fetched."
+        },
+        {
+          "publisher": "HexClad",
+          "url": "https://hexclad.com/collections/all/products/4-5qt-hybrid-deep-saute-pan-with-lid",
+          "updated": null,
+          "evidence": "Indexed maker selection identifies4.5-quart deep sauté form with lid and separate size choices. Family page cannot establish exact US ASIN generation or model. No coating chemistry, free-from, thermal-limit, performance or warranty claims imported.",
+          "accessed": "2026-12-04",
+          "access_method": "Public search-indexed information only. Direct-page reading rules not established; no individual publisher or Amazon page fetched."
+        },
+        {
+          "publisher": "Cookware Guide",
+          "url": "https://cookwareguide.net/best-hexclad-saute-pans/",
+          "updated": "2026-11-12",
+          "evidence": "Dated five-size editorial comparison includes4.5-quart deep sauté pan. Used as independent editorial topic interest only, not physical testing or exact-ASIN validation. No publisher verdict or descriptive claims copied.",
+          "accessed": "2026-12-04",
+          "access_method": "Public search-indexed information only. Direct-page reading rules not established; no individual publisher or Amazon page fetched."
+        },
+        {
+          "publisher": "PriceHistory.app",
+          "url": "https://pricehistory.app/p/hexclad-4-5-qt-hybrid-nonstick-deep-I09qPvce",
+          "updated": null,
+          "evidence": "Secondary identity assigns amazon.com product code B0D6HLG8V1 to4.5-quart deep sauté pan with one glass lid and Silver/Stainless Steel finish. Model fields QTSAUTE/CWSPLD45-C_UK do not confirm US model. Cached regional/offer/specification claims excluded; exact update unknown.",
+          "accessed": "2026-12-04",
+          "access_method": "Public search-indexed information only. Direct-page reading rules not established; no individual publisher or Amazon page fetched."
+        },
+        {
+          "publisher": "MerchantWords",
+          "url": "https://www.merchantwords.com/asin/us/B0D6HLG8V1",
+          "updated": null,
+          "evidence": "Public US ASIN reference with View on Amazon product link corroborates bare identifier. Search estimates and keyword metrics excluded; not a current offer, official API listing or seller confirmation. Update date unknown.",
+          "accessed": "2026-12-04",
+          "access_method": "Public search-indexed information only. Direct-page reading rules not established; no individual publisher or Amazon page fetched."
+        }
+      ],
+      "purpose": "A deeper lidded sauté-pan format for cooks comparing vessel depth, batch fit and storage with a shallow frying pan.",
+      "audience_fit": "Busy-family cooks planning covered dishes and comparing a mid-size deeper vessel with their existing shallow pans. Coverage should answer capacity and handling questions rather than repeat the existing HexClad fry-pan bundle.",
+      "buying_objections": [
+        "Nominal quart capacity does not tell a buyer how much usable surface or comfortable fill space a recipe needs; verify dimensions and instructions.",
+        "Confirm handle-to-handle width, weight and cabinet clearance before choosing a deeper vessel.",
+        "Pan and glass lid can have different care and operating limits; confirm exact-model instructions separately.",
+        "Coating generation and US model must be resolved before any material, thermal or compatibility claims.",
+        "An additional pan may duplicate existing cookware unless the deeper lidded shape addresses a specific recipe need."
+      ],
+      "dedup_note": "Exact ASIN absent from fresh main products/SiteStripe, competitor and50-item ledgers at PR62/63 heads, all69 open PR snapshots and112 Desk prior ASINs. No4.5-quart deep sauté form/model match found. Existing HexClad six-piece fry-pan/lid bundle B09ZBF3856 is a distinct shallow-pan package; family familiarity reduces gap score.",
+      "score": {
+        "scale": "0–5 comparative editorial heuristic, not forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.5,
+          "audience_fit": 4.1,
+          "purchase_intent": 4,
+          "content_gap": 3.4,
+          "affiliate_editorial_suitability": 3.7
+        },
+        "weighted_total": 3.77,
+        "rationale": "Recent category placement plus dated independent editorial coverage supports draft research. Single consecutive observation limits demand confidence. Depth/capacity/package questions give clear buyer intent, with reduced gap for related brand coverage and pending generation/offer/media checks."
+      },
+      "confidence": "Medium",
+      "demand_confidence": "Low",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "micrositeUrl": "https://cookware-sets-busy-families.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Deep Sauté Pan With Lid: Check Capacity, Handles and Storage First",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Comparing a 4.5-quart deep sauté pan with a shallow skillet? Start with your recipes, usable cooking space, lid needs and cabinet clearance. Save this checklist before adding another pan.",
+        "destination": "https://kitchenfindsfavorites.com/picks/hexclad-4-5-quart-deep-saute-pan-with-lid/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Cookware Comparisons & Family Meal Prep",
+        "image_brief": "Create original1000×1500 realistic illustration of an unbranded deep silver sauté pan with generic glass lid beside a shallow skillet, empty and cold. Prominent label Similar item shown. Do not reproduce HexClad's surface pattern or packaging, Amazon imagery or competitor photos. Retain creator/license/attribution allowing commercial site, Pin and video reuse. No asset created or cleared.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute buyer-planning production brief: Deep Sauté Pan or Shallow Skillet? Use original cold-vessel illustrations to connect recipe volume, usable surface, fill space, lid/handle clearance and storage. Explain why quart capacity alone is not a serving guarantee. No invented testing, coating, heat-limit or food-performance claims.",
+      "publication_holds": [
+        "Authorized exact US Amazon ASIN/model/generation/variant/package/current seller and offer verification.",
+        "Resolve US model versus secondary UK-suffix field; confirm exact coating generation and separate pan/lid instructions before technical claims.",
+        "Matching /picks/ product page pending; existing microsite is topical context only.",
+        "Original/licensed images and footage with documented commercial reuse rights pending."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "title": "Deep Sauté Pan or Shallow Skillet?",
+    "duration_seconds": 180,
+    "status": "production_brief_only",
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "brief": "Hook: what changes when a pan gets deeper? Show original generic cold vessels; display and voice affiliate disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "brief": "Map recipe type to vessel shape without promising servings or food performance. Explain capacity is not usable cooking surface."
+      },
+      {
+        "seconds": "55–90",
+        "brief": "Illustrate cooking area and fill/headroom concepts. No exact product dimensions until verified; schematic labels remain illustrative."
+      },
+      {
+        "seconds": "90–125",
+        "brief": "Show lid, main/helper handle and cabinet clearance questions. Avoid lifting/comfort claims without actual cleared footage and confirmed weight."
+      },
+      {
+        "seconds": "125–155",
+        "brief": "Explain why exact US model and coating generation matter; check pan and lid instructions separately. No thermal, health, free-from or compatibility claims."
+      },
+      {
+        "seconds": "155–177",
+        "brief": "Recap recipe/fit/storage checklist and route to matching KFF page only once it exists. Describe rank as December4 third-party observation, never sales."
+      },
+      {
+        "seconds": "177–180",
+        "brief": "Three-second end card: kitchenfindsfavorites.com and all verified current social URLs; confirm profiles during production."
+      }
+    ],
+    "media": "Original/licensed real footage or realistic visuals; label stand-ins Similar item shown. Retain commercial site/Pin/video reuse rights and attribution."
+  }
+}
