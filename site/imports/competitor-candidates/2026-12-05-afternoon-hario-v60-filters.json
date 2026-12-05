@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-05",
+  "batch": "afternoon",
+  "marketplace": "US",
+  "status": "research_draft",
+  "candidate_count": 1,
+  "methodology": {
+    "access": "Selected public search-indexed records only; no direct Amazon/publisher-page requests, scraping, bypass, Special Link clicks, purchases, paid credits or new API connection.",
+    "dedup": "Fresh main products/SiteStripe; competitor and50-item ledgers at PR62/63 heads because absent on main; all71 open PR snapshots and114 prior Desk ASINs plus exact model/form. Prior Moccamaster candidate acknowledged, not repeated.",
+    "scoring": "Existing50-item weights25/25/20/15/15 retained. Missing sales/review/exact-ASIN-testing data remain unknown. Comparative factor ratings are editorial judgment.",
+    "rank_limits": "December5 Appliances rank is a publisher observation, not Kitchen department rank, unit sales or acceleration. August editorial context is historical; no physical test adopted.",
+    "publication": "Research draft only; main/live catalog, approved SiteStripe ledger, deployment and social channels unchanged."
+  },
+  "candidates": [
+    {
+      "name": "Hario V60 Paper Coffee Filter, Size 02, Natural, 200ct",
+      "asin": "B073RWF7NT",
+      "category": "Pour-over coffee accessories",
+      "keyword": "Hario V60 size 02 natural paper coffee filters 200 count",
+      "status": "needs_amazon_verification",
+      "model": {
+        "value": "VCF-02-100M-2S",
+        "status": "Secondary ASIN mapping only. Hario USA lists base VCF-02-100M within its02 family; exact2S two-pack mapping needs authorized confirmation."
+      },
+      "variant": {
+        "dripper_size": "02",
+        "color": "Natural Brown",
+        "indexed_total_count": 200,
+        "indexed_pack_count": 2,
+        "indexed_count_per_pack": 100,
+        "status": "Secondary identity supports2×100/200ct. Primary page offers100ct family variants, so exact Amazon two-pack/current selection unconfirmed."
+      },
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/hi/13397451-appliances/",
+          "updated": "2026-12-05",
+          "evidence": "December5 UTC Appliances #14, down one position from previous snapshot; seven consecutive observations in recent window. Public row names Size02 Natural200ct and ASIN. Appliances rank is not Kitchen rank, unit sales or growth.",
+          "accessed": "2026-12-05",
+          "access_method": "Public search-indexed information only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        },
+        {
+          "publisher": "Hario USA",
+          "url": "https://www.hario-usa.com/products/copy-of-paper-filter-for-01-drippers",
+          "updated": null,
+          "evidence": "Despite legacy URL wording, page title is V60 Paper Filter for02 Size Dripper. Indexed maker options include Natural Brown100ct/02 and family product numberVCF-02-100M. Primary supports intended02 V60 form, not exact200ct ASIN bundle or current purchase option. No taste/flow/chemical/environmental claim adopted.",
+          "accessed": "2026-12-05",
+          "access_method": "Public search-indexed information only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        },
+        {
+          "publisher": "Kissa Lab",
+          "url": "https://www.kissalab.com/posts/japanese-coffee-filters/",
+          "updated": "2026-08-21",
+          "evidence": "Dated Japanese filter comparison includes natural-brown VCF-02-100M alongside other shapes/brands. Publisher explicitly describes specification/reviewer-based research rather than controlled paper testing. This is historical independent editorial context, not exact200ct-ASIN testing or current demand velocity. No outcome, recommendation or descriptive claim copied.",
+          "accessed": "2026-12-05",
+          "access_method": "Public search-indexed information only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        },
+        {
+          "publisher": "Desertcart",
+          "url": "https://www.desertcart.co.il/products/47640520-v60-paper-coffee-filter-size-02-natural-200ct",
+          "updated": null,
+          "evidence": "Secondary identity connects B073RWF7NT with VCF-02-100M-2S and200ct package. Regional reseller record cannot establish current US Amazon package, seller or offer; no technical/merchant/review claims imported.",
+          "accessed": "2026-12-05",
+          "access_method": "Public search-indexed information only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        },
+        {
+          "publisher": "Milkwood Restaurant",
+          "url": "https://milkwoodrestaurant.com/home-manual-brewing-tools/",
+          "updated": null,
+          "evidence": "Historical public editorial page exposes a US Amazon/dp/B073RWF7NT link for Size02 Natural200-count filters. Used solely to extract bare ASIN from product link; all tracking parameters removed. Exact publication date unknown; competitor prose, Amazon-hosted imagery and affiliate markup excluded.",
+          "accessed": "2026-12-05",
+          "access_method": "Public search-indexed information only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        }
+      ],
+      "purpose": "Replacement cone paper filters for V60 Size02 pour-over owners checking shape, color and package quantity.",
+      "audience_fit": "Manual pour-over owners assembling a coffee station or restocking a specific dripper. Distinct from the morning Moccamaster#4 automatic-brewer filter; frame the difference around brewer-specific labels and shopping identity, not a taste comparison.",
+      "buying_objections": [
+        "The label02 identifies a brewer/filter family, not a universal cone-filter standard; verify the exact dripper manual.",
+        "A200-count secondary listing may mean two100-count packs; confirm the selected Amazon total and packaging.",
+        "Natural-brown versus white and different pack formats can appear on the same manufacturer page; check the exact choice.",
+        "Disposable paper needs replenishment; do not promise better flavor, drainage or sustainability without suitable evidence."
+      ],
+      "dedup_note": "Absent by ASIN, VCF-02-100M-2S and V60 natural02 filter form from main catalog/SiteStripe, research ledgers at PR62/63 heads, all71 open PR snapshots and114 Desk prior ASINs. Morning85022 Moccamaster#4 is a different brewer family; related accessory content reduces gap score. Existing OXO jigger, glass dish and Bodum kettle excluded as repeats.",
+      "score": {
+        "scale": "0–5 comparative research heuristic, not sales forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.9,
+          "audience_fit": 3.8,
+          "purchase_intent": 4.1,
+          "content_gap": 3.1,
+          "affiliate_editorial_suitability": 3.5
+        },
+        "weighted_total": 3.74,
+        "rationale": "Seven recent third-party category observations support intake; dated independent comparative coverage is historical context, not current momentum. Exact replacement intent is clear, but narrow audience and related morning filter coverage limit gap. Bundle identity, offer and media remain unverified."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "micrositeUrl": "https://coffee-makers-first-apartments.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "V60 Size 02 Coffee Filters: Check Cone Shape, Pack Count and Fit",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Shopping for V60 Size 02 paper filters? Match the dripper model, natural or white paper, and total package count before ordering. Save this pour-over shopping checklist for your coffee station.",
+        "destination": "https://kitchenfindsfavorites.com/picks/hario-v60-size-02-natural-paper-filters-200-count/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Pour-Over Coffee & Coffee Station Ideas",
+        "image_brief": "Original1000×1500 realistic illustration of generic brown cone filters next to an empty manual dripper silhouette and a two-pack count diagram. Prominent Similar item shown label. Mark shapes illustrative; no claim of actual fit. No branded packaging, Amazon imagery or competitor images. Retain creator/license/attribution for commercial site, Pin and video reuse. No asset created or cleared.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute production brief: Coffee Filter Numbers Are Not a Universal Size Chart. Compare generic cone/flat-base outlines and brewer-specific labels, then show a200-versus2×100 package-count check using original cold-basket illustrations. No brewing demonstration, taste/flow test or cross-brand compatibility claim.",
+      "publication_holds": [
+        "Authorized current US Amazon ASIN/model/variant/two-pack total/current seller and offer verification.",
+        "Confirm manufacturer base model-to2S bundle relationship and exact dripper fit/current instructions.",
+        "Matching /picks/ product page pending; existing microsite is context only.",
+        "Original/licensed image/footage and documented commercial reuse rights pending."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "title": "Coffee Filter Numbers Are Not a Universal Size Chart",
+    "duration_seconds": 180,
+    "status": "production_brief_only",
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "brief": "Hook with02 and#4 labels on generic illustrations. Explain the need to check the brewer, not assume the numbers correspond. Display and voice disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "brief": "Show cone versus flat-base outlines, labeled illustrative and Similar item shown; no actual cross-brand fit demonstration."
+      },
+      {
+        "seconds": "55–90",
+        "brief": "Locate dripper model/manual before selecting paper. Hario primary page is02 despite legacy01 URL wording; never derive fit from URL alone."
+      },
+      {
+        "seconds": "90–125",
+        "brief": "Original count diagram: total200 versus2×100. Explain why maker100ct options do not verify current Amazon two-pack selection."
+      },
+      {
+        "seconds": "125–155",
+        "brief": "Check Natural Brown versus White and package/model suffix. No flavor, drainage, material-safety or environmental promises."
+      },
+      {
+        "seconds": "155–177",
+        "brief": "Recap exact model/shape/color/count checklist; link only after matching KFF page exists. Attribute dated rank to Appliances, not sales."
+      },
+      {
+        "seconds": "177–180",
+        "brief": "Three-second end card with kitchenfindsfavorites.com and all verified current social profile URLs, checked during production."
+      }
+    ],
+    "media": "Original/licensed real footage or realistic illustration; label stand-ins Similar item shown and retain commercial site/Pin/video rights and attribution."
+  }
+}
