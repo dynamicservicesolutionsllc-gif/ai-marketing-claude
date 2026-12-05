@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-05",
+  "batch": "morning",
+  "marketplace": "US",
+  "status": "research_draft",
+  "candidate_count": 1,
+  "methodology": {
+    "access": "Selected search-indexed public records only; no direct Amazon/publisher requests, scraping, bypass, Special Link clicks, purchases, paid credits or new API connection.",
+    "dedup": "Fresh main products/SiteStripe; research ledgers at PR62/63 heads because absent on main; all70 open PR snapshots and113 prior Desk ASINs; model85022 and filter form checked.",
+    "scoring": "Existing50-item25/25/20/15/15 framework retained. Missing unit-sales/review/exact-ASIN-testing facts remain null. Factors are editorial comparison judgments.",
+    "rank_limits": "Appliances category rank December5 UTC is a third-party observation, not Kitchen rank, unit sales or velocity. Editorial roundup is specification research, not physical testing.",
+    "publication": "Draft only; main/live catalog, approved SiteStripe, deployments and social channels unchanged."
+  },
+  "candidates": [
+    {
+      "name": "Technivorm Moccamaster #4 White Paper Filters, 100-count per box",
+      "asin": "B00G1IBP9U",
+      "category": "Coffee maker accessories",
+      "keyword": "Moccamaster number 4 paper coffee filters 100 count",
+      "status": "needs_amazon_verification",
+      "model": {
+        "value": "85022",
+        "status": "Manufacturer item number corroborated by secondary ASIN identity; current Amazon exact selection unconfirmed."
+      },
+      "variant": {
+        "size": "#4 cone",
+        "color": "White",
+        "filters_per_box": 100,
+        "box_count": null,
+        "status": "Manufacturer and indexed product identity support filter type and100 per box. Do not assume number of boxes in current Amazon purchase option."
+      },
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/hi/13397451-appliances/",
+          "updated": "2026-12-05",
+          "evidence": "December5 UTC Appliances #63, up one position from preceding snapshot, seven consecutive observations Nov29–Dec5. Public product row exposes B00G1IBP9U beside its Amazon product link. Rank belongs to Appliances, not Kitchen department or coffee-filter subcategory, and is not unit sales or sales acceleration.",
+          "accessed": "2026-12-05",
+          "access_method": "Public search-indexed evidence only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        },
+        {
+          "publisher": "Moccamaster USA",
+          "url": "https://us.moccamaster.com/collections/standard-brewer-accessories/products/4-coffee-filters-white-paper",
+          "updated": null,
+          "evidence": "Manufacturer identifies item85022 as#4 cone white paper filters,100 per box, for its1L and1.25L brewers. Primary fit information is limited to that maker statement; no universal compatibility, taste, chemical or environmental claim adopted.",
+          "accessed": "2026-12-05",
+          "access_method": "Public search-indexed evidence only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        },
+        {
+          "publisher": "Coffee Brew Advisor",
+          "url": "https://coffeebrewadvisor.com/technivorm-moccamaster-coffee-filters/",
+          "updated": "2026-11",
+          "update_precision": "month",
+          "evidence": "Claire Whitaker's November2026 seven-option roundup includes the#4 white100-per-box item separately from multi-box85022 offers. Article describes listing-specification and owner-feedback research, not hands-on testing. Used only as independent editorial attention; recommendations, feedback and product claims not copied.",
+          "accessed": "2026-12-05",
+          "access_method": "Public search-indexed evidence only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        },
+        {
+          "publisher": "PriceHistory.app",
+          "url": "https://pricehistory.app/p/technivorm-4-coffee-filters-85022-box-100-DAqSwq2h",
+          "updated": null,
+          "evidence": "Secondary product reference associates B00G1IBP9U with Technivorm#4 filters85022,box of100. Cached secondary identity is not current US Amazon package/seller/offer confirmation. Prices and reviews excluded.",
+          "accessed": "2026-12-05",
+          "access_method": "Public search-indexed evidence only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        },
+        {
+          "publisher": "Moccamaster USA",
+          "url": "https://us.moccamaster.com/products/1-cup-one-filters-white-paper",
+          "updated": null,
+          "evidence": "Manufacturer has a separate#1 Cup-One item85090 with80 per box. Confirms the need for brewer-specific size checking; do not conflate this with the#4 candidate.",
+          "accessed": "2026-12-05",
+          "access_method": "Public search-indexed evidence only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        }
+      ],
+      "purpose": "Replacement paper filters for buyers checking a compatible Moccamaster brew basket and restocking the correct size/count.",
+      "audience_fit": "Existing drip-coffee owners with a specific filter need. Useful accessory context for KFF's coffee-maker microsites; this is a fit-and-restock decision rather than another brewer purchase.",
+      "buying_objections": [
+        "Confirm the exact brewer model and manual before choosing#4; Cup-One and Grand models use other filter formats.",
+        "100 per box does not establish how many boxes the selected Amazon offer includes; verify total count.",
+        "Disposable filters need replenishment and dry storage; consider whether paper fits the buyer's cleanup routine.",
+        "Do not infer better taste, flow or brewing results from maker branding or editorial inclusion."
+      ],
+      "dedup_note": "Unique ASIN/model85022/#4 paper-filter form against main catalog/SiteStripe, competitor and50-item ledgers on PR62/63 heads, all70 open PR snapshots and113 prior Desk ASINs. Cuisinart can opener and Lodge griddle were excluded as repeats.",
+      "score": {
+        "scale": "0–5 comparative editorial heuristic, not conversion forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.9,
+          "audience_fit": 4,
+          "purchase_intent": 4.2,
+          "content_gap": 3.8,
+          "affiliate_editorial_suitability": 3.5
+        },
+        "weighted_total": 3.91,
+        "rationale": "Seven recent third-party category observations and independent editorial inclusion support research intake. Exact replacement intent and an uncovered accessory question fit existing coffee content. Narrow owner audience, consumable format and pending package/offer/media clearance limit suitability."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "micrositeUrl": "https://coffee-makers-busy-families.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Coffee Filter Sizes: Check #4 Cone Fit Before Restocking",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Restocking Moccamaster coffee filters? Match your brewer's basket and manual, then check the filter size, count per box and number of boxes. Save this checklist before your next coffee-supply order.",
+        "destination": "https://kitchenfindsfavorites.com/picks/moccamaster-number-4-white-paper-filters-100-count/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Coffee Makers & Coffee Station Essentials",
+        "image_brief": "Create an original1000×1500 realistic illustration of generic white cone paper filters beside an empty brew-basket silhouette and a handwritten-style size checklist. Prominent label Similar item shown. No branded packaging, Amazon imagery or competitor photos. Retain creator/license/attribution permitting commercial site, Pin and video reuse. No asset produced or cleared yet.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute production brief: Match the Filter Before You Restock. Original cold-basket illustrations distinguish cone/flat-bottom formats and model-specific sizing, explain filters-per-box versus box count, and end with a manual-and-package checklist. No taste test, brew-performance, savings, health or universal-fit claims.",
+      "publication_holds": [
+        "Authorized current US Amazon ASIN/model/variant/number-of-boxes/current seller and offer verification.",
+        "Confirm exact brewer compatibility and current instructions before publishing a model-specific fit guide.",
+        "Matching /picks/ page pending; existing coffee microsite is only a topical match.",
+        "Original/licensed images and footage with documented commercial reuse rights pending."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "title": "Match the Filter Before You Restock",
+    "duration_seconds": 180,
+    "status": "production_brief_only",
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "brief": "Hook with original cold-basket/filter illustration: the brand name alone is not the size. Display and voice affiliate disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "brief": "Illustrate cone versus flat-bottom forms generically. Label Similar item shown; no real-brewer fit demonstration implied."
+      },
+      {
+        "seconds": "55–90",
+        "brief": "Show where to find brewer model/manual. Explain maker lists this#4 item for1L/1.25L brewers and has a separate Cup-One item; verify exact model before final overlays."
+      },
+      {
+        "seconds": "90–125",
+        "brief": "Use an original package-count diagram: filters per box versus number of boxes. Do not assert current Amazon package selection."
+      },
+      {
+        "seconds": "125–155",
+        "brief": "Discuss storage and replenishment questions without invented savings, taste, flow or environmental claims."
+      },
+      {
+        "seconds": "155–177",
+        "brief": "Recap model/size/count checklist; use matching KFF page only after it exists. Attribute rank to December5 Appliances snapshot, not sales."
+      },
+      {
+        "seconds": "177–180",
+        "brief": "Three-second end card: kitchenfindsfavorites.com plus all verified current social URLs, checked during production."
+      }
+    ],
+    "media": "Original/licensed real footage or realistic illustrations; generic stand-ins labeled Similar item shown. Retain commercial site/Pin/video rights and attribution."
+  }
+}
