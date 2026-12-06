@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-05",
+  "batch": "evening",
+  "marketplace": "US",
+  "status": "research_draft",
+  "candidate_count": 1,
+  "methodology": {
+    "access": "Selected public search-indexed information only; no direct Amazon/publisher-page requests, scraping, access bypass, Special Link clicks, purchase, paid credits or new API connection.",
+    "dedup": "Fresh main products/SiteStripe, competitor and50-item ledgers at PR62/63 heads because absent on main, all72 open PR snapshots and115 prior Desk ASINs; standalone package distinct from existing pan set.",
+    "scoring": "Existing50-item25/25/20/15/15 framework retained. Missing sales/review/exact-ASIN-testing facts unknown; factor values are editorial judgment, not predictions.",
+    "rank_limits": "December5 UTC rank and decline are historical third-party observations, not sales or sustained demand. No later snapshot claimed.",
+    "publication": "Draft only; no main/live catalog, approved SiteStripe, deployment or social changes."
+  },
+  "candidates": [
+    {
+      "name": "T-fal Ultimate Hard Anodized Nonstick Fry Pan With Lid, 12 Inch, Onyx",
+      "asin": "B00EXLOVU2",
+      "category": "Covered frying pans",
+      "keyword": "T fal Ultimate 12 inch nonstick frying pan with lid",
+      "status": "needs_amazon_verification",
+      "model": {
+        "value": null,
+        "status": "Secondary identity conflicts: E91898/E9189874 versus E76598. Do not treat these as equivalent without authorized current-model confirmation."
+      },
+      "variant": {
+        "size": "12-inch",
+        "finish": "Onyx",
+        "package": "Fry pan with lid",
+        "pack_count": null,
+        "status": "Supported by indexed product-row title; older identity records also say Black or Gray. Current US model/finish/package selection remains unresolved."
+      },
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "updated": "2026-12-05",
+          "evidence": "December5 UTC Cookware#57, down2 positions from prior snapshot,2 consecutive observations. Dated third-party position is not unit sales or sustained growth. Public row identifies the exact ASIN/12-inch covered format; ratings/prices/reviews excluded.",
+          "accessed": "2026-12-05",
+          "access_method": "Public search-indexed evidence only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        },
+        {
+          "publisher": "T-fal",
+          "url": "https://www.t-fal.com/aboutnonstick",
+          "updated": null,
+          "evidence": "Manufacturer coating disclosure includes Ultimate Hard Anodized among PTFE-coated product lines. This is family-level context, not exact ASIN model/generation confirmation. Do not describe this candidate as PFAS-free or transfer unrelated ceramic-line properties.",
+          "accessed": "2026-12-05",
+          "access_method": "Public search-indexed evidence only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        },
+        {
+          "publisher": "SoleFoodKitchen",
+          "url": "https://solefoodkitchen.com/best-t-fal-frying-pan",
+          "updated": "2026-11-09",
+          "evidence": "Ellen Sato's dated lineup roundup includes Ultimate Hard Anodized12-inch pan with lid. Independent editorial inclusion only; exact ASIN physical testing not established. No recommendation, material-safety or performance verdict copied.",
+          "accessed": "2026-12-05",
+          "access_method": "Public search-indexed evidence only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        },
+        {
+          "publisher": "Desertcart",
+          "url": "https://www.desertcart.in/products/257682613-ultimate-hard-anodized-nonstick-fry-pan-with-lid-12-inch",
+          "updated": null,
+          "evidence": "Secondary ASIN identity lists E91898/E9189874 and E76598 with contradictory hand-wash/dishwasher and compatibility fields. These conflicts are verification blockers, not facts to reconcile by inference. Regional merchant, offer, ratings and reviews excluded.",
+          "accessed": "2026-12-05",
+          "access_method": "Public search-indexed evidence only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        },
+        {
+          "publisher": "FenrisFour",
+          "url": "https://www.fenrisfour.com/best-non-stick-pans/?p=9102",
+          "updated": null,
+          "evidence": "Public indexed roundup exposes https://www.amazon.com/dp/B00EXLOVU2. Used solely for bare ASIN from public product link; exact publication date unknown. No article recommendation, prose or images imported.",
+          "accessed": "2026-12-05",
+          "access_method": "Public search-indexed evidence only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        },
+        {
+          "publisher": "T-fal",
+          "url": "https://www.t-fal.com/ultimate-hard-anodized-non-stick-cookware-2-piece-frypan-set.html",
+          "updated": null,
+          "evidence": "Related manufacturer two-pan set has10/12-inch frypans. Confirms a similarly named family exists, not equivalence to this separately listed covered pan; no set specifications, heat limits or compatibility transferred.",
+          "accessed": "2026-12-05",
+          "access_method": "Public search-indexed evidence only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        }
+      ],
+      "purpose": "A separately listed covered nonstick frying-pan purchase for a buyer comparing package identity and current care requirements.",
+      "audience_fit": "Home cooks who need one covered pan rather than a cookware bundle. Existing T-fal pan-set coverage reduces the content gap; this draft should answer exact-model/package questions rather than repeat a brand recommendation.",
+      "buying_objections": [
+        "Confirm exact model/generation before choosing by the Ultimate family name; similarly named ceramic and hard-anodized products have different disclosures.",
+        "Resolve conflicting finish labels and whether the current package contains the expected lid.",
+        "Confirm separate pan/lid instructions and cooktop compatibility from the exact current model; secondary fields disagree.",
+        "Check usable cooking area, handle clearance and storage before choosing nominal12-inch size.",
+        "If an existing set already contains a suitable covered pan, a standalone replacement may duplicate the same need."
+      ],
+      "dedup_note": "New exact ASIN and covered standalone package against main products/SiteStripe, prior ledgers at PR62/63 heads,72 open PR snapshots and115 Desk prior ASINs. Existing B07H18G2P4 is a T-fal fry-pan set; related family coverage is explicitly reflected in lower gap score. KitchenAid mitt/pot-holder variants excluded as duplicates.",
+      "score": {
+        "scale": "0–5 editorial comparison heuristic, not sales forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.3,
+          "audience_fit": 4.1,
+          "purchase_intent": 4,
+          "content_gap": 2.8,
+          "affiliate_editorial_suitability": 3.3
+        },
+        "weighted_total": 3.57,
+        "rationale": "Recent rank and dated independent editorial inclusion support research intake. Two-day persistence and worsening position limit demand confidence. Exact replacement intent fits KFF but related pan-set coverage and unresolved identity/care fields lower gap/suitability."
+      },
+      "confidence": "Medium",
+      "demand_confidence": "Low",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "micrositeUrl": "https://cookware-sets-busy-families.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "12-Inch Covered Frying Pan: Check the Model Before Choosing",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Comparing a covered nonstick frying pan? Check the exact model, included lid, cooktop fit and separate pan-and-lid care instructions. Save this checklist before choosing a replacement.",
+        "destination": "https://kitchenfindsfavorites.com/picks/t-fal-ultimate-hard-anodized-12-inch-covered-fry-pan/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Cookware Comparisons & Family Cooking",
+        "image_brief": "Original1000×1500 realistic illustration of a generic dark covered skillet beside a model-label checklist. Prominent Similar item shown label. No branded packaging, Thermo-Spot imitation, Amazon imagery or competitor photos. Retain creator/license/attribution allowing commercial site, Pin and video reuse. No asset created or cleared.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute production brief: The Pan Name Is Not the Model Number. Original cold-pan and package-label illustrations show why shoppers should separate family names, exact model, included lid, care instructions and cooktop fit. No cooking test, heat limit, coating safety, health or performance promises.",
+      "publication_holds": [
+        "Authorized current US Amazon exact ASIN/model/generation/finish/package/current seller and offer verification.",
+        "Resolve E91898/E9189874/E76598, finish and care/compatibility conflicts with exact manufacturer documentation.",
+        "Matching /picks/ page pending; related microsite only supplies topical context.",
+        "Original/licensed image and footage plus documented commercial reuse rights pending."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "title": "The Pan Name Is Not the Model Number",
+    "duration_seconds": 180,
+    "status": "production_brief_only",
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "brief": "Hook with original cold-pan/package-label visual: a family name is only the starting point. Display and voice disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "brief": "Illustrate family name versus exact model and package identifiers. Avoid presenting conflicting model codes as equivalent."
+      },
+      {
+        "seconds": "55–90",
+        "brief": "Show standalone covered-pan versus bundle shopping questions; acknowledge existing pan-set coverage."
+      },
+      {
+        "seconds": "90–125",
+        "brief": "Separate included lid, finish and care checks. Do not publish technical instructions until exact model is resolved."
+      },
+      {
+        "seconds": "125–155",
+        "brief": "Check burner/cabinet fit and current manufacturer disclosures. No universal compatibility, thermal limits, health or free-from claims."
+      },
+      {
+        "seconds": "155–177",
+        "brief": "Recap model/package/instructions checklist; route only after matching KFF page exists. Rank is a dated publisher observation, not sales."
+      },
+      {
+        "seconds": "177–180",
+        "brief": "Three-second end card with kitchenfindsfavorites.com and all verified current social profile URLs, checked during production."
+      }
+    ],
+    "media": "Original/licensed real footage or realistic illustration; generic stand-ins labeled Similar item shown. Retain commercial site/Pin/video reuse rights and attribution."
+  }
+}
