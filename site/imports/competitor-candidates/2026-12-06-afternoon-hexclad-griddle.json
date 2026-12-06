@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "batch_name": "2026-12-06 afternoon US kitchen research",
+  "created": "2026-12-06",
+  "marketplace": "US",
+  "status": "research_draft_only",
+  "candidate_count": 1,
+  "methodology": {
+    "deduplication": "Checked main products.json and sitestripe.json, both research ledgers in open PR heads because absent on main, all 74 open PR snapshots, and Desk priorAsins (119).",
+    "source_policy": "Selected public search-indexed information only. No direct source page access without established rules, no Amazon scraping or automatic affiliate clicks, no paid credits or API usage.",
+    "scoring": "Demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%; missing measurements remain unknown; score is heuristic.",
+    "demand_limits": "Rank is an imperfect third-party category observation. Estimated unit sales unknown; no guarantee of conversion.",
+    "publication_gate": "Exact listing identity, generation/variant and offer require authorized verification. Keep outside live catalog and approved SiteStripe ledger. Destination and media rights pending."
+  },
+  "candidates": [
+    {
+      "name": "HexClad 13\" Hybrid Nonstick Griddle Pan",
+      "asin": "B0CQQVLZY7",
+      "variant": {
+        "size": "13-inch",
+        "pack_count": 1,
+        "status": "13-inch single-pan identity supported by public roundup and maker family; exact current Amazon generation and offer unverified"
+      },
+      "category": "Griddle pans",
+      "keyword": "13 inch round griddle pan for breakfast",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "updated": "2026-12-06",
+          "evidence": "Third-party US Cookware snapshot places this ASIN at 70, versus 90 on December 5, with three observed days. Ordinal category positions are not unit sales; underlying collection and completeness were not independently audited.",
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed information only; direct page access rules were not established, so no direct reading or crawling. No Amazon requests or affiliate clicks."
+        },
+        {
+          "publisher": "HexClad",
+          "url": "https://hexclad.com/products/hybrid-griddle-pan-13in",
+          "updated": null,
+          "evidence": "Official product family identifies a 13-inch round griddle intended for flat-surface cooking. Current family page and older support measurements differ; no current coating, heat limit, weight, compatibility or warranty claim is assigned to this ASIN.",
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed information only; direct page access rules were not established, so no direct reading or crawling. No Amazon requests or affiliate clicks."
+        },
+        {
+          "publisher": "FenrisFour",
+          "url": "https://www.fenrisfour.com/best-grill-pans/",
+          "updated": null,
+          "evidence": "Search-indexed affiliate roundup includes a single 13-inch HexClad griddle and exposes a public Amazon /dp/B0CQQVLZY7 link. Index reports publication last month; exact update day unknown. Inclusion is discovery evidence, not a demonstrated independent physical test.",
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed information only; direct page access rules were not established, so no direct reading or crawling. No Amazon requests or affiliate clicks."
+        },
+        {
+          "publisher": "Served By Sammy",
+          "url": "https://servedbysammy.com/easy-protein-pancakes-recipe/",
+          "updated": null,
+          "evidence": "Public indexed recipe page exposes an Amazon product link containing B0CQQVLZY7, independently corroborating the bare identifier. Exact publication/update date unknown; recipe and health claims are not adopted.",
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed information only; direct page access rules were not established, so no direct reading or crawling. No Amazon requests or affiliate clicks."
+        },
+        {
+          "publisher": "HexClad Support",
+          "url": "https://support.hexclad.com/en_us/hexclad-cookware-sizes-dimensions-rkhSEp91o",
+          "updated": null,
+          "evidence": "Official support lists a 13-inch hybrid griddle. Measurements differ from the current product page, so exact generation and specifications remain unknown.",
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed information only; direct page access rules were not established, so no direct reading or crawling. No Amazon requests or affiliate clicks."
+        }
+      ],
+      "purpose": "Evaluate a low-sided round cooking surface for breakfast foods and tortillas.",
+      "audience_fit": "Home cooks comparing a dedicated breakfast griddle with a skillet, including households that value easier spatula access. Suitability for users with limited grip strength requires actual handling, not assumptions.",
+      "buying_objections": [
+        "Does another pan earn its storage space when a skillet is already owned?",
+        "Measure cooktop and cabinet space and assess handle clearance before purchase.",
+        "Low sides may be less useful for saucy foods or containing splatter; confirm actual geometry.",
+        "Check exact coating generation, care instructions and seller-specific warranty eligibility through an authorized source."
+      ],
+      "dedup_note": "ASIN absent from main products and SiteStripe, research ledgers recovered from open PR heads, all 74 open PR snapshots, and 119 Desk prior ASINs. Existing HexClad bundle/deep saute and Lodge rectangular griddle are related coverage, not this 13-inch single round pan.",
+      "score": {
+        "scale": "0–5 comparative editorial heuristic, not conversion prediction",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.7,
+          "audience_fit": 4,
+          "purchase_intent": 3.8,
+          "content_gap": 3,
+          "affiliate_editorial_suitability": 3.6
+        },
+        "weighted_total": 3.68,
+        "rationale": "Recent rank snapshot helps demand evidence but only three observations and no unit data. Breakfast comparison has clear buyer intent; related cookware coverage reduces the gap. Unresolved generation limits suitability and confidence."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "demand_confidence": "Low",
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "micrositeUrl": "https://cookware-sets-busy-families.kitchenfindsfavorites.com/",
+      "microsite_match_note": "Related cookware audience only; single griddle is not a cookware set. A contextual comparison link may fit after editorial review.",
+      "pinterest": {
+        "title": "Round Griddle vs Skillet: What to Check for Breakfast Prep",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Comparing a 13-inch round griddle with your everyday skillet? Plan around spatula access, cooktop space, storage and the meals you make most. Our Kitchen Finds & Favorites guide will help you decide what to check before adding another pan.",
+        "destination": "https://kitchenfindsfavorites.com/picks/hexclad-13-inch-hybrid-griddle-pan/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Kitchen Cookware & Breakfast Ideas",
+        "image_brief": "Original 1000×1500 realistic illustration of a generic unbranded round low-sided pan next to a deeper skillet on an unlit counter. Show a spatula and tape measure for decision context. Prominent label: Similar item shown. Do not imitate HexClad surface pattern or packaging. Use no competitor or Amazon imagery. Document commercial rights for site, Pin and video before production.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute original comparison brief: Round Griddle or Skillet for Breakfast? Explain shape, spatula access, cooktop fit, storage and liquid containment using generic original illustrations. No claimed hands-on performance, current offer or coating-generation claims; verify listing and rights before production.",
+      "publication_holds": [
+        "needs_amazon_verification: exact US ASIN title, current variant/generation, seller, availability and current offer",
+        "Resolve maker product/support specification differences against exact listing and packaging.",
+        "No approved affiliate link created; SiteStripe ledger untouched.",
+        "Destination pending until matching public page exists.",
+        "No original/licensed asset produced or cleared; no Pin or video published."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B0CQQVLZY7",
+    "title": "Round Griddle or Skillet for Breakfast?",
+    "duration_seconds": 180,
+    "status": "production_brief_only",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "brief": "Open on original generic pan illustrations: which shape suits the breakfast you make?"
+      },
+      {
+        "seconds": "20–55",
+        "brief": "Show side-profile diagrams comparing utensil access and liquid containment. State these are shape considerations, not product performance results."
+      },
+      {
+        "seconds": "55–90",
+        "brief": "Measure cooktop clearance and usable cooking space only after obtaining the verified exact pan; leave numbers blank until then."
+      },
+      {
+        "seconds": "90–125",
+        "brief": "Show cabinet planning and handle clearance. Discuss whether an existing skillet already does the job; make no grip-strength or ergonomic promise."
+      },
+      {
+        "seconds": "125–155",
+        "brief": "Explain coating generation and care questions to resolve from exact authorized listing and manufacturer documentation. No transferred heat or health claims."
+      },
+      {
+        "seconds": "155–177",
+        "brief": "Conditional verdict: consider a dedicated low-sided surface if breakfast handling and storage justify it; compare verified alternatives before selection."
+      },
+      {
+        "seconds": "177–180",
+        "brief": "Three-second end card with KFF website, verified current social links and CTA; retain affiliate disclosure in caption and on-screen where required."
+      }
+    ],
+    "rights_and_integrity": "Original/licensed realistic visuals only, generic illustrations labeled Similar item shown. No competitor imagery, invented demonstrations, quoted reviews, prices or claims. No completed MP4 or verified hands-on test represented."
+  }
+}
