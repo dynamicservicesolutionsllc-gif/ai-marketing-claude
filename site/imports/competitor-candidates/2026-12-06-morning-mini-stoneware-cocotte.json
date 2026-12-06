@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-06",
+  "batch": "morning",
+  "marketplace": "US",
+  "status": "research_draft",
+  "candidate_count": 1,
+  "methodology": {
+    "access": "Selected public search-indexed information only; no direct Amazon/publisher-page requests, scraping, bypass, Special Link clicks, purchases, paid credits or new API connection.",
+    "dedup": "Fresh main products/SiteStripe; competitor and50-item ledgers at PR62/63 heads because absent on main; all73 open PR snapshots and116 prior Desk ASINs. Exact form/model/ASIN checked.",
+    "scoring": "Existing50-item25/25/20/15/15 weights retained. Missing sales/review/exact-ASIN-testing data unknown, not zero; factors are editorial judgment.",
+    "rank_limits": "December6 UTC Cookware position is a historical publisher observation, not unit sales or conversion. Manufacturer stock messages in old indexed pages not used as current offers.",
+    "publication": "Research draft only; main/live catalog, approved SiteStripe, deployments and social accounts unchanged."
+  },
+  "candidates": [
+    {
+      "name": "Le Creuset Stoneware Mini Round Cocotte, 8 oz., Artichaut",
+      "asin": "B08DTJQ1ZC",
+      "category": "Small stoneware baking dishes",
+      "keyword": "8 ounce stoneware mini cocotte with lid",
+      "status": "needs_amazon_verification",
+      "model": {
+        "manufacturer_sku": "71901125795131",
+        "secondary_model": "PG1160T-08795",
+        "status": "Maker SKU supports Artichaut8-fluid-ounce selection; secondary ASIN model differs. Equivalence/generation not confirmed."
+      },
+      "variant": {
+        "capacity": "8 fluid ounces",
+        "color": "Artichaut",
+        "material": "Stoneware",
+        "unit_count": null,
+        "status": "Manufacturer/indexed ASIN identity support capacity/color/material. Exact current Amazon package and lid/unit count unconfirmed."
+      },
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "updated": "2026-12-06",
+          "evidence": "December6 UTC Cookware#11 versus#22 prior day;7 consecutive observations in recent window. Dated category position, not unit sales, revenue or conversion. Public row exposes exact ASIN/8oz/Artichaut identity; ratings/prices/reviews excluded.",
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed evidence only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        },
+        {
+          "publisher": "Le Creuset",
+          "url": "https://www.lecreuset.com/mini-round-cocotte-artichaut/71901125795131.html",
+          "updated": null,
+          "evidence": "Maker SKU71901125795131 identifies8-fluid-ounce Artichaut stoneware, distinct from14-ounce selection. Maker FAQ prohibits direct heating-element contact; do not portray it as stovetop cast iron. No heat-limit, performance, warranty or availability claims imported.",
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed evidence only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        },
+        {
+          "publisher": "Southern Living",
+          "url": "https://www.southernliving.com/amazon-top-100-gift-list-finds-under-25-november-2026-12275704",
+          "updated": "2026-11-30",
+          "evidence": "Dated independent gift roundup includes8-ounce mini cocotte family. Editorial attention only; exact Artichaut-ASIN testing unknown. No gift ranking, sale terms or functional verdict copied.",
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed evidence only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        },
+        {
+          "publisher": "Galleon",
+          "url": "https://www.galleon.ph/product/le-creuset-stoneware-mini-round-cocotte-8-oz-artichaut-B08DTJQ1ZC",
+          "updated": null,
+          "evidence": "Secondary identity connects ASIN to8oz Artichaut and modelPG1160T-08795. Not an exact maker-SKU equivalence or current US offer; regional delivery/merchant/technical fields excluded.",
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed evidence only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        },
+        {
+          "publisher": "Yahoo Lifestyle",
+          "url": "https://www.yahoo.com/lifestyle/still-dont-le-creuset-pot-183500054.html",
+          "updated": null,
+          "evidence": "Historical indexed editorial link exposes bare ASIN; used solely for identifier, not current listing or offer.",
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed evidence only; direct-page reading rules not established, so no individual source or Amazon page fetched."
+        }
+      ],
+      "purpose": "A small covered stoneware dish for buyers comparing portion capacity and serving/baking format with larger cookware.",
+      "audience_fit": "Small-household cooks and gift shoppers who need a genuinely small dish. Existing Dutch-oven content is a useful contrast, but a stoneware mini cocotte should not be marketed as a small stovetop cast-iron pot.",
+      "buying_objections": [
+        "8 fluid ounces is a small nominal capacity, not a full-meal or serving-size guarantee; compare the intended recipe and usable fill space.",
+        "Stoneware and cast iron need different handling; manufacturer prohibits direct contact with a heating element.",
+        "Confirm one cocotte versus a multi-unit package, included lid and exact current Amazon variant.",
+        "Check handle/lid storage clearance and current care instructions; no performance, durability or thermal claims are inferred."
+      ],
+      "dedup_note": "Unique exact ASIN, Artichaut8oz mini-cocotte form and model references against fresh main catalog/SiteStripe, research ledgers at PR62/63 heads,73 open PR snapshots and116 Desk prior ASINs. No mini-cocotte family match found; earlier large Dutch ovens are distinct products. Mr.Coffee warmer and small Cuisinart saucepan excluded as existing coverage.",
+      "score": {
+        "scale": "0–5 comparative editorial heuristic, not conversion forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 4.1,
+          "audience_fit": 3.9,
+          "purchase_intent": 3.8,
+          "content_gap": 4,
+          "affiliate_editorial_suitability": 3.6
+        },
+        "weighted_total": 3.9,
+        "rationale": "Seven recent category observations and November30 independent editorial inclusion support intake. Small-capacity/material distinction fills a useful gap, but narrow audience and unresolved current package/model equivalence/media rights limit suitability."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "micrositeUrl": "https://baking-pans-first-apartments.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "8-Ounce Mini Cocotte: Check Capacity and Stoneware Use Before Buying",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Considering a mini cocotte? Compare its small capacity with your recipe, check the material and included lid, and read the maker's care instructions. Save this checklist for small-dish shopping.",
+        "destination": "https://kitchenfindsfavorites.com/picks/le-creuset-stoneware-mini-cocotte-8-ounce-artichaut/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Small Baking Dishes & Kitchen Gift Ideas",
+        "image_brief": "Original1000×1500 realistic illustration of a generic small green covered ceramic dish beside a capacity checklist. Prominent Similar item shown label. No Le Creuset logo, packaging imitation, Amazon imagery or competitor photographs. Do not place it on a burner. Retain creator/license/attribution permitting commercial site, Pin and video reuse; no asset created/cleared yet.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute production brief: Mini Cocotte or Small Dutch Oven? Original cold-dish illustrations explain nominal8-fluid-ounce capacity, stoneware versus cast-iron identity, package/lid questions and storage fit. No cooking demonstration, heating test or serving guarantee; explicitly preserve maker's no-direct-heating-element instruction.",
+      "publication_holds": [
+        "Authorized current US Amazon exact ASIN/model/generation/Artichaut8oz/package/lid/unit count/current seller and offer verification.",
+        "Resolve makerSKU71901125795131 versus secondaryPG1160T-08795; confirm exact instructions and usable dimensions before production.",
+        "Matching /picks/ page pending; existing baking microsite is context only.",
+        "Original/licensed imagery and footage with documented commercial reuse rights pending."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "title": "Mini Cocotte or Small Dutch Oven?",
+    "duration_seconds": 180,
+    "status": "production_brief_only",
+    "disclosure": "#ad As an Amazon Associate I earn from qualifying purchases.",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "brief": "Hook: small green covered dishes can look alike but have different uses. Display/voice disclosure; show original cold-dish illustrations."
+      },
+      {
+        "seconds": "20–55",
+        "brief": "Explain nominal8-fluid-ounce capacity versus recipe/usable fill space. No actual portion demonstration or promised serving count."
+      },
+      {
+        "seconds": "55–90",
+        "brief": "Distinguish stoneware identity from cast iron. Preserve maker's no-direct-heating-element instruction; no burner or hot-plate scene."
+      },
+      {
+        "seconds": "90–125",
+        "brief": "Check exact color/size/model and lid/unit count. Maker8oz and14oz selections must not be conflated."
+      },
+      {
+        "seconds": "125–155",
+        "brief": "Illustrate storage and handling questions with generic empty dish. Verify current exact-model care before heated footage or technical overlays."
+      },
+      {
+        "seconds": "155–177",
+        "brief": "Recap capacity/material/package checklist; use matching KFF product destination only once it exists. Attribute rank as dated third-party position, not sales."
+      },
+      {
+        "seconds": "177–180",
+        "brief": "Three-second end card with kitchenfindsfavorites.com and all verified current social URLs, checked during production."
+      }
+    ],
+    "media": "Original/licensed real footage or realistic illustration; generic stand-ins labeled Similar item shown. Retain commercial site/Pin/video reuse rights and attribution."
+  }
+}
