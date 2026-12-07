@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "batch_name": "2026-12-07 morning US kitchen research",
+  "created": "2026-12-07",
+  "marketplace": "US",
+  "status": "research_draft_only",
+  "candidate_count": 1,
+  "methodology": {
+    "deduplication": "Refreshed main products.json/SiteStripe; competitor and 50-item ledgers 404 on main, retrieved actual contents from PR62/63 heads. All 76 open PR snapshots and 122 Desk ASINs checked.",
+    "scoring": "User 50-item framework: demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%. Subjective 0–5 estimates, not unit-sales or conversion forecasts; missing fields unknown.",
+    "access": "Selected public search-indexed information only where direct access rules unestablished. No Amazon requests, affiliate clicks, scraping, paid credits, Creators API, paid exports or archived credentials.",
+    "intake_limits": "One candidate supported. GoodCook same-size sheet three-pack held for exact-package/manufacturer evidence; OXO loaf-pan current ASIN generation not established. Related Nordic sheet, KitchenAid bowls and HULISEN cutters duplicated existing research.",
+    "owner_routing": "Read current owner plan and applicable 93-skill entries. Adapted Keyword Product Scout: precise spritz-cookie buying intent. Adapted Network Product Picks: evaluate public rank, manufacturer SKU and editorial context as research intake; no feed/order/commission run claimed. Existing Desk research intake only, no second production queue. Pinterest stays paused.",
+    "publication_gate": "Not release-cleared; verify exact authorized current US listing/variant/offer, destination and media rights before existing KFF publication owner can use it."
+  },
+  "candidates": [
+    {
+      "name": "OXO Good Grips 14-Piece Cookie Press Set",
+      "asin": "B00ABH0PYI",
+      "model": {
+        "value": "1257580",
+        "status": "Maker SKU and dated editorial model agree; public ASIN crosswalk is secondary, not direct Amazon verification."
+      },
+      "variant": {
+        "set": "Standard 14-piece set: press, 12 pattern disks and disk storage case",
+        "status": "Manufacturer supports standard set. Do not substitute holiday add-on disk bundle; current Amazon package and production revision unverified."
+      },
+      "category": "Cookie presses",
+      "keyword": "spritz cookie press with 12 disks and storage case",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/289668-bakeware/",
+          "updated": "2026-12-07",
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only. Direct page access rules were not established, so no direct reading/crawling; no Amazon requests or affiliate clicks.",
+          "evidence": "US Bakeware snapshot records B00ABH0PYI at #17, compared with #22 December 6; seven consecutive observations shown. Category position is not unit sales, conversion, or a measure of sales growth. Underlying collection not independently audited."
+        },
+        {
+          "publisher": "OXO",
+          "url": "https://www.oxo.com/14-piece-cookie-press-set.html",
+          "updated": null,
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only. Direct page access rules were not established, so no direct reading/crawling; no Amazon requests or affiliate clicks.",
+          "evidence": "Official standard-set page identifies SKU 1257580, twelve stainless-steel pattern disks, a press and disk case. Page also describes disassembly; no whole-unit dishwasher, ergonomic or performance guarantee adopted."
+        },
+        {
+          "publisher": "America's Test Kitchen",
+          "url": "https://www.americastestkitchen.com/equipment-reviews/1842-cookie-presses",
+          "updated": "2026-11-10",
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only. Direct page access rules were not established, so no direct reading/crawling; no Amazon requests or affiliate clicks.",
+          "evidence": "Dated comparative physical testing identifies OXO model 1257580 among cookie presses. This is an independent editorial quality signal, not unit demand or KFF hands-on experience; present Amazon production revision not established."
+        },
+        {
+          "publisher": "UnboxRank",
+          "url": "https://unboxrank.com/en/review/oxo-good-grips-14-piece-cookie-press-review",
+          "updated": "2026-11-10",
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only. Direct page access rules were not established, so no direct reading/crawling; no Amazon requests or affiliate clicks.",
+          "evidence": "First published November 9 and updated November 10, 2026. Desk-research article maps OXO SKU 1257580 to B00ABH0PYI. Its regional offer check was Taiwan; it is not US offer verification or independent physical testing. No copied descriptions or owner anecdotes retained."
+        },
+        {
+          "publisher": "Reddit r/arduino",
+          "url": "https://www.reddit.com/r/arduino/comments/j7o4p6",
+          "updated": null,
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only. Direct page access rules were not established, so no direct reading/crawling; no Amazon requests or affiliate clicks.",
+          "evidence": "Older discussion exposes an Amazon.com /dp/B00ABH0PYI product link. Used only for bare identifier corroboration; modification advice and user statements not adopted."
+        }
+      ],
+      "purpose": "Form small spritz-cookie shapes from a suitable dough using interchangeable pattern disks.",
+      "audience_fit": "Home bakers intentionally making shaped spritz cookies and comparing a dedicated press with cutters or a scoop. Not a general replacement for every cookie-making method.",
+      "buying_objections": [
+        "Confirm that spritz cookies are the task; cutters suit rolled dough and scoops suit portioning tasks.",
+        "Budget time for recipe selection, assembly and practice; no effortless or uniform-output guarantee.",
+        "Verify component-specific care in current official instructions; no blanket dishwasher-safe claim.",
+        "Confirm standard set versus holiday add-on bundle, package contents and current model revision.",
+        "Repetitive lever use may not suit every user; no grip-strength or accessibility promise without actual evaluation."
+      ],
+      "dedup_note": "ASIN, cookie-press family and SKU absent from refreshed main catalog, SiteStripe, actual research ledgers from PR62/63 heads, 76 full open PR snapshots, and 122 Desk prior ASINs.",
+      "score": {
+        "scale": "0–5 comparative research heuristic, not a forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 4,
+          "audience_fit": 4.3,
+          "purchase_intent": 4.2,
+          "content_gap": 4,
+          "affiliate_editorial_suitability": 4
+        },
+        "weighted_total": 4.12,
+        "rationale": "Fresh independent category observations, a precise spritz-cookie task and dated model-specific editorial testing support research intake. No actual unit sales, conversion data or current authorized offer evidence is available; those fields remain unknown."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "demand_confidence": "Medium",
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "exact_asin_production_revision_verified": false,
+      "micrositeUrl": "https://gadget.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Spritz Cookie Press: Standard Set or Holiday Disk Bundle?",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Shopping for a spritz cookie press? Check the standard set, included pattern disks, recipe requirements and component care before choosing. Kitchen Finds & Favorites will compare a press with cutters and a scoop so you can match the tool to your baking plans.",
+        "destination": "https://kitchenfindsfavorites.com/picks/oxo-good-grips-14-piece-cookie-press-set/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Cookie Baking Tools & Kitchen Favorites",
+        "image_brief": "Original 1000×1500 realistic illustration of a generic unbranded cookie press beside a cutter and scoop, with separate generic pattern disks and storage case. Prominent Similar item shown label. No OXO logo or exact product imitation, no copied competitor or Amazon images, no simulated successful baking presented as a real demonstration. Secure commercial site/Pin/video rights.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute search-led buyer guide: Cookie Press, Cutter or Scoop? Start from spritz versus rolled versus drop cookies, clarify standard set versus holiday add-ons, then show recipe, assembly and component-care questions with original generic visuals. Plan any later real demonstration with verified SKU and maker instructions; no invented output or transferred testing results.",
+      "publication_holds": [
+        "needs_amazon_verification: exact US ASIN identity, current standard package, production revision, seller and current offer.",
+        "Matching /picks/ page pending; no original/licensed asset yet cleared.",
+        "Pinterest remains paused; draft preparation only.",
+        "Keep out of live catalog and approved SiteStripe ledger. Existing publication owner receives only fully cleared material; this item is research intake and not release-cleared."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B00ABH0PYI",
+    "title": "Cookie Press, Cutter or Scoop?",
+    "duration_seconds": 180,
+    "status": "production_angle_and_shot_plan_only",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "direction": "Open with three original generic tools and the exact buyer question: which one fits the cookies you want to make? Include affiliate disclosure visibly and in caption."
+      },
+      {
+        "seconds": "20–50",
+        "direction": "Original diagram maps spritz shapes to a press, rolled shapes to cutters and portioned drop-cookie dough to a scoop. Avoid implying all recipes interchange."
+      },
+      {
+        "seconds": "50–80",
+        "direction": "Explain standard 14-piece set naming: maker lists press, twelve pattern disks and case. Keep holiday add-on bundle separate; exact listing/package still pending."
+      },
+      {
+        "seconds": "80–115",
+        "direction": "Plan close-ups of assembly, recipe suitability and pressing surface using current verified maker instructions before any real demo. Generic visuals labeled Similar item shown; do not invent finished-cookie results."
+      },
+      {
+        "seconds": "115–145",
+        "direction": "Explain disassembly and component-care checks. Do not promise every part is dishwasher-safe or repetitive operation effortless."
+      },
+      {
+        "seconds": "145–177",
+        "direction": "Conditional buyer verdict based on intended cookie style, storage and willingness to practice. State a later commissioned real demonstration must use the verified exact model; no KFF hands-on testing claimed."
+      },
+      {
+        "seconds": "177–180",
+        "direction": "Three-second KFF end card with verified website and current social links; route to matching guide only once live."
+      }
+    ],
+    "rights": "Original/licensed realistic imagery with documented commercial rights for site, Pin and video. No Amazon/competitor imagery, copied tests or reviews. Brief only, no finished MP4."
+  },
+  "execution_ledger": {
+    "date": "2026-12-07",
+    "owner_plan": "https://chatgpt.com/space/page_7a96f7e5f0a88191b7d8f69e1fd5284b",
+    "registry": "libfile_346ce72fdcfc819183636963882e740d",
+    "router_package": "libfile_63568014362881918bf0cd46a354847b",
+    "tools_run": [
+      "Pages read_page: read owner operating model",
+      "Library read: current 93-skill registry; prepare_materialize: router package",
+      "exec_command: inspect router source, read applicable registry entries and run local dry-run route (no external action)",
+      "GitHub search_prs, fetch_pr and fetch_file: fresh catalog and 76 complete PR snapshots",
+      "Sites get_site: fresh authenticated endpoint; token retained only in memory/hidden stdin",
+      "Public web search: selected rank, maker and editorial sources; no direct page or Amazon requests",
+      "Validation: score arithmetic, ASIN and family uniqueness, clean HTTPS source URLs, Pin limits/disclosure and conservative copy checks"
+    ],
+    "router_result": {
+      "decision": "hold_paused_channel",
+      "allow_external_action": false,
+      "scope": "Pinterest publication dry-run only; does not block separately authorized research inbox write."
+    },
+    "access_limits": "No verified free authorized Amazon Creators API connection used. Current US offer and exact production revision unverified. Direct source access rules unestablished: search-indexed evidence only.",
+    "next_action": "Existing KFF research reviewer resolves listing/package and offer. Existing brand publication owner handles only passing assets; no release request made for this held item.",
+    "receipt_policy": "Native Desk added/duplicate counts, GET readback and exact GitHub draft PR receipt will be recorded in PR description and final report. Draft/prepared items are not public output."
+  }
+}
