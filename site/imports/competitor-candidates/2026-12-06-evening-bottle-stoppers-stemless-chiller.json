@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "batch_name": "2026-12-06 evening US kitchen product research",
+  "created": "2026-12-06",
+  "marketplace": "US",
+  "candidate_count": 2,
+  "status": "research_draft_only",
+  "methodology": {
+    "deduplication": "Refreshed main site/products.json and site/imports/sitestripe.json. The competitor and 50-item ledgers remain absent on main; fetched their actual contents from PR62/63 heads. Read all 75 open PR snapshots and 120 Desk prior ASINs. No duplicate ASINs or product families found for selected candidates.",
+    "evidence_policy": "Selected public search-indexed information only when direct access rules not established. Latest rank snapshot available is dated December 6 UTC. No direct Amazon page requests, Special Link clicks, prices or reviews retained, purchases, paid credits, paid exports or Creators API usage.",
+    "score_framework": "50-item batch weights: demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%; factors are 0–5 subjective comparisons. Missing sales/specs remain unknown and are not zero or inferred.",
+    "publication_gate": "Drafts only. Exact US listing, variant, current offer, media rights and matching public page require verification. No main catalog or approved SiteStripe modification.",
+    "shortlist_limits": "Only two candidates met research intake evidence threshold. Retro record coasters and bread lame were not promoted without adequate manufacturer/identity support. No unsupported fifth item added."
+  },
+  "candidates": [
+    {
+      "status": "needs_amazon_verification",
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "micrositeUrl": "https://gadget.kitchenfindsfavorites.com/",
+      "microsite_match_note": "Existing general kitchen gadget microsite; contextual placement requires editorial review.",
+      "publication_holds": [
+        "Verify exact US ASIN title, current variant/model, seller and current offer through an authorized Amazon method.",
+        "Keep outside live catalog and approved SiteStripe ledger.",
+        "Matching /picks/ destination pending; no media rights cleared or assets produced.",
+        "No publication, deployment or social posting authorized for this research intake."
+      ],
+      "name": "VoChill Original Stemless Wine Chiller (Quartz, Stemless Single)",
+      "asin": "B0BGZ8QDD4",
+      "category": "Stemless wine glass chillers",
+      "keyword": "stemless wine glass chiller quartz single",
+      "variant": {
+        "style": "Stemless Single",
+        "color": "Quartz",
+        "status": "Current third-party ASIN title and maker product family support this selection; exact Amazon variant/package and offer not directly verified."
+      },
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289728-bar-tools-and-drinkware/",
+          "updated": "2026-12-06",
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed information only; direct page access rules not established, so no direct reading/crawling or Amazon/link requests.",
+          "evidence": "US Bar Tools & Drinkware snapshot records B0BGZ8QDD4 at #19, up seven from the previous daily snapshot, with five consecutive observations shown. These are category positions, not unit sales or proven conversion; underlying collection not independently audited."
+        },
+        {
+          "publisher": "VoChill",
+          "url": "https://vochill.com/products/stemless-wine-chiller",
+          "updated": null,
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed information only; direct page access rules not established, so no direct reading/crawling or Amazon/link requests.",
+          "evidence": "Official family offers Quartz and uses a detachable cradle intended to be frozen before placing stemless glassware in it. No cooling-duration or temperature outcome is adopted for this ASIN."
+        },
+        {
+          "publisher": "VoChill",
+          "url": "https://vochill.com/pages/faq",
+          "updated": null,
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed information only; direct page access rules not established, so no direct reading/crawling or Amazon/link requests.",
+          "evidence": "Maker distinguishes stemless from stemmed versions and notes glass-shape restrictions and freezer preparation. Flat-bottom tumblers and oversized bowls may not suit the family; exact current unit instructions still require verification."
+        },
+        {
+          "publisher": "Delish",
+          "url": "https://www.delish.com/food-news/a44725279/vochill-wine-glass-chiller/",
+          "updated": "2023-08-03",
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed information only; direct page access rules not established, so no direct reading/crawling or Amazon/link requests.",
+          "evidence": "Gabby Romero describes a physical family-level trial. The linked model is stemmed, so results do not verify this stemless Quartz ASIN."
+        },
+        {
+          "publisher": "Yahoo Lifestyle",
+          "url": "https://www.yahoo.com/lifestyle/55-best-amazon-finds-last-152600752.html",
+          "updated": null,
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed information only; direct page access rules not established, so no direct reading/crawling or Amazon/link requests.",
+          "evidence": "Older gift roundup exposes Amazon /dp/B0BGZ8QDD4. Identifier evidence only."
+        },
+        {
+          "publisher": "ParseShelf",
+          "url": "https://app.parseshelf.com/best-sellers/kitchen/289728-bar-tools-and-drinkware/weekly/",
+          "updated": "2026-12-06",
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed information only; no direct page reading or paid exports.",
+          "evidence": "November 29 to December 6 comparison records the stemless Quartz single at #100 to #19. A seven-day endpoint comparison is not sustained sales acceleration."
+        }
+      ],
+      "purpose": "A freezer-prepared cradle used around a compatible stemless wine glass; compare fit and preparation effort with a conventional coaster.",
+      "audience_fit": "Adult hosts and wine drinkers who prefer their existing stemless glass and can reserve freezer space for a reusable accessory.",
+      "buying_objections": [
+        "Measure glass shape before selecting; stemmed and stemless products are distinct.",
+        "Requires advance freezer preparation and storage space; not an instant solution with no preparation.",
+        "Do not assume glassware is included; verify exact package.",
+        "No exact-ASIN independent temperature test, cooling duration, seller or current offer verified."
+      ],
+      "dedup_note": "ASIN and VoChill family absent from refreshed main catalog, approved import, both research ledgers, 75 full open PR snapshots and 120 Desk prior ASINs.",
+      "score": {
+        "scale": "0–5 heuristic, not sales prediction",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.8,
+          "audience_fit": 3.8,
+          "purchase_intent": 4,
+          "content_gap": 4.2,
+          "affiliate_editorial_suitability": 3.9
+        },
+        "weighted_total": 3.92,
+        "rationale": "Recent independently published category positions plus maker identity support research intake. Distinct fit/preparation comparison fills a gap; older testing concerns a different version and does not raise exact-ASIN performance confidence."
+      },
+      "pinterest": {
+        "title": "Stemless Wine Glass Chiller: Check Fit Before You Buy",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Considering a stemless wine glass chiller? Start with your glass shape, freezer space and setup routine. Kitchen Finds & Favorites will compare a reusable cradle with a regular coaster and explain what to confirm about the Quartz single version.",
+        "destination": "https://kitchenfindsfavorites.com/picks/vochill-quartz-stemless-wine-chiller/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Kitchen Gadgets & Hosting Essentials",
+        "image_brief": "Original 1000×1500 realistic illustration of a generic unbranded chilling cradle, empty curved stemless glass, regular coaster and freezer-planning sketch. Prominent Similar item shown label; no exact VoChill geometry/logo, competitor images or Amazon media. License commercial site/Pin/video use before production.",
+        "status": "draft_only"
+      },
+      "angle": "Three-minute buyer guide: Will Your Glass Fit a Stemless Chiller? Contrast a generic cradle and regular coaster, freezer preparation, stemless versus stemmed identity, and what a fair future temperature comparison would require. No transferred test results or promises."
+    },
+    {
+      "status": "needs_amazon_verification",
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "current_seller": null,
+      "current_offer_verified": false,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "micrositeUrl": "https://gadget.kitchenfindsfavorites.com/",
+      "microsite_match_note": "Existing general kitchen gadget microsite; contextual placement requires editorial review.",
+      "publication_holds": [
+        "Verify exact US ASIN title, current variant/model, seller and current offer through an authorized Amazon method.",
+        "Keep outside live catalog and approved SiteStripe ledger.",
+        "Matching /picks/ destination pending; no media rights cleared or assets produced.",
+        "No publication, deployment or social posting authorized for this research intake."
+      ],
+      "name": "Rabbit W6121 Bottle Stoppers Set of 4, Multicolor",
+      "asin": "B005N0WCE4",
+      "category": "Wine bottle stoppers",
+      "keyword": "reusable wine bottle stoppers set of 4",
+      "variant": {
+        "pack_count": 4,
+        "color": "Multicolor / assorted as publicly described",
+        "model": "W6121 in secondary sources",
+        "status": "Current exact color assortment and W6121/W6121N/5316343 generation mapping unknown; maker currently lists multiple options."
+      },
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/289728-bar-tools-and-drinkware/",
+          "updated": "2026-12-06",
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed information only; direct page access rules not established, so no direct reading/crawling or Amazon/link requests.",
+          "evidence": "US Bar Tools & Drinkware snapshot records this ASIN at #6, up one position from the previous daily snapshot; seven consecutive observations in the displayed window. Third-party ordinal rank, not unit sales; underlying collection not independently audited."
+        },
+        {
+          "publisher": "Rabbit",
+          "url": "https://www.rabbitwine.com/products/bottle-stoppers-4-pack",
+          "updated": null,
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed information only; direct page access rules not established, so no direct reading/crawling or Amazon/link requests.",
+          "evidence": "Official four-pack product family has Muted and Assorted options and displayed SKU W6121N. Maker documents reusable bottle closures; exact ASIN-to-color mapping is unverified."
+        },
+        {
+          "publisher": "Rabbit",
+          "url": "https://www.rabbitwine.com/products/wine-bottle-stoppers-4-pack",
+          "updated": null,
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed information only; direct page access rules not established, so no direct reading/crawling or Amazon/link requests.",
+          "evidence": "A second official page displays SKU 5316343. This supports the product family but leaves a current model/packaging identity question; no warranty or material claims transferred to the ASIN."
+        },
+        {
+          "publisher": "Restaurant Clicks",
+          "url": "https://restaurantclicks.com/wine/best-wine-stoppers/",
+          "updated": null,
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed information only; direct page access rules not established, so no direct reading/crawling or Amazon/link requests.",
+          "evidence": "Independent affiliate roundup includes Rabbit four-pack with B005N0WCE4 in its product identifier markup. Exact update date unknown; indexed publication is about three years old. Discovery context only, not current physical test evidence."
+        },
+        {
+          "publisher": "BeerAdvocate",
+          "url": "https://www.beeradvocate.com/community/threads/using-wine-stoppers-to-preserve-beer-overnight.337826/",
+          "updated": null,
+          "accessed": "2026-12-06",
+          "access_method": "Public search-indexed information only; direct page access rules not established, so no direct reading/crawling or Amazon/link requests.",
+          "evidence": "Old public discussion exposes an Amazon.com product link containing B005N0WCE4. Used only to corroborate bare identifier; no anecdotes, reviews, carbonation or storage guidance adopted."
+        }
+      ],
+      "purpose": "Reusable closures for opened bottles; evaluate neck fit and practical refrigerator clearance before recommending.",
+      "audience_fit": "Home cooks and adult hosts who want a small, reusable bottle-closure kit rather than another countertop appliance.",
+      "buying_objections": [
+        "Check bottle-neck fit and removal force; no claim that every bottle fits or that grip is easy for all users.",
+        "Current assortment and model mapping need confirmation.",
+        "Do not assume suitability for carbonated beverages or horizontal storage; obtain exact maker instructions.",
+        "No quantified freshness extension or oxidation-prevention result established."
+      ],
+      "dedup_note": "ASIN and Rabbit bottle-stopper family absent from refreshed main catalog, approved import, both research ledgers, 75 full open PR snapshots and 120 Desk prior ASINs.",
+      "score": {
+        "scale": "0–5 heuristic, not sales prediction",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.9,
+          "audience_fit": 3.8,
+          "purchase_intent": 4,
+          "content_gap": 4,
+          "affiliate_editorial_suitability": 3.8
+        },
+        "weighted_total": 3.9,
+        "rationale": "Seven displayed daily observations and a strong category position support a limited demand signal. Practical fit questions provide buyer intent; unresolved current variant lowers confidence."
+      },
+      "pinterest": {
+        "title": "Reusable Wine Bottle Stoppers: Four-Pack Fit Checklist",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Choosing reusable bottle stoppers? Compare the bottle neck, removal grip and refrigerator clearance before picking a four-pack. Kitchen Finds & Favorites will explain the questions to check, including the exact color assortment and care directions.",
+        "destination": "https://kitchenfindsfavorites.com/picks/rabbit-four-pack-wine-bottle-stoppers/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Kitchen Gadgets & Hosting Essentials",
+        "image_brief": "Original 1000×1500 realistic illustration of four generic unbranded bottle closures beside an upright empty bottle and refrigerator shelf outline. Prominent Similar item shown label. No exact Rabbit logo/color-pack depiction until verified; no competitor/Amazon images. Secure commercial site/Pin/video rights.",
+        "status": "draft_only"
+      },
+      "angle": "Bottle Stopper Fit Checklist: compare neck fit, fridge clearance and removal grip with original generic visuals; no freshness-duration, carbonation, leakproof or hands-on performance promises."
+    }
+  ],
+  "strongest_video": {
+    "asin": "B0BGZ8QDD4",
+    "title": "Will Your Glass Fit a Stemless Chiller?",
+    "duration_seconds": 180,
+    "status": "production_angle_and_shot_plan_only",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "visual": "Original generic curved stemless glass beside a cradle and coaster.",
+        "spoken_direction": "Open with the buyer question: will this style work with the glasses you already own? Disclosure visible and retained in caption."
+      },
+      {
+        "seconds": "20–50",
+        "visual": "Original diagram contrasting a curved stemless glass with a flat-bottom tumbler.",
+        "spoken_direction": "Explain that glass shape matters. Do not declare a universal fit or transfer a stemmed version's trial to the stemless ASIN."
+      },
+      {
+        "seconds": "50–80",
+        "visual": "Freezer-space planning and a simple preparation checklist.",
+        "spoken_direction": "Explain advance preparation using the exact current unit's instructions once verified. No immediate-use or cooling-duration promise."
+      },
+      {
+        "seconds": "80–115",
+        "visual": "Side-by-side unbranded cradle and ordinary coaster.",
+        "spoken_direction": "Describe the intended functions without claiming measured results. Show footprint and storage questions; leave unverified measurements blank."
+      },
+      {
+        "seconds": "115–145",
+        "visual": "Planning card for a future two-glass comparison.",
+        "spoken_direction": "If a real test is later commissioned, control glass shape, fill, starting temperature, room conditions and time. Record actual results and limitations; never animate invented readings."
+      },
+      {
+        "seconds": "145–177",
+        "visual": "Buyer checklist: glass, freezer, package, exact variant.",
+        "spoken_direction": "Conditional fit verdict: consider this style if your compatible glass and preparation routine justify another accessory. Confirm Quartz single, included components and current offer before purchase."
+      },
+      {
+        "seconds": "177–180",
+        "visual": "Three-second KFF end card.",
+        "spoken_direction": "Use verified KFF website and current social links; CTA to matching useful guide only once live."
+      }
+    ],
+    "rights_and_limits": "Use original/licensed realistic imagery or actual commissioned footage with documented commercial site/Pin/video rights. Generic illustrations labeled Similar item shown. No copied images, quoted reviews, competitor test results, price claims, stock claims or completed MP4 represented."
+  }
+}
