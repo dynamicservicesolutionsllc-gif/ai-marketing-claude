@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "batch_name": "2026-12-07 afternoon US kitchen research",
+  "created": "2026-12-07",
+  "marketplace": "US",
+  "status": "research_draft_only",
+  "candidate_count": 1,
+  "methodology": {
+    "deduplication": "Main products/SiteStripe refreshed. Competitor and 50-item ledgers absent on main; actual content read at PR62/63 heads. Checked 77 complete open PR snapshots and 123 Desk prior ASINs.",
+    "access_policy": "Selected public search-indexed information only because direct source reading rules unestablished. No Amazon requests, scraping, automatic Special Link clicks, paid credits/exports or Creators API usage.",
+    "score": "User 50-item weights: demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%. Heuristic 0–5, missing sales/model/spec data unknown, not sales forecast.",
+    "shortlist_outcomes": "Caraway large Cream sheet qualifies for research intake. OXO Basil loaf pan held: current independent snapshot support not established and exact SKU unresolved. ThermiChef steel duplicated existing research. GoodCook same-size three-pack remains held for exact package/manufacturer support. No unsupported fifth candidate added.",
+    "owner_routing": "Owner plan and applicable registry entries read. Adapted Keyword Product Scout to precise oven/cabinet-fit search intent; adapted Network Product Picks to current public rank, maker and editorial evidence. No network feed, order or commission results claimed. Use existing Desk intake and existing brand publication owner only; no new queue or publisher.",
+    "publication_gate": "Research only, not release-cleared. Verify exact US listing/current variant/model/offer, matching destination and media rights before existing owner can publish. Pinterest remains paused."
+  },
+  "candidates": [
+    {
+      "name": "Caraway Large Baking Sheet, Cream",
+      "asin": "B0B78DWPLJ",
+      "model": {
+        "value": null,
+        "status": "Exact manufacturer SKU/model string for this ASIN unknown; do not use a color name as a model number."
+      },
+      "variant": {
+        "size": "Large; nominal 18 x 13-inch baking surface",
+        "color": "Cream",
+        "quantity": 1,
+        "status": "Public rank product-link label and dated affiliate guide support Cream single-sheet identity. Current Amazon package/generation and maker SKU not directly verified; no rack, duo or bakeware-set inclusion assumed."
+      },
+      "category": "Baking sheets",
+      "keyword": "large baking sheet with handles oven and cabinet fit",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/289668-bakeware/",
+          "updated": "2026-12-07",
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only; direct source reading rules unestablished. No direct page crawl, Amazon request, or affiliate-link click.",
+          "evidence": "US Bakeware snapshot records B0B78DWPLJ at #57, compared with #74 December 6; three consecutive observations displayed. Category position is not unit sales, conversion or measured sales acceleration. Underlying collection not independently audited."
+        },
+        {
+          "publisher": "Caraway",
+          "url": "https://www.carawayhome.com/products/large-baking-sheet?color=cream",
+          "updated": null,
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only; direct source reading rules unestablished. No direct page crawl, Amazon request, or affiliate-link click.",
+          "evidence": "Official family page identifies Cream Large sheet. Maker distinguishes 18 x 13-inch baking surface from 20 x 13 x 1-inch total footprint with handles and recommends hand washing. These are maker-reported family details, not an independently measured exact-ASIN unit. No chemical, heat-limit or food-release promises adopted."
+        },
+        {
+          "publisher": "Food & Wine",
+          "url": "https://www.foodandwine.com/sheet-pans-for-roasting-vegetables-amazon-12057106",
+          "updated": "2026-08-12",
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only; direct source reading rules unestablished. No direct page crawl, Amazon request, or affiliate-link click.",
+          "evidence": "Dated independent affiliate roundup includes Caraway Large Baking Sheet and refers to editorial sheet-pan testing. Exact Cream ASIN/production revision tested is not established; no review text, verdict or measured performance is transferred."
+        },
+        {
+          "publisher": "No More Forever Chemicals",
+          "url": "https://www.nomoreforeverchemicals.com/post/best-pfas-free-bakeware-2026",
+          "updated": "2026-11-27",
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only; direct source reading rules unestablished. No direct page crawl, Amazon request, or affiliate-link click.",
+          "evidence": "Dated affiliate roundup associates the linked Caraway large Cream sheet with B0B78DWPLJ. It explicitly did not laboratory-test the bakeware. Used only for identity and roundup discovery context, not chemical, health, safety or current-offer verification."
+        },
+        {
+          "publisher": "SoleFoodKitchen",
+          "url": "https://solefoodkitchen.com/products/caraway-non-stick-ceramic-coated-18-x-13-baking-sheet",
+          "updated": null,
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only; direct source reading rules unestablished. No direct page crawl, Amazon request, or affiliate-link click.",
+          "evidence": "Indexed public product page corroborates B0B78DWPLJ and nominal 18 x 13-inch sheet identity. Exact update date unknown; not primary manufacturer evidence or current US offer verification."
+        }
+      ],
+      "purpose": "Baking and oven roasting on a handled coated sheet; evaluate actual oven-rack and cabinet clearance before choosing a large sheet.",
+      "audience_fit": "Home cooks comparing a handled large pan for batch roasting or cookie baking, especially those who need to check storage space before adding another sheet.",
+      "buying_objections": [
+        "The nominal baking surface is not the outside footprint; compare manufacturer total dimensions with usable oven-rack and cabinet space.",
+        "Current maker guidance calls for hand washing; confirm exact unit care and utensils before use.",
+        "The standard single sheet must be distinguished from sheet/rack duos and multi-pan sets.",
+        "No exact-ASIN durability, food-release, material safety, heat limit, weight or chemical test established.",
+        "Existing uncoated sheet coverage reduces the need for another generic sheet-pan article; focus on handled footprint and care tradeoffs."
+      ],
+      "dedup_note": "ASIN and named Caraway Large Baking Sheet family absent from refreshed main products, approved SiteStripe ledger, actual competitor and 50-item ledgers retrieved at PR62/63 heads, 77 full open PR snapshots, and 123 Desk prior ASINs. Related Caraway fry pan is not this handled baking sheet.",
+      "score": {
+        "scale": "0–5 comparative editorial heuristic, not sales prediction",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.6,
+          "audience_fit": 4,
+          "purchase_intent": 4.1,
+          "content_gap": 3.4,
+          "affiliate_editorial_suitability": 3.7
+        },
+        "weighted_total": 3.79,
+        "rationale": "Recent rank observation supports limited demand evidence, but only three consecutive observations and no actual unit data. Footprint and care provide precise purchase intent. Existing baking-sheet coverage reduces content-gap value; exact model and current offer remain unresolved."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "demand_confidence": "Low",
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "exact_asin_independent_testing": null,
+      "micrositeUrl": "https://baking-pans-busy-families.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Large Baking Sheet With Handles: Check Oven and Cabinet Fit",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Choosing a large handled baking sheet? Compare the cooking surface with the total footprint, then check oven-rack space, cabinet storage and care instructions. Kitchen Finds & Favorites will explain the fit questions before you add another pan.",
+        "destination": "https://kitchenfindsfavorites.com/picks/caraway-large-baking-sheet-cream/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Baking Pans & Sheet Pan Meal Ideas",
+        "image_brief": "Original 1000×1500 realistic illustration of a generic unbranded handled baking sheet beside an oven-rack and cabinet outline. Use arrows distinguishing inner surface from outer handle footprint without unverified numerical overlays. Prominent Similar item shown label. No Caraway logo/exact design imitation or competitor/Amazon images. Obtain commercial site, Pin and video rights before production.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute buyer guide: Will a Large Handled Baking Sheet Fit Your Kitchen? Contrast nominal baking area with total footprint, plan oven-rack/cabinet checks, distinguish a single pan from rack/duo bundles and explain care decisions. Use original generic visuals; no invented bake-off, chemical or nonstick-performance claims.",
+      "publication_holds": [
+        "needs_amazon_verification: exact current US ASIN identity, Cream single-sheet package, generation/SKU, seller and current offer.",
+        "Verify current unit footprint and care against maker documentation before publishing numerical specifications.",
+        "Matching /picks/ destination pending; no original/licensed media created or cleared.",
+        "Pinterest remains paused. Existing KFF publication owner receives only cleared assets; this intake is not release-cleared.",
+        "Keep outside live catalog and approved SiteStripe ledger."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B0B78DWPLJ",
+    "title": "Will a Large Handled Baking Sheet Fit Your Kitchen?",
+    "duration_seconds": 180,
+    "status": "production_angle_and_shot_plan_only",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "direction": "Open with original generic sheet-pan outline and buyer question: does the advertised baking size equal the space your kitchen needs? Display affiliate disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "direction": "Diagram inner baking surface versus total handles. Use clearly attributed current maker family measurements only after exact-unit identity checks; do not imply KFF measured a pan."
+      },
+      {
+        "seconds": "55–90",
+        "direction": "Plan cold-oven rack and door-clearance checks from manufacturer instructions. Show a paper template or generic illustration, not simulated product performance."
+      },
+      {
+        "seconds": "90–120",
+        "direction": "Show cabinet and sink clearance planning. Explain why a nominally familiar sheet size may still need more storage space; no universal fit claim."
+      },
+      {
+        "seconds": "120–150",
+        "direction": "Compare care commitment with an existing uncoated pan. Verify current unit instructions before specifics; no longevity, chemical or heat-limit promise."
+      },
+      {
+        "seconds": "150–177",
+        "direction": "Conditional choice based on clearance, need for handles and care routine. Confirm single sheet versus cooling-rack duo and multi-pan set before purchase."
+      },
+      {
+        "seconds": "177–180",
+        "direction": "Three-second KFF end card with verified website and current social links. Link to matching useful guide only after it exists."
+      }
+    ],
+    "rights": "Original/licensed realistic visuals or actual commissioned footage with documented commercial site/Pin/video rights. Generic illustrations labeled Similar item shown. No Amazon or competitor images; no invented food-release demonstration or finished MP4 represented."
+  },
+  "execution_ledger": {
+    "date": "2026-12-07",
+    "owner_plan": "https://chatgpt.com/space/page_7a96f7e5f0a88191b7d8f69e1fd5284b",
+    "registry": "libfile_346ce72fdcfc819183636963882e740d",
+    "router_package": "libfile_63568014362881918bf0cd46a354847b",
+    "tools_run": [
+      "Pages read_page: current owner operating model",
+      "Library read: relevant registry entries; prepare_materialize: reusable router",
+      "exec_command: inspect router and run local no-action Pinterest route",
+      "GitHub search_prs/fetch_pr/fetch_file: catalog, approved ledger, both research ledgers and 77 open PR snapshots",
+      "Sites get_site: current endpoint and fresh token, handled only in memory/hidden stdin",
+      "Public web search: dated rank, maker family and editorial identity context",
+      "Validation: JSON, ASIN/family uniqueness, score, source hygiene, Pin length/disclosure and conservative copy"
+    ],
+    "router_result": {
+      "decision": "hold_paused_channel",
+      "allow_external_action": false,
+      "scope": "Pinterest release only; separately authorized research intake remains draft."
+    },
+    "access_limits": "Direct reading rules not established: search-indexed only. No already-authorized free Creators API used. Exact ASIN SKU/current offer unknown.",
+    "next_action": "Existing KFF research reviewer verifies exact current US package/model/offer and unit footprint. Existing brand publication owner receives only cleared assets; no release-cleared handoff made.",
+    "receipt_policy": "Record POST added/duplicate counts, GET readback, GitHub commit and draft PR receipt in PR description and final report. Draft preparation is not public output."
+  }
+}
