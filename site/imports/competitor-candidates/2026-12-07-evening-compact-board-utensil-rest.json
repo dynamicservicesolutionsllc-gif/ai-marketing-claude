@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "batch_name": "2026-12-07 evening US kitchen research",
+  "created": "2026-12-07",
+  "marketplace": "US",
+  "candidate_count": 2,
+  "status": "research_draft_only",
+  "methodology": {
+    "deduplication": "Refreshed main products/SiteStripe; legacy competitor and 50-item research files absent on main were read at PR62/63 heads. Checked all 78 complete open PR snapshots, selected ASIN/model/family strings and 124 Desk prior ASINs.",
+    "access_policy": "Selected public search-indexed information only where direct source rules unestablished. No direct Amazon requests, scraping, affiliate clicks, paid credits/exports or Creators API use.",
+    "scoring": "User 50-item weights: demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%; subjective 0–5 comparisons. Unknown sales/specs are not zero or inferred.",
+    "shortlist_limits": "Two supported candidates selected. PriorityChef ricer is duplicate. Stanley straw compatibility and HOMURE/Jetkong primary identity evidence not established; no filler added.",
+    "owner_routing": "Current owner plan and relevant registry routes read. Adapted Keyword Product Scout to small prep-board work area and single-tool spoon-rest intent. Adapted Network Product Picks to dated rank, maker/model and editorial context; no network feed, unit-sales or commission result claimed. Existing research intake only; no duplicate publisher/production queue.",
+    "publication_gate": "Exact current US listing/variant/model/offer, destination and asset rights remain required. Pinterest paused; these are not release-cleared."
+  },
+  "candidates": [
+    {
+      "status": "needs_amazon_verification",
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "exact_asin_independent_testing": null,
+      "publication_holds": [
+        "Verify exact current US ASIN, variant/package, model revision, seller and current offer through an authorized Amazon method.",
+        "Matching /picks/ destination pending; original/licensed image/video rights not cleared.",
+        "Pinterest remains paused; research intake is not a cleared public release.",
+        "Keep outside live catalog and approved SiteStripe ledger; existing publication owner receives only fully cleared assets."
+      ],
+      "name": "Epicurean Kitchen Series Cutting Board, 11.5-Inch × 9-Inch, Natural",
+      "asin": "B0008221BG",
+      "model": {
+        "value": "001-120901",
+        "status": "2024 maker catalog and retailer corroboration support Natural 11.5×9 mapping; secondary listing also uses legacy 11209N name. Current Amazon revision/crosswalk unverified."
+      },
+      "variant": {
+        "size": "11.5 × 9 inches",
+        "color": "Natural",
+        "quantity": 1,
+        "series": "Kitchen Series, not All-In-One or bundled knife set",
+        "status": "Maker family/catalog and public ASIN-linked label support variant; current Amazon listing not directly confirmed."
+      },
+      "category": "Cutting boards",
+      "keyword": "compact 11.5 x 9 cutting board for small prep space",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/289754-kitchen-utensils-and-gadgets/",
+          "updated": "2026-12-07",
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only; direct source access rules unestablished, so no direct page reading/crawling, Amazon requests or affiliate clicks.",
+          "evidence": "US Kitchen Utensils & Gadgets snapshot records B0008221BG at #68 versus #71 December 6, with two consecutive observations shown. Short observation window; rank is ordinal, not actual units, impressions, sales growth or conversion."
+        },
+        {
+          "publisher": "Epicurean",
+          "url": "https://epicurean.com/products/kitchen-series",
+          "updated": null,
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only; direct source access rules unestablished, so no direct page reading/crawling, Amazon requests or affiliate clicks.",
+          "evidence": "Official Kitchen Series family offers Natural and multiple sizes, including 11.5×9. This is the simple board family; no nonslip feet, juice groove or knife bundle assumed. No microplastic, chemical, antimicrobial or knife-wear claim adopted."
+        },
+        {
+          "publisher": "Epicurean 2024 housewares catalog, republished by McCabe Trading",
+          "url": "https://www.mccabetrading.com/wp-content/uploads/2024/01/2024_0104_epicurean_housewares_catalog.pdf",
+          "updated": null,
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only; direct source access rules unestablished, so no direct page reading/crawling, Amazon requests or affiliate clicks.",
+          "evidence": "Maker's dated 2024 catalog maps Natural 11.5×9, quarter-inch profile, to SKU 001-120901 and UPC 899033000022. Catalog case-pack count is wholesale packaging, not a six-board consumer variant. Current update date unknown."
+        },
+        {
+          "publisher": "Food & Wine",
+          "url": "https://www.foodandwine.com/epicurean-composite-cutting-board-amazon-12295267",
+          "updated": "2026-12-03",
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only; direct source access rules unestablished, so no direct page reading/crawling, Amazon requests or affiliate clicks.",
+          "evidence": "Dated independent affiliate editorial covers Kitchen Series and refers to family testing; specifically discussed size is 14.5×11.25, not this ASIN's 11.5×9 unit. No performance or safety result transferred."
+        },
+        {
+          "publisher": "Luxury Kitchen",
+          "url": "https://www.luxury-kitchen.com/showroom/epicurean/produits-services/kitchen-series-cutting-board-115-inch-9-inch-natural-115l-x-9w-natural-solid",
+          "updated": null,
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only; direct source access rules unestablished, so no direct page reading/crawling, Amazon requests or affiliate clicks.",
+          "evidence": "Secondary product metadata maps B0008221BG to 001-120901 and legacy 11209N description. Crosswalk supports research identity only; no seller, warranty, availability or exact current production verification."
+        },
+        {
+          "publisher": "Kitchen Knife Forums",
+          "url": "https://www.kitchenknifeforums.com/threads/chefs-travel-kit.33943/",
+          "updated": null,
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only; direct source access rules unestablished, so no direct page reading/crawling, Amazon requests or affiliate clicks.",
+          "evidence": "Old public discussion exposes Amazon /dp/B0008221BG link. Bare identifier corroboration only; no travel, cleaning or durability anecdotes adopted."
+        }
+      ],
+      "purpose": "A compact board for small chopping or slicing tasks, selected by available prep space and ingredient size.",
+      "audience_fit": "Home cooks who need a smaller prep board or a secondary task board and want to compare usable work area with storage and cleaning fit.",
+      "buying_objections": [
+        "An 11.5×9 surface may feel restrictive for larger ingredients or several items; assess the actual task before downsizing.",
+        "Do not confuse simple Kitchen Series with All-In-One nonslip/juice-groove models.",
+        "Verify current maker care and dishwasher fit; no sanitary, scratch-free or maintenance-free guarantee.",
+        "A retailer's discontinued status does not establish maker discontinuation or current Amazon stock; authorized offer check required."
+      ],
+      "dedup_note": "ASIN, exact variant/model and named Kitchen Series family absent from refreshed catalog, SiteStripe, both actual research ledgers, 78 complete open PR snapshots and 124 Desk ASINs.",
+      "score": {
+        "scale": "0–5 comparative research heuristic",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.4,
+          "audience_fit": 4.1,
+          "purchase_intent": 4,
+          "content_gap": 3.7,
+          "affiliate_editorial_suitability": 3.9
+        },
+        "rationale": "Recent category rank and dated family coverage support intake. Only two rank observations and larger-size editorial testing limit exact-unit confidence. Compact-board intent is precise; other cutting-board content reduces gap.",
+        "weighted_total": 3.82
+      },
+      "micrositeUrl": "https://cutting-boards-small-apartments.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Compact Cutting Board: Is 11.5 × 9 Inches Enough Prep Space?",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Choosing a compact cutting board? Compare the work area with the ingredients you prep most, then check storage and cleaning fit. Kitchen Finds & Favorites will explain the small-board tradeoffs and how Kitchen Series differs from other board styles.",
+        "destination": "https://kitchenfindsfavorites.com/picks/epicurean-kitchen-series-11-5x9-natural/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Small Kitchen Prep & Cutting Boards",
+        "image_brief": "Original 1000×1500 realistic illustration of a generic unbranded small rectangular prep board, whole vegetables and a storage outline. Show space planning without food-safety or performance claims. Prominent Similar item shown label. No Epicurean logo/exact design imitation, competitor or Amazon images. Obtain commercial site/Pin/video rights.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute guide: Is a Compact Board Enough for Your Prep? Plan an actual task footprint, compare small versus larger work area, distinguish Kitchen Series from grooved/nonslip variants, and check storage and maker care. Use original generic visuals; no invented cutting, knife-wear or sanitation results."
+    },
+    {
+      "status": "needs_amazon_verification",
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "exact_asin_independent_testing": null,
+      "publication_holds": [
+        "Verify exact current US ASIN, variant/package, model revision, seller and current offer through an authorized Amazon method.",
+        "Matching /picks/ destination pending; original/licensed image/video rights not cleared.",
+        "Pinterest remains paused; research intake is not a cleared public release.",
+        "Keep outside live catalog and approved SiteStripe ledger; existing publication owner receives only fully cleared assets."
+      ],
+      "name": "OTOTO Red the Crab Spoon Holder & Steam Releaser",
+      "asin": "B07VLBVQBP",
+      "model": {
+        "value": "16107",
+        "status": "Part number from secondary retailer and dated desk roundup; roundup also calls model Buddy. Exact maker SKU/current Amazon model unresolved."
+      },
+      "variant": {
+        "style": "Red the Crab",
+        "quantity": 1,
+        "status": "Maker product and public ASIN-linked label support single Red character. Not Crabby strainer, Aqua holder or Prep Pals bundle; current package unverified."
+      },
+      "category": "Spoon rests",
+      "keyword": "compact spoon rest for one cooking utensil",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/289754-kitchen-utensils-and-gadgets/",
+          "updated": "2026-12-07",
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only; direct source access rules unestablished, so no direct page reading/crawling, Amazon requests or affiliate clicks.",
+          "evidence": "US Kitchen Utensils & Gadgets snapshot records B07VLBVQBP at #77 versus #86 December 6, seven consecutive observations displayed. Rank is an imperfect ordinal snapshot, not actual sales, impressions or conversion."
+        },
+        {
+          "publisher": "OTOTO",
+          "url": "https://ototodesign.com/products/red",
+          "updated": null,
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only; direct source access rules unestablished, so no direct page reading/crawling, Amazon requests or affiliate clicks.",
+          "evidence": "Official product identifies Red as a spoon holder and steam releaser. Product family purpose only; no universal pot fit, load capacity, temperature or burn-prevention claims adopted."
+        },
+        {
+          "publisher": "Julia's Mexican Restaurant",
+          "url": "https://juliasmex.com/best-ototo-kitchen-gadgets/",
+          "updated": "2026-12-07",
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only; direct source access rules unestablished, so no direct page reading/crawling, Amazon requests or affiliate clicks.",
+          "evidence": "Dated independent affiliate roundup includes Red and part 16107, while explicitly stating the author has not used the products. Discovery/identity context, not physical testing. No recall, safety, performance or current-offer assertions adopted."
+        },
+        {
+          "publisher": "Grill Parts America",
+          "url": "https://www.grillpartsamerica.com/products/ototo-red-the-crab-silicone-utensil-rest-kitchen-gifts-silicone-spoon-rest-for-stove-top-heat-resistant-kitchen-and-grill-utensil-holder-non-slip-spoon-holder-stove-organizer-steam-releaser-1",
+          "updated": null,
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only; direct source access rules unestablished, so no direct page reading/crawling, Amazon requests or affiliate clicks.",
+          "evidence": "Secondary product metadata associates B07VLBVQBP with part 16107. Current maker crosswalk and package identity still require authorized verification."
+        },
+        {
+          "publisher": "EmbroidHub",
+          "url": "https://www.embroidhub.com/deals/ototo-red-the-crab-silicone-spoon-rest-for-stove-top-kitchen-spoon-b07vlbvqbp",
+          "updated": "2026-12-01",
+          "accessed": "2026-12-07",
+          "access_method": "Public search-indexed information only; direct source access rules unestablished, so no direct page reading/crawling, Amazon requests or affiliate clicks.",
+          "evidence": "Dated public affiliate page exposes B07VLBVQBP identity. Used only for discovery; all price, discount, stock and seller statements excluded."
+        }
+      ],
+      "purpose": "Rest a cooking utensil between uses; any pot/lid placement requires exact current maker instructions and fit checks.",
+      "audience_fit": "Home cooks seeking a small character-shaped utensil rest, or gift shoppers who know the recipient likes this style and has a use for a single-tool rest.",
+      "buying_objections": [
+        "Check the recipient's actual utensil and counter/pot setup rather than assuming universal fit.",
+        "A conventional wide spoon rest may better suit multiple or heavier utensils; load capacity unknown.",
+        "No numeric heat limit verified; do not treat this as a potholder, lifting aid or burn-prevention tool.",
+        "Exact part/model naming and included quantity still need current authorized listing confirmation."
+      ],
+      "dedup_note": "ASIN and Red product identity absent from refreshed catalog, SiteStripe, both research ledgers, 78 complete open PR snapshots and 124 Desk ASINs.",
+      "score": {
+        "scale": "0–5 comparative research heuristic",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.7,
+          "audience_fit": 3.8,
+          "purchase_intent": 3.7,
+          "content_gap": 3.7,
+          "affiliate_editorial_suitability": 3.5
+        },
+        "rationale": "Seven displayed rank observations and dated roundup support research intake, but roundup is not a physical test. Precise utensil-rest intent is useful; unresolved pot-fit/heat/model details limit editorial suitability.",
+        "weighted_total": 3.7
+      },
+      "micrositeUrl": "https://gadget.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Compact Spoon Rest: Match the Holder to Your Cooking Utensil",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Looking for a compact spoon rest with personality? Start with the utensil you use most and the space beside your cooking area. Kitchen Finds & Favorites will compare a single-tool holder with a wider rest and explain which fit details to confirm.",
+        "destination": "https://kitchenfindsfavorites.com/picks/ototo-red-the-crab-spoon-holder/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Useful Kitchen Gadgets & Gift Ideas",
+        "image_brief": "Original 1000×1500 realistic still life of a generic unbranded utensil rest and spoon on a cold countertop beside a larger plain rest. No crab-shaped OTOTO imitation or logo; prominent Similar item shown label. No heated pot, steam or unverified loading demonstration. License commercial site/Pin/video use; no Amazon/competitor images.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Single-Tool Holder or Wide Spoon Rest? Use original cold-countertop diagrams to compare intended utensils, footprint and storage; no boiling-pot demo, universal fit or heat-safety claims."
+    }
+  ],
+  "strongest_video": {
+    "asin": "B0008221BG",
+    "title": "Is a Compact Board Enough for Your Prep?",
+    "duration_seconds": 180,
+    "status": "production_angle_and_shot_plan_only",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "direction": "Open with original generic small and larger board outlines: is the small board enough for the ingredients you prep? Visible affiliate disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "direction": "Use a paper template representing the nominal 11.5×9 footprint and whole vegetables to plan usable space. State no actual product cutting test has been performed."
+      },
+      {
+        "seconds": "55–90",
+        "direction": "Compare a small task with a larger prep task using illustrations. Avoid claims about raw-meat safety, bacteria, microplastics or knife-edge performance."
+      },
+      {
+        "seconds": "90–120",
+        "direction": "Show cabinet, hanging and dishwasher-space planning. Confirm exact current unit care before any cleaning demonstration or numeric instruction."
+      },
+      {
+        "seconds": "120–150",
+        "direction": "Explain simple Kitchen Series versus All-In-One grooved/nonslip models and knife bundles. Verify model 001-120901 against current package before release."
+      },
+      {
+        "seconds": "150–177",
+        "direction": "Conditional buyer verdict based on work area, ingredient size and storage. Larger-size editorial tests do not establish this exact unit's performance; do not animate invented findings."
+      },
+      {
+        "seconds": "177–180",
+        "direction": "Three-second KFF end card with verified website and current social links; link to matching guide only once live."
+      }
+    ],
+    "rights": "Original or licensed realistic visuals with documented commercial site/Pin/video rights. Generic visuals prominently labeled Similar item shown. No copied manufacturer, Amazon or competitor media; no finished MP4 or real demonstration represented."
+  },
+  "execution_ledger": {
+    "date": "2026-12-07",
+    "owner_plan": "https://chatgpt.com/space/page_7a96f7e5f0a88191b7d8f69e1fd5284b",
+    "registry": "libfile_346ce72fdcfc819183636963882e740d",
+    "router_package": "libfile_63568014362881918bf0cd46a354847b",
+    "tools_run": [
+      "Pages read_page: current operating model",
+      "Library read and prepare_materialize: current registry and router",
+      "exec_command: router inspection and local no-action Pinterest dry-run",
+      "GitHub search_prs/fetch_pr/fetch_file: main catalog, approved ledger, both legacy research ledgers and 78 PR snapshots",
+      "Sites get_site: fresh endpoint/token, memory and hidden stdin only",
+      "Public web search: dated rank, maker catalogs and editorial context",
+      "Validation: JSON, ASIN/model/family dedup, sources, score arithmetic, microsites and Pin length/disclosure"
+    ],
+    "router_result": {
+      "decision": "hold_paused_channel",
+      "allow_external_action": false,
+      "scope": "Pinterest release only; separately authorized draft intake permitted."
+    },
+    "access_limits": "Direct reading rules unestablished: search-indexed evidence only. No direct current Amazon offer verification. Exact current packages/revisions unresolved.",
+    "next_action": "Existing KFF research reviewer resolves exact US packages/models/offers and current maker instructions. Existing publication owner receives only cleared assets; no release-cleared handoff made.",
+    "receipt_policy": "Desk added/duplicate counts, GET readback and exact GitHub draft PR/commit receipts recorded in PR description and final report. Drafts/preparation are not public output."
+  }
+}
