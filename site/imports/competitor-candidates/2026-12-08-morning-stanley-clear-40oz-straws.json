@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "batch_name": "2026-12-08 morning US kitchen research",
+  "created": "2026-12-08",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft_only",
+  "methodology": {
+    "deduplication": "Refreshed main products and approved SiteStripe; two legacy research files absent on main read at PR62/63 heads. Checked 79 complete open PR snapshots, exact selected model/family and 126 Desk ASINs.",
+    "source_policy": "Public search-indexed information only where direct page reading rules unestablished. No Amazon requests, scraping, automatic affiliate clicks, paid credits/exports or Creators API usage.",
+    "scoring": "Existing user 50-item framework: demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%. 0–5 heuristic; missing data unknown, not zero or inferred.",
+    "evidence_limits": "One distinct candidate supported. Existing straw accessory research was held previously for compatibility; now selected official Clear/40 OZ SKU supports identity. No actual unit sales, exact-ASIN physical testing or current authorized offer established.",
+    "owner_routing": "Current owner plan and applicable registry read. Adapted Keyword Product Scout to exact-owner replacement intent; Network Product Picks to dated rank, maker SKU and editorial context. No network feed/order/commission result claimed. Existing Desk research intake only, not a new production queue.",
+    "publication_gate": "Current US listing/package/model/offer, matching destination and commercial asset rights pending. Pinterest remains paused; no release-cleared handoff."
+  },
+  "candidates": [
+    {
+      "name": "Stanley Adventure Quencher Travel Tumbler Straws, 40 OZ, 4-Pack, Clear",
+      "asin": "B0BTMXHKS1",
+      "model": {
+        "value": "100000106662",
+        "secondary_part_number": "10-10573-004",
+        "status": "Official US Clear/40 OZ page identifies SKU 100000106662; secondary ASIN metadata agrees and lists part 10-10573-004. Exact current Amazon production/package crosswalk unverified."
+      },
+      "variant": {
+        "capacity_compatibility": "40-ounce Adventure Quencher Travel Tumbler",
+        "pack_count": 4,
+        "color": "Clear",
+        "status": "Maker selected variant and secondary ASIN crosswalk support this research identity. No 30-ounce, ProTour or IceFlow compatibility inferred; current Amazon variant not directly verified."
+      },
+      "category": "Replacement tumbler straws",
+      "keyword": "clear replacement straws for 40 oz Adventure Quencher 4 pack",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/brand/stanley/",
+          "updated": "2026-12-08",
+          "accessed": "2026-12-08",
+          "access_method": "Public search-indexed information only. Direct source access rules unestablished: no direct reading/crawling, Amazon request or affiliate click.",
+          "evidence": "US brand snapshot records B0BTMXHKS1 at #83 in Kitchen Utensils & Gadgets on December 8. This is a third-party category position, not units, brandwide unit totals, AI impressions or conversion; underlying collection not independently audited."
+        },
+        {
+          "publisher": "Stanley 1913",
+          "url": "https://www.stanley1913.com/products/adventure-quencher-travel-tumbler-straws-4-pack?variant=43732095795327",
+          "updated": null,
+          "accessed": "2026-12-08",
+          "access_method": "Public search-indexed information only. Direct source access rules unestablished: no direct reading/crawling, Amazon request or affiliate click.",
+          "evidence": "Official US selected Clear 40 OZ four-pack shows SKU 100000106662. Maker limits intended compatibility to 40 OZ Adventure Quencher. No fit with other lids/sizes, current stock, straw dimensions or material claim adopted."
+        },
+        {
+          "publisher": "Desertcart Oman",
+          "url": "https://www.desertcart.com.om/products/513947890-reusable-quencher-straws-4-pack-of-bpa-free-reusable-straws",
+          "updated": null,
+          "accessed": "2026-12-08",
+          "access_method": "Public search-indexed information only. Direct source access rules unestablished: no direct reading/crawling, Amazon request or affiliate click.",
+          "evidence": "Secondary product metadata maps B0BTMXHKS1 to Clear four-pack for 40 oz, model 100000106662 and part 10-10573-004. Regional seller copy is not an authorized US Amazon offer or material verification."
+        },
+        {
+          "publisher": "AfterQuotes",
+          "url": "https://afterquotes.com/best-stanley-tumbler-accessories/",
+          "updated": "2026-09-26",
+          "accessed": "2026-12-08",
+          "access_method": "Public search-indexed information only. Direct source access rules unestablished: no direct reading/crawling, Amazon request or affiliate click.",
+          "evidence": "Dated independent affiliate accessories roundup includes the Stanley replacement-straw four-pack and discloses AI assistance. Discovery context only; no demonstrated physical fit test or exact-ASIN performance established."
+        },
+        {
+          "publisher": "Stuffworthy",
+          "url": "https://stuffworthy.com/what-size-straw-fits-a-stanley-quencher/",
+          "updated": "2026-12-05",
+          "accessed": "2026-12-08",
+          "access_method": "Public search-indexed information only. Direct source access rules unestablished: no direct reading/crawling, Amazon request or affiliate click.",
+          "evidence": "Dated independent buyer-intent guide separates tumbler capacities and lid styles. It points to maker's size-specific parts; no universal compatibility or measured straw dimension adopted."
+        }
+      ],
+      "purpose": "Replace a lost straw or keep spares for the specified 40-ounce Adventure Quencher.",
+      "audience_fit": "Existing owners seeking a specific replacement part, rather than shoppers needing a complete new tumbler or a universal straw kit.",
+      "buying_objections": [
+        "Identify the exact tumbler and lid before buying; 40-ounce capacity alone does not establish compatibility with every lid family.",
+        "Confirm the current Clear four-pack and model rather than a colored set or 30-ounce pack.",
+        "No cleaning brush or tumbler is assumed included.",
+        "Do not read 'stainless steel drinking cup accessory' as a verified claim that the straws are steel; material remains unknown for this ASIN.",
+        "Verify current maker cleaning, temperature and beverage-use instructions before release; no durability or leakproof promise."
+      ],
+      "dedup_note": "ASIN absent from refreshed main products, approved SiteStripe, both actual research ledgers, 79 complete open PR snapshots and 126 Desk prior ASINs. Model and precise replacement-straw family checked separately; related Stanley tumbler coverage is not this replacement part.",
+      "score": {
+        "scale": "0–5 comparative research heuristic, not sales forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.3,
+          "audience_fit": 3.8,
+          "purchase_intent": 4.4,
+          "content_gap": 3.8,
+          "affiliate_editorial_suitability": 3.6
+        },
+        "rationale": "Dated ordinal rank supports limited demand evidence; no actual units or exact-ASIN physical test. Existing-owner replacement intent is precise, while unresolved current offer and compatibility limits lower confidence.",
+        "weighted_total": 3.77
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "demand_confidence": "Low",
+      "current_offer_verified": false,
+      "current_seller": null,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "verified_straw_material": null,
+      "micrositeUrl": "https://gadget.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "40-Ounce Quencher Replacement Straws: Check the Tumbler and Lid First",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Replacing a Quencher straw? Check the exact tumbler size, lid style and pack before ordering. Kitchen Finds & Favorites will explain the clear four-pack for the 40-ounce Adventure Quencher and the compatibility questions to confirm.",
+        "destination": "https://kitchenfindsfavorites.com/picks/stanley-40-oz-quencher-clear-straws-4-pack/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Drinkware Care & Kitchen Gadgets",
+        "image_brief": "Original 1000×1500 realistic illustration of four generic unbranded clear replacement straws next to a plain handled tumbler and an identification checklist. Prominent Similar item shown label. No Stanley logo/exact design imitation, competitor/Amazon media or simulated fit test. Obtain commercial site/Pin/video rights.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute buyer guide: Which Replacement Straw Fits Your Quencher? Identify the tumbler and lid first, separate 40-ounce Adventure from other capacities/families, confirm a Clear four-pack and distinguish replacement parts from whole tumblers. Original generic diagrams only; no universal-fit or steel-straw claim.",
+      "publication_holds": [
+        "needs_amazon_verification: exact current US ASIN, Clear four-pack, model/production revision, seller and current offer.",
+        "Confirm current maker compatibility and care instructions; do not infer ProTour, IceFlow or different-size fit.",
+        "Destination pending and media rights not cleared; Pinterest paused.",
+        "Keep outside live catalog and approved SiteStripe ledger. Existing publication owner receives only cleared assets; this is research intake only."
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B0BTMXHKS1",
+    "title": "Which Replacement Straw Fits Your Quencher?",
+    "duration_seconds": 180,
+    "status": "production_angle_and_shot_plan_only",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "direction": "Open on original generic tumbler and spare-straw illustration: identify the cup before ordering the part. Include affiliate disclosure visibly and in caption."
+      },
+      {
+        "seconds": "20–55",
+        "direction": "Explain how the tumbler family, capacity and lid are separate checks. Use generic diagrams and labels; no physical fit demonstrated."
+      },
+      {
+        "seconds": "55–90",
+        "direction": "Show the maker's 40-ounce Adventure Quencher compatibility boundary and separate it from 30-ounce, ProTour and IceFlow choices. Confirm current instructions before final production."
+      },
+      {
+        "seconds": "90–120",
+        "direction": "Explain Clear four-pack versus other color packs and verify SKU 100000106662 against package. A replacement part is not a whole tumbler or brush bundle."
+      },
+      {
+        "seconds": "120–150",
+        "direction": "Show a care-checklist graphic. Do not infer the straw is stainless steel from the cup-accessory wording; leave material and dimensions unclaimed pending authorized exact-unit evidence."
+      },
+      {
+        "seconds": "150–177",
+        "direction": "Conditional buying verdict: consider the matching spare part only after identity and current offer checks. Do not cut a mismatched straw or simulate a fit/performance test."
+      },
+      {
+        "seconds": "177–180",
+        "direction": "Three-second KFF end card with verified website and current social links, pointing only to matching guide once live."
+      }
+    ],
+    "rights": "Original or commercially licensed realistic visuals; generic images labeled Similar item shown. No manufacturer/competitor/Amazon images, invented tests or finished MP4 represented."
+  },
+  "execution_ledger": {
+    "date": "2026-12-08",
+    "owner_plan": "https://chatgpt.com/space/page_7a96f7e5f0a88191b7d8f69e1fd5284b",
+    "registry": "libfile_346ce72fdcfc819183636963882e740d",
+    "router_package": "libfile_63568014362881918bf0cd46a354847b",
+    "tools_run": [
+      "Pages read_page: current owner plan",
+      "Library read and prepare_materialize: registry and router",
+      "exec_command: router inspection and local no-action Pinterest dry-run",
+      "GitHub search_prs/fetch_pr/fetch_file: catalog/ledger and 79 full PRs",
+      "Sites get_site: current live origin and fresh token kept only in memory/hidden stdin",
+      "Public web search: dated rank, official selected SKU and editorial context",
+      "Validation: JSON, ASIN/model/family dedup, source hygiene, score, microsite and Pin constraints"
+    ],
+    "router_result": {
+      "decision": "hold_paused_channel",
+      "allow_external_action": false,
+      "scope": "Pinterest release; separately authorized draft intake permitted."
+    },
+    "access_limits": "Direct page rules unestablished: indexed information only. Exact current Amazon offer, revision and straw material unverified.",
+    "next_action": "Existing research reviewer checks current US listing/package/compatibility and asset rights; existing KFF publication owner receives only cleared material.",
+    "receipt_policy": "Native POST/GET counts and exact draft PR/commit receipt recorded in PR description and final report. Drafts and preparation are not public outputs."
+  }
+}
