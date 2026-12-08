@@ -1,0 +1,373 @@
+{
+  "schema_version": 1,
+  "batch_name": "KFF US product research — 2026-12-08 afternoon",
+  "created": "2026-12-08",
+  "marketplace": "US",
+  "candidate_count": 2,
+  "status": "research_draft_not_public",
+  "methodology": {
+    "weights": {
+      "demand": 0.25,
+      "audience_fit": 0.25,
+      "purchase_intent": 0.2,
+      "content_gap": 0.15,
+      "affiliate_editorial_suitability": 0.15
+    },
+    "score_limits": "Comparative editorial heuristics, not forecasts. Missing measurements, seller/offer, unit sales, query volumes and exact-ASIN independent testing are unknown. Ratings/reviews not retained because of conflicting source counts and user exclusion of competitor ratings.",
+    "dedup": {
+      "main_products": 191,
+      "approved_sitestripe_entries": 15,
+      "comparison_batch_items": 50,
+      "competitor_ledger": "Read from PR62 head because absent on main",
+      "comparison_batch_ledger": "Read from PR63 head because absent on main",
+      "open_pr_snapshots": 80,
+      "desk_prior_asins": 127,
+      "result": "2 distinct ASINs; zero selected duplicates"
+    },
+    "source_policy": "Public search plus individual public manufacturer and independent snapshot reads. No Amazon page requests, Special Link clicks, paid credits, exports, trials or Creators API connection used. Public snapshot Amazon-link ASINs and secondary exact model records provide research IDs only.",
+    "source_limits": "ParseShelf is an attributed republished rank observation, not an authorized direct Amazon verification. Yahoo full page access failed; only indexed selection evidence retained. Other secondary sources search-indexed only. Conflicting color labels and dimensions remain flagged.",
+    "owner_routing": "Adapted Keyword Product Scout and Network Product Picks run in current existing KFF research intake. Existing reviewer resolves holds; existing KFF publication owner receives only cleared assets. No duplicate queue or publisher.",
+    "pinterest": "Paused. Original copy only; destinations pending. Router dry-run returned hold_paused_channel and allow_external_action false.",
+    "shortlist_limits": [
+      {
+        "asin": "B00XK69NRW",
+        "name": "Utopia Kitchen White Flour Sack Towels, 12 Pack, 28 × 28 inches",
+        "outcome": "Held out of intake. Current rank and secondary UK0062 evidence found, but an authoritative exact-model manufacturer page was not established. Serious Eats bar-towel test concerns another product and was not transferred."
+      }
+    ],
+    "publication_gate": [
+      "needs_amazon_verification: exact US listing, selected variant, seller, availability and offer remain unverified",
+      "Matching public /picks/ page pending",
+      "Original or licensed assets not produced or cleared",
+      "Pinterest paused; draft only",
+      "Existing reviewer must clear evidence and identity before the existing KFF publication owner can receive release-ready assets"
+    ]
+  },
+  "candidates": [
+    {
+      "name": "OTOTO Splatypus Jar Scraper/Spatula",
+      "asin": "B07H7ZDBV4",
+      "model": {
+        "value": "OT887",
+        "status": "Secondary retailers identify OT887 and link it to this ASIN; primary maker page confirms Splatypus family but does not expose model code"
+      },
+      "variant": {
+        "value": "Single Splatypus jar scraper; retailer describes Blue & Orange",
+        "status": "Count/color supported by secondary retail evidence; exact Amazon variant unverified. Do not normalize conflicting yellow/orange color labels."
+      },
+      "category": "Kitchen utensils / jar scrapers",
+      "keyword": "OTOTO Splatypus jar spatula for peanut butter jars",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/13162311-dining-and-entertaining/",
+          "updated": "2026-12-08",
+          "accessed": "2026-12-08",
+          "access_method": "Public page directly retrieved by web open and find",
+          "evidence": "US Dining & Entertaining snapshot dated December 8 records B07H7ZDBV4 at #65, up eight positions from the prior daily snapshot (#73), with seven consecutive observations in its free window. Independent republished observation, not Amazon directly verified or unit sales."
+        },
+        {
+          "publisher": "OTOTO",
+          "url": "https://ototodesign.com/collections/best-sellers/products/splatypus-jar-scraper-spatula",
+          "updated": null,
+          "accessed": "2026-12-08",
+          "access_method": "Public manufacturer page directly retrieved by web open",
+          "evidence": "Maker identifies Splatypus as a jar scraper, lists plastic and silicone and dimensions 1.32 × 0.88 × 8.35 inches. These are maker-family specs, not independently measured or exact-ASIN confirmed."
+        },
+        {
+          "publisher": "Everything Kitchens",
+          "url": "https://www.everythingkitchens.com/ototo-splatypus-jar-scraper-spatula.html",
+          "updated": null,
+          "accessed": "2026-12-08",
+          "access_method": "Public search-indexed evidence; no Amazon request",
+          "evidence": "Retailer identifies OT887, GTIN 07290015168878, one scraper and Blue & Orange. Secondary identity corroboration; no current Amazon offer verification."
+        },
+        {
+          "publisher": "Grill Parts America",
+          "url": "https://www.grillpartsamerica.com/products/ototo-splatypus-jar-spatula-silicone-spatula-small-spatula-bowl-scraper",
+          "updated": null,
+          "accessed": "2026-12-08",
+          "access_method": "Public search-indexed evidence; no Amazon request",
+          "evidence": "Public retail record pairs model/part OT887 with SKU B07H7ZDBV4. Used only to cross-reference identity."
+        },
+        {
+          "publisher": "Yahoo Shopping",
+          "url": "https://shopping.yahoo.com/gift-ideas/article/the-24-best-stocking-stuffers-of-2026-for-everyone-on-your-list-all-under-25-214554749.html",
+          "updated": "2026-12-02",
+          "accessed": "2026-12-08",
+          "access_method": "Public search-indexed excerpt; direct web open returned Internal Error; full page not verified",
+          "evidence": "Amanda Garrity includes Splatypus in a December 2 gift guide. Editorial selection adds recent awareness context; no exact-ASIN physical test established."
+        }
+      ],
+      "purpose": "Reach into condiment jars and spread their contents using a small dedicated scraper.",
+      "audience_fit": "KFF breakfast cooks who regularly use spread jars and gift buyers seeking a small utensil with a specific kitchen job. Audience inference; no conversion evidence.",
+      "buying_objections": [
+        "A household with a suitable narrow scraper may gain little from another utensil.",
+        "Check head width and usable reach against the actual jar opening and depth; overall length alone does not establish fit.",
+        "A small jar tool may be inefficient for larger mixing tasks; no stiffness, durability or hand-comfort tests were performed."
+      ],
+      "dedup_note": "No exact ASIN, Splatypus name or OT887 match in the four requested repository ledgers, 80 open PR snapshots or 127 Desk prior ASINs. Different purpose from previously queued OTOTO Red utensil rest.",
+      "score": {
+        "scale": "0–5 heuristic; not a sales forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.3,
+          "audience_fit": 4.4,
+          "purchase_intent": 4,
+          "content_gap": 3.9,
+          "affiliate_editorial_suitability": 4
+        },
+        "weighted_total": 3.91,
+        "rationale": "Recent seven-observation rank evidence and dated gift coverage support interest, with a precise task and useful fit demonstration. Exact-ASIN testing, current offer and search-volume data are unknown."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "demand_confidence": "Medium",
+      "current_offer_verified": false,
+      "current_seller": null,
+      "estimated_unit_sales": null,
+      "actual_units_sold": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "micrositeUrl": "https://gadget.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "OTOTO Splatypus Jar Spatula: Check Reach Before You Buy",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Shopping for a peanut butter jar spatula? Plan around jar opening, usable reach and whether you already own a suitable scraper. Our Kitchen Finds & Favorites guide will focus on those practical checks before adding another utensil.",
+        "destination": "https://kitchenfindsfavorites.com/picks/ototo-splatypus-jar-scraper-ot887/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Kitchen Gadgets & Practical Gift Ideas",
+        "image_brief": "Original 1000 × 1500 still life of unbranded condiment jars, toast and a generic slim scraper. Prominent Similar item shown label. Do not reproduce OTOTO character geometry, brand art or competitor/Amazon images. Use owned photography or licensed generic assets; rights clearance pending.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute jar-fit decision guide: show how to check opening and depth, compare a generic scraper with a spoon, and explain when another specialty utensil adds little. Exact Splatypus footage requires authorized sample or licensed footage; generic visuals labeled Similar item shown. No savings or test-result claims.",
+      "publication_holds": [
+        "needs_amazon_verification: exact US listing, selected variant, seller, availability and offer remain unverified",
+        "Matching public /picks/ page pending",
+        "Original or licensed assets not produced or cleared",
+        "Pinterest paused; draft only",
+        "Existing reviewer must clear evidence and identity before the existing KFF publication owner can receive release-ready assets"
+      ]
+    },
+    {
+      "name": "HOST Beer FREEZE Cooling Cup in Gray, Set of 2",
+      "asin": "B00OJI35GA",
+      "model": {
+        "value": "3309",
+        "status": "True Brands primary collection identifies 3309; HOST product URL /3309 matches gray two-cup family; secondary public ASIN record ties 3309 to B00OJI35GA"
+      },
+      "variant": {
+        "value": "Gray, set of 2, nominal 16 oz cups",
+        "status": "Primary HOST page confirms count, color and capacity. Exact Amazon offer/variant unverified. Distinct from glass model 11402 and single cup 2969."
+      },
+      "category": "Drinkware / freezable cooling cups",
+      "keyword": "HOST Beer FREEZE gray 16 oz set of 2 3309",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/13162311-dining-and-entertaining/",
+          "updated": "2026-12-08",
+          "accessed": "2026-12-08",
+          "access_method": "Public page directly retrieved by web open",
+          "evidence": "US Dining & Entertaining December 8 snapshot records B00OJI35GA at #71, up sixteen positions from prior daily snapshot (#87), with two consecutive observations in the free window. Short observed history; no actual units established."
+        },
+        {
+          "publisher": "HOST",
+          "url": "https://chillwithhost.com/collections/shop-by-technology/products/3309",
+          "updated": null,
+          "accessed": "2026-12-08",
+          "access_method": "Public search-indexed evidence; no Amazon request",
+          "evidence": "Maker identifies gray set of two, 16 oz cups with gel-filled insulated walls, hand washing and a preparatory freeze of at least two hours. Manufacturer instructions, not measured cooling performance. Do not transfer glass model 11402 specifications."
+        },
+        {
+          "publisher": "True Brands",
+          "url": "https://truebrands.com/collections/beer-freeze",
+          "updated": null,
+          "accessed": "2026-12-08",
+          "access_method": "Public primary collection retrieved by web open; model match also visible in search",
+          "evidence": "Primary brand collection pairs HOST item 3309 with gray set of two and separately lists single-cup and other color models."
+        },
+        {
+          "publisher": "PriceHistory.app",
+          "url": "https://pricehistory.app/p/host-freeze-beer-glasses-freezable-beer-gifts-kNA6FHyp",
+          "updated": null,
+          "accessed": "2026-12-08",
+          "access_method": "Public search-indexed evidence; no Amazon request",
+          "evidence": "Public product-code record identifies B00OJI35GA and model 3309, gray set of two. Secondary identity evidence only; its prices and predictions are excluded."
+        },
+        {
+          "publisher": "4stnotary",
+          "url": "https://4stnotary.com/best-beer-mugs/",
+          "updated": null,
+          "accessed": "2026-12-08",
+          "access_method": "Public search-indexed excerpt; November 7 is stated data-pull date, publication/update date unknown",
+          "evidence": "Comparison states its product-data pull was November 7 and includes HOST 3309. It explicitly says it did not test the mugs. Weak supplementary editorial coverage, not physical testing or independently confirmed sales. Page update date unknown."
+        }
+      ],
+      "purpose": "Pre-chill a pair of gel-wall pint cups before serving cold drinks.",
+      "audience_fit": "KFF households planning cold-drink service who can reserve freezer space and accept washing cups by hand. Audience inference; no unit-sales or conversion evidence.",
+      "buying_objections": [
+        "Requires freezer planning and storage room before serving.",
+        "Hand washing may be inconvenient for households that prefer dishwasher-safe drinkware.",
+        "Handle-free design may not suit every user; no grip, weight or accessibility testing performed.",
+        "Confirm cup measurements and material generation: secondary dimension fields differ; exact-ASIN dimensions remain unknown.",
+        "Nominal 16 oz capacity does not establish a full 16 oz beverage pour with foam or headspace."
+      ],
+      "dedup_note": "No exact ASIN or HOST FREEZE family match in four requested repository ledgers, 80 open PR snapshots or 127 Desk prior ASINs.",
+      "score": {
+        "scale": "0–5 heuristic; not a sales forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 2.9,
+          "audience_fit": 3.9,
+          "purchase_intent": 4,
+          "content_gap": 4.1,
+          "affiliate_editorial_suitability": 3.9
+        },
+        "weighted_total": 3.7,
+        "rationale": "Two-observation rank history limits demand confidence. Model-specific maker evidence and clear freezer-space/care decisions create a useful editorial comparison. Exact-ASIN testing and current offer unknown."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "demand_confidence": "Low",
+      "current_offer_verified": false,
+      "current_seller": null,
+      "estimated_unit_sales": null,
+      "actual_units_sold": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "micrositeUrl": "https://gadget.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "HOST Beer FREEZE 3309: Freezer Space and Hand-Wash Checks",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Considering the gray two-cup HOST set? Check freezer space, preparation time, hand-wash care and nominal capacity before choosing gel-wall cups for cold drinks. A practical Kitchen Finds & Favorites buying guide is planned.",
+        "destination": "https://kitchenfindsfavorites.com/picks/host-beer-freeze-gray-16oz-2-pack-3309/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Kitchen Drinkware & Entertaining",
+        "image_brief": "Original 1000 × 1500 photograph of a freezer shelf, measuring tape and two generic unbranded cold-drink cups with water. Prominent Similar item shown label. No alcohol packaging, cooling-temperature graphics, performance claims, copied product geometry or merchant images. Owned or licensed imagery; rights clearance pending.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Compare freezer planning, hand washing, nominal capacity and handle-free use with ordinary cold-drink cups. Show the decision checklist rather than an unperformed temperature contest. Do not promise duration or exact temperatures.",
+      "publication_holds": [
+        "needs_amazon_verification: exact US listing, selected variant, seller, availability and offer remain unverified",
+        "Matching public /picks/ page pending",
+        "Original or licensed assets not produced or cleared",
+        "Pinterest paused; draft only",
+        "Existing reviewer must clear evidence and identity before the existing KFF publication owner can receive release-ready assets"
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B07H7ZDBV4",
+    "duration_seconds": 180,
+    "title": "Will this jar spatula fit the jars you actually use?",
+    "status": "production_brief_only_no_video_created",
+    "format": "Vertical 9:16; original footage, minimal text, spoken affiliate disclosure, captions; no prices",
+    "angle": "Three-minute jar-fit decision guide: show how to check opening and depth, compare a generic scraper with a spoon, and explain when another specialty utensil adds little. Exact Splatypus footage requires authorized sample or licensed footage; generic visuals labeled Similar item shown. No savings or test-result claims.",
+    "segments": [
+      {
+        "start": 0,
+        "end": 20,
+        "action": "Show an unbranded jar and spoon with residual spread. Introduce the fit question and speak the affiliate disclosure; no amount-wasted claim."
+      },
+      {
+        "start": 20,
+        "end": 55,
+        "action": "Measure jar opening and depth. Explain why tool head width and usable reach matter more than an attractive shape. Generic footage marked Similar item shown."
+      },
+      {
+        "start": 55,
+        "end": 90,
+        "action": "Identify Splatypus and secondary model OT887 in narration. Attribute maker dimensions to its product family; exact Amazon variant still requires verification. Do not portray a generic tool as the product."
+      },
+      {
+        "start": 90,
+        "end": 120,
+        "action": "Storyboard a future same-jar comparison with a spoon and plain scraper. Film only after acquiring a lawful sample/footage; disclose methods and results then, with no fabricated winner now."
+      },
+      {
+        "start": 120,
+        "end": 150,
+        "action": "Explain who might need a jar-specific tool and who already has a suitable alternative. Demonstrate measuring techniques without ergonomics or safety promises."
+      },
+      {
+        "start": 150,
+        "end": 177,
+        "action": "Recap fit, drawer duplication and care checks. Mention dated editorial inclusion only as selection context; no unit sales, rank guarantee or KFF hands-on claim."
+      },
+      {
+        "start": 177,
+        "end": 180,
+        "action": "Three-second KFF end-card with site and approved social links, CTA to the matching guide only after it exists. Affiliate disclosure remains readable."
+      }
+    ],
+    "end_card_links": {
+      "site": "https://kitchenfindsfavorites.com",
+      "pinterest": "https://www.pinterest.com/kitchenfindsfavorites/",
+      "instagram": "https://www.instagram.com/kitchenfindsfavorites/",
+      "tiktok": "https://www.tiktok.com/@kitchenfindsfavorites",
+      "youtube": "https://www.youtube.com/@kitchenfindsfavorites"
+    },
+    "release_holds": [
+      "needs_amazon_verification: exact US listing, selected variant, seller, availability and offer remain unverified",
+      "Matching public /picks/ page pending",
+      "Original or licensed assets not produced or cleared",
+      "Pinterest paused; draft only",
+      "Existing reviewer must clear evidence and identity before the existing KFF publication owner can receive release-ready assets"
+    ]
+  },
+  "execution_ledger": {
+    "date": "2026-12-08",
+    "tools_run": [
+      "Sites get_site",
+      "GitHub search_prs, fetch_pr (80), fetch_file (four ledgers, using two existing PR heads)",
+      "ChatGPT Space read_page",
+      "Library read registry",
+      "exec_command local router source read and check_event.py dry-run",
+      "Public web search, open, find",
+      "Private Site GET /api/research through HTTPS with hidden-stdin fresh token",
+      "Private Site POST /api/research"
+    ],
+    "baseline": {
+      "priorAsins": 127,
+      "queue": 378,
+      "products": 10
+    },
+    "outcome": "Two saved, zero duplicates; GET readback confirms both ASINs, priorAsins 127→129, draft queue 378→384, live products unchanged at 10. Draft pages/video/Pin queue entries are preparation, not public outputs.",
+    "access_blocked": [
+      "Yahoo direct page: Internal Error; search-indexed evidence only",
+      "Exact Amazon listing/variant/offer not verified; no Amazon requests attempted"
+    ],
+    "next_action": "Existing reviewer verifies exact listing, color/count/model, destination and asset rights. Existing KFF publication owner gets cleared assets only; Pinterest stays paused.",
+    "desk_write_receipt": {
+      "status": 200,
+      "data": {
+        "added": [
+          "B07H7ZDBV4",
+          "B00OJI35GA"
+        ],
+        "duplicates": []
+      }
+    },
+    "local_recovery": "Two local stdin parse failures occurred before HTTP request creation due to terminal canonical line length. GET confirmed both ASINs absent; corrected noncanonical hidden stdin. Exactly one successful HTTP POST, 2 added, 0 duplicates.",
+    "desk_readback": {
+      "http_status": 200,
+      "priorAsins": 129,
+      "queue": 384,
+      "products": 10,
+      "selected_asins_present": true
+    }
+  }
+}
