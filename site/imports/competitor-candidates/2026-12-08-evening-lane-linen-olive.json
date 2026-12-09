@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "batch_name": "KFF US product research — December 8 evening",
+  "created": "2026-12-08",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft_not_public",
+  "methodology": {
+    "framework": "Uses requested 50-item weights: demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%. Unknown data are null; scores are comparative editorial judgments.",
+    "source_policy": "Public web search and selected individual public source reads. Bare ASIN beside public product link plus secondary exact-model record. No Amazon page requests, Special Link clicks, purchases, paid credits, trials, paid exports or Creators API connection used.",
+    "dedup": {
+      "open_pr_snapshots": 81,
+      "desk_prior_asins": 129,
+      "files": [
+        "site/products.json",
+        "site/imports/sitestripe.json",
+        "site/imports/competitor-candidates.json",
+        "site/imports/pinterest-research-batch-50.json"
+      ],
+      "research_ledger_refs": [
+        "codex/competitor-product-candidates-2026-11-08",
+        "codex/pinterest-product-research-50-2026-11-08"
+      ],
+      "selected_duplicates": 0
+    },
+    "model_limits": "US brand page default is Black; Olive option listed. AU selected model corroborates code but cannot establish US Amazon variant/offer. Article testing is another size/weave and does not validate this ASIN.",
+    "owner_routing": "Current Keyword Product Scout / Network Product Picks equivalents used for existing KFF research intake. No archived scheduler or credentials used. Existing reviewer clears holds; existing publication owner receives only passing assets. Pinterest remains paused.",
+    "shortlist": [
+      {
+        "name": "The Ove Glove — Pack of 2 Oven Mitts",
+        "asin": "B0797DTFLM",
+        "outcome": "Held out of intake. Current rank and maker two-glove page found, but secondary model identity and exact test/package correspondence need resolution. Independent family testing raises heat-protection concerns; no positive recommendation or temperature claim adopted.",
+        "sources": [
+          {
+            "url": "https://oveglove.com/products/the-ove-glove-2count",
+            "updated": null,
+            "accessed": "2026-12-08"
+          },
+          {
+            "url": "https://prudentreviews.com/best-oven-mitts/",
+            "updated": "2026-04-14",
+            "accessed": "2026-12-08"
+          }
+        ]
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "name": "LANE LINEN 6 Piece Multiweave Kitchen Towel Set — Olive",
+      "asin": "B0BN5PBY7G",
+      "model": {
+        "value": "MLTIWEAVEKT6PC-OLV",
+        "status": "Australian brand page exposes exact SKU; secondary public US product record pairs it with ASIN. US brand product page confirms family but does not expose selected olive SKU. Amazon listing unverified."
+      },
+      "variant": {
+        "color": "Olive",
+        "count": 6,
+        "nominal_us_size": "18 × 28 inches",
+        "status": "US family page lists six towels, size and Olive as an option; default page is Black. Australian selected Olive page lists 45 × 71 cm. Regional nominal sizes are not an exact measurement equivalence or proof of identical packaging."
+      },
+      "category": "Kitchen linens / dish towels",
+      "keyword": "Lane Linen olive multiweave kitchen towels 6 pack",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/1063916-kitchen-and-table-linens/",
+          "updated": "2026-12-08",
+          "accessed": "2026-12-08",
+          "access_method": "Public individual page open; no Amazon requests",
+          "evidence": "December 8 US Kitchen & Table Linens snapshot records B0BN5PBY7G at #11, two places above the prior daily snapshot (#13), with seven consecutive observations in the free window. Attributed republished rank observation; not direct Amazon verification or actual units."
+        },
+        {
+          "publisher": "Lane Linen US",
+          "url": "https://lanelinen.com/products/6-piece-multiweave-kitchen-towel-set",
+          "updated": null,
+          "accessed": "2026-12-08",
+          "access_method": "Public product page opened from observed collection link",
+          "evidence": "Brand family page identifies a six-piece cotton Multiweave set, nominal 18 × 28 inches, and offers Olive among its color options; retrieved default is Black. Brand care guidance includes prewashing, cold washing, low tumble drying and no bleach. Performance promises were not adopted."
+        },
+        {
+          "publisher": "Lane Linen Australia",
+          "url": "https://lanelinen.com.au/collections/25-under/products/set-of-6-multiweave-kitchen-towels-olive?variant=48952181883188",
+          "updated": null,
+          "accessed": "2026-12-08",
+          "access_method": "Public individual regional brand page open",
+          "evidence": "Selected Olive page shows SKU MLTIWEAVEKT6PC-OLV, six cotton towels and 45 × 71 cm nominal dimensions. Useful exact model/color cross-check; Australian page does not verify US Amazon packaging, current seller or offer. Regional washing guidance differs in some details; use the selected US package label."
+        },
+        {
+          "publisher": "PriceHistory.app",
+          "url": "https://pricehistory.app/p/lane-linen-cotton-kitchen-towels-set-6-6ArnoFIm",
+          "updated": null,
+          "accessed": "2026-12-08",
+          "access_method": "Public search-indexed excerpt only",
+          "evidence": "Public product-code record pairs ASIN B0BN5PBY7G with model MLTIWEAVEKT6PC-OLV, Olive six-pack and nominal 18 × 28 inches. Identity corroboration only; prices, forecasts and ratings excluded."
+        },
+        {
+          "publisher": "Food & Wine",
+          "url": "https://www.foodandwine.com/amazon-shopper-loved-affordable-kitchen-towels-12262518",
+          "updated": "2026-11-19",
+          "accessed": "2026-12-08",
+          "access_method": "Public search-indexed article excerpt; November 19 is returned article date",
+          "evidence": "November 19 first-person article covers Lane Linen six towels described as 15 × 25 inches with a striped herringbone design. Different size/weave from this Multiweave candidate; brand-level editorial attention only. Its test findings, ratings and performance claims are not transferred."
+        }
+      ],
+      "purpose": "Provide a six-towel rotation for drying dishes, drying hands and routine kitchen cleanup.",
+      "audience_fit": "KFF everyday home cooks who want coordinated olive kitchen textiles and enough cloths to rotate between uses and washes. Audience inference, not measured demand or conversion.",
+      "buying_objections": [
+        "Check whether six full-size cloths suit available drawer and drying space.",
+        "Confirm the selected package is Multiweave, Olive and six pieces; Classic/Striped Herringbone, four-piece and twelve-piece listings are different options.",
+        "Check the care label against laundry habits. Do not assume the set tolerates bleach or high dryer heat.",
+        "Absorbency, lint, drying time, colorfastness and shrinkage for this exact ASIN remain unknown; a cotton label does not establish those results.",
+        "Nominal towel dimensions and the amount of fabric after washing may differ; no KFF measurement has been performed."
+      ],
+      "score": {
+        "scale": "0–5 editorial heuristic; not a sales forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.7,
+          "audience_fit": 4.2,
+          "purchase_intent": 4,
+          "content_gap": 4,
+          "affiliate_editorial_suitability": 3.8
+        },
+        "weighted_total": 3.95,
+        "rationale": "Seven dated rank observations and model/color corroboration support research intake. Useful content gap is distinguishing pack, weave, size and laundry care. Exact-ASIN independent testing, current offer and query-volume evidence are unknown; unrelated family testing contributes no performance score."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "demand_confidence": "Medium",
+      "current_offer_verified": false,
+      "current_seller": null,
+      "actual_unit_sales": null,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "dedup_note": "No ASIN, LANE LINEN brand or MLTIWEAVEKT6PC-OLV match across the four requested repository ledgers, 81 open PR snapshots and 129 Desk prior ASINs. US main products and SiteStripe read directly; two research ledgers read from their existing draft PR heads because absent on main.",
+      "micrositeUrl": "https://gadget.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Lane Linen Olive Kitchen Towels: Check the Six-Pack, Weave and Care",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Choosing olive kitchen towels? Compare the exact pack, Multiweave pattern, nominal size and laundry label before ordering. This planned Kitchen Finds & Favorites guide focuses on the model match and practical storage checks. Absorbency and shrinkage for this ASIN remain untested.",
+        "destination": "https://kitchenfindsfavorites.com/picks/lane-linen-olive-multiweave-kitchen-towels-6-pack/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Kitchen Linens & Everyday Cleanup",
+        "image_brief": "Original or licensed 1000 × 1500 photograph of folded generic olive cotton cloths beside a dish rack and measuring tape. Prominent Similar item shown label. Do not reproduce the manufacturer's weave assortment or use merchant/Amazon photos. No absorption, drying-time, hygiene or durability graphics. Rights clearance pending.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute buying checklist: distinguish six-piece Olive Multiweave from herringbone and other pack sizes, plan drawer/drying space and read laundry care. Show generic cloths with Similar item shown until lawful exact-product footage is cleared. No invented absorption, shrinkage or savings results.",
+      "publication_holds": [
+        "needs_amazon_verification: exact US ASIN title, color, weave, count, selected size, seller and availability",
+        "Resolve regional dimensions and care against US package; maker SKU crosswalk is research evidence only",
+        "Matching public /picks/ destination pending",
+        "Original/licensed footage and image rights pending",
+        "Pinterest paused; no publication",
+        "Existing reviewer clears identity/evidence before the existing KFF publication owner receives release-ready assets"
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B0BN5PBY7G",
+    "title": "Which Lane Linen towel set are you actually buying?",
+    "duration_seconds": 180,
+    "status": "production_brief_only_no_video_created",
+    "format": "Vertical 9:16, original/licensed realistic footage, minimal text and captions; spoken affiliate disclosure; no prices",
+    "segments": [
+      {
+        "start": 0,
+        "end": 20,
+        "brief": "Open with a drawer and generic olive towels, label Similar item shown, speak affiliate disclosure. Ask the pack-and-weave buying question without promising performance."
+      },
+      {
+        "start": 20,
+        "end": 55,
+        "brief": "Explain six-piece Multiweave versus four/twelve-piece and herringbone options. Use original text diagrams, no merchant images."
+      },
+      {
+        "start": 55,
+        "end": 90,
+        "brief": "Explain research identity: B0BN5PBY7G and regional SKU MLTIWEAVEKT6PC-OLV. Note US selection remains unverified; do not show generic packaging as the product."
+      },
+      {
+        "start": 90,
+        "end": 120,
+        "brief": "Use measuring tape and generic towels to illustrate nominal 18 × 28-inch drawer/drying space. Clearly distinguish demonstration from exact-product measurement."
+      },
+      {
+        "start": 120,
+        "end": 150,
+        "brief": "Explain checking US package care before laundering; no bleach tolerance, lint-free or shrink-free claim. Plan a future pre/post-wash measurement only with a lawful sample."
+      },
+      {
+        "start": 150,
+        "end": 177,
+        "brief": "Buy-if decision: coordinated towel rotation fits your storage and laundry routine. Skip-if decision: you need independently proven absorption or already have enough suitable towels. No invented results or comparison winner."
+      },
+      {
+        "start": 177,
+        "end": 180,
+        "brief": "Three-second KFF end-card with site and approved social links, readable disclosure and CTA only to the matching guide after it exists."
+      }
+    ],
+    "release_holds": [
+      "needs_amazon_verification: exact US ASIN title, color, weave, count, selected size, seller and availability",
+      "Resolve regional dimensions and care against US package; maker SKU crosswalk is research evidence only",
+      "Matching public /picks/ destination pending",
+      "Original/licensed footage and image rights pending",
+      "Pinterest paused; no publication",
+      "Existing reviewer clears identity/evidence before the existing KFF publication owner receives release-ready assets"
+    ],
+    "end_card_links": {
+      "site": "https://kitchenfindsfavorites.com",
+      "pinterest": "https://www.pinterest.com/kitchenfindsfavorites/",
+      "instagram": "https://www.instagram.com/kitchenfindsfavorites/",
+      "tiktok": "https://www.tiktok.com/@kitchenfindsfavorites",
+      "youtube": "https://www.youtube.com/@kitchenfindsfavorites"
+    }
+  },
+  "execution_ledger": {
+    "date": "2026-12-08",
+    "tools_run": [
+      "Sites get_site",
+      "GitHub search_prs, fetch_pr (81) and fetch_file (four requested ledgers; two retrieved at known PR heads)",
+      "ChatGPT Space read_page",
+      "Library read registry",
+      "Skills read research framework",
+      "exec_command local router read and check_event dry-run",
+      "Public web search, open, find, click on manufacturer collection link",
+      "Private HTTPS GET /api/research with fresh authorization in hidden stdin",
+      "Private HTTPS POST /api/research and GET readback",
+      "GitHub create_branch, create_file and committed-file readback"
+    ],
+    "router_result": {
+      "decision": "hold_paused_channel",
+      "allow_external_action": false
+    },
+    "baseline": {
+      "priorAsins": 129,
+      "queue": 384,
+      "products": 10
+    },
+    "access_limits": [
+      "No direct Amazon listing/offer verification attempted",
+      "Secondary identity and Food & Wine article search-indexed only",
+      "Source update dates unknown unless explicitly stated"
+    ],
+    "outcome": "1 saved, 0 duplicates. Prior ASINs 129→130; draft queue 384→387; products unchanged at 10. Draft page/video/Pin queue records are preparation, not public outputs.",
+    "next_action": "Existing reviewer verifies exact US listing and selected weave/count/color/size, then destination and asset rights; existing publication owner receives only cleared assets. Pinterest stays paused.",
+    "desk_write_receipt": {
+      "status": 200,
+      "data": {
+        "added": [
+          "B0BN5PBY7G"
+        ],
+        "duplicates": []
+      }
+    },
+    "desk_readback": {
+      "http_status": 200,
+      "priorAsins": 130,
+      "queue": 387,
+      "products": 10,
+      "asin_present": true
+    }
+  }
+}
