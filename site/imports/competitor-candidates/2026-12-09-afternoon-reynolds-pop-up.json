@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "batch_name": "KFF US product research — December 9 afternoon",
+  "created": "2026-12-09",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft_not_public",
+  "methodology": {
+    "framework": "Requested 50-item weights applied: demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%. Unknown evidence remains null; scores are editorial judgments.",
+    "source_policy": "Public search and selected individual primary/editorial/snapshot pages only. Bare ASIN from public rank product-link row. No Amazon requests, automatic Special Link clicks, purchases, paid credits, trials, paid exports or Creators API use.",
+    "dedup": {
+      "open_pr_snapshots": 83,
+      "desk_prior_asins": 131,
+      "files": [
+        "site/products.json",
+        "site/imports/sitestripe.json",
+        "site/imports/competitor-candidates.json",
+        "site/imports/pinterest-research-batch-50.json"
+      ],
+      "research_ledger_refs": [
+        "codex/competitor-product-candidates-2026-11-08",
+        "codex/pinterest-product-research-50-2026-11-08"
+      ],
+      "selected_duplicates": 0
+    },
+    "shortlist": [
+      {
+        "name": "Beech rolling pin, nominal 17.6 inches",
+        "asin": "B082HCZ44Z",
+        "outcome": "Held: current public sources disagree on brand, with Lowe's seller record naming CHEFMADE and another record HELFERX. No reliable primary exact identity established.",
+        "sources": [
+          {
+            "url": "https://www.lowes.com/pd/CHEFMADE-Beech-Wood-Rolling-Pin-17-6-Inch-with-Ergonomic-Rotating-Handles-and-Nylon-Bearings-for-Dough-Pizza-Pastry-Bread-and-Cookies/105399715",
+            "updated": null,
+            "accessed": "2026-12-09"
+          }
+        ]
+      },
+      {
+        "name": "Geesta adjustable collapsible cooling rack",
+        "asin": "B08BL5MP3Z",
+        "outcome": "Held: current rank and secondary specifications found, but authoritative exact model/variant record not established; no intake.",
+        "sources": [
+          {
+            "url": "https://www.desertcart.in/products/233180042-geesta-2-3-4-tier-upgraded-collapsible-cooling-rack-adjustable",
+            "updated": null,
+            "accessed": "2026-12-09"
+          }
+        ]
+      }
+    ],
+    "routing": "Current Keyword Product Scout and Network Product Picks equivalents used in existing KFF research intake. Existing reviewer clears holds, existing publication owner receives only passing items. No duplicate publisher or queue.",
+    "pinterest": "Paused. Local router dry-run: hold_paused_channel, allow_external_action false. Original Pin draft only."
+  },
+  "candidates": [
+    {
+      "name": "Reynolds Kitchens Pop-Up Parchment Paper Sheets, 30 Count",
+      "asin": "B07L25WYS2",
+      "model": {
+        "value": "G79277",
+        "status": "Secondary Walmart record identifies model G79277 and EAN 0010900315821 for the 30-count box. Primary brand page confirms product family but not ASIN/model crosswalk."
+      },
+      "variant": {
+        "count": 30,
+        "format": "White pre-cut sheets in pop-up dispensing box",
+        "nominal_size": "10.7 × 13.6 inches in current retail records",
+        "status": "Secondary retail configuration, not verified US Amazon selection. Other records give different nominal measurements. Do not substitute the 125-count model 00G79297, 22-count cookie sheets, or an unbleached roll."
+      },
+      "category": "Bakeware / parchment paper sheets",
+      "keyword": "Reynolds pop up parchment sheets 30 count pan size",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/289668-bakeware/",
+          "updated": "2026-12-09",
+          "accessed": "2026-12-09",
+          "access_method": "Individual public snapshot page opened and searched",
+          "evidence": "December 9 US Bakeware snapshot lists B07L25WYS2 at #68 versus #61 in the preceding daily snapshot, with seven consecutive observations in the free window. Rank weakened; no rising-demand claim. Independent republished position, not actual units or direct Amazon verification."
+        },
+        {
+          "publisher": "Reynolds Brands",
+          "url": "https://www.reynoldsbrands.com/products/parchment-paper/parchment-paper-pop-sheets",
+          "updated": null,
+          "accessed": "2026-12-09",
+          "access_method": "Individual primary product-family page opened",
+          "evidence": "Maker identifies pre-cut parchment with pop-up dispensing. It promotes pan fit and handling, but does not expose an exact ASIN or selected 30-count model in retrieved text. Those marketing statements are not independently verified performance."
+        },
+        {
+          "publisher": "Target",
+          "url": "https://www.target.com/p/-/A-78682013",
+          "updated": null,
+          "accessed": "2026-12-09",
+          "access_method": "Public search-indexed retail excerpt",
+          "evidence": "Retail record identifies a 30-sheet box at nominal 10.7 × 13.6 inches. Package-format corroboration only, not exact Amazon verification or a guarantee of pan coverage."
+        },
+        {
+          "publisher": "Walmart",
+          "url": "https://www.walmart.com/ip/6883351888",
+          "updated": null,
+          "accessed": "2026-12-09",
+          "access_method": "Public search-indexed retail excerpt",
+          "evidence": "Secondary record identifies 30 count, nominal 10.7 × 13.6 inches, G79277 and EAN 0010900315821. Exact manufacturer-to-ASIN crosswalk remains unresolved."
+        },
+        {
+          "publisher": "America's Test Kitchen",
+          "url": "https://www.americastestkitchen.com/equipment-reviews/1862-parchment-paper",
+          "updated": "2026-04-08",
+          "accessed": "2026-12-09",
+          "access_method": "Individual editorial page opened; date is explicit publication date",
+          "evidence": "Lisa McManus includes Reynolds Parchment Pop-Up Sheets in a physical comparison and reports pan-fit and fold limitations. Tested dimensions differ from current retail records and model is unspecified; testing is family-level context, not confirmed evidence for this exact ASIN or current package."
+        }
+      ],
+      "purpose": "Dispense individual pre-cut parchment sheets for lining appropriately sized baking pans.",
+      "audience_fit": "KFF home cooks who want a pre-cut paper option and are willing to measure their pans before choosing a format. A comparison with already-covered roll parchment serves a different dispensing and fit question; this is an editorial inference, not conversion evidence.",
+      "buying_objections": [
+        "Measure the pan's flat interior; nominal pan dimensions alone do not establish sheet coverage.",
+        "If a full-size pan requires overlapping sheets, consider whether another sheet size or a roll suits the task better.",
+        "A pre-cut rectangle provides less size flexibility than a roll.",
+        "Fold handling, release, cleanup and repeat-use behavior for this exact current ASIN are unknown; no KFF test performed.",
+        "Verify package directions and selected dimensions before any heat-use demonstration; do not transfer another parchment product's limits or reuse claims."
+      ],
+      "score": {
+        "scale": "0–5 comparative editorial heuristic, not a sales forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3,
+          "audience_fit": 4.1,
+          "purchase_intent": 3.9,
+          "content_gap": 4.5,
+          "affiliate_editorial_suitability": 3.8
+        },
+        "weighted_total": 3.8,
+        "rationale": "Seven dated rank observations support sustained list presence, while the daily decline limits momentum. Exact pan-fit and dispensing comparison is useful. Family-level adverse testing informs limitations; exact-ASIN test results, current offer and buyer-query volumes are unknown."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "demand_confidence": "Medium",
+      "actual_units_sold": null,
+      "estimated_unit_sales": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "dedup_note": "B07L25WYS2 and G79277 absent from four requested ledgers, 83 open PR snapshots and 131 Desk prior ASINs. Existing Reynolds unbleached roll coverage is a different paper format; proposed angle is explicitly pop-up sheet pan-fit, not another roll profile.",
+      "micrositeUrl": "https://baking-pans-small-apartments.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Reynolds Pop-Up Parchment Sheets: Measure Your Pan Before Choosing",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Shopping for pre-cut parchment? Compare the 30-count pop-up box with your pan's flat interior, then decide whether the sheet size suits your baking. Our planned Kitchen Finds & Favorites guide will cover fit, folds and the tradeoff with a roll. Exact listing checks are pending.",
+        "destination": "https://kitchenfindsfavorites.com/picks/reynolds-pop-up-parchment-sheets-30-count/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Baking Pans & Small Kitchen Prep",
+        "image_brief": "Original or licensed 1000 × 1500 overhead photograph of two unbranded baking pans, a ruler and plain parchment rectangles. Prominent Similar item shown label. Original text: Measure the flat interior. Do not reproduce Reynolds packaging, copied merchant images or an exact product performance demonstration. Rights clearance pending.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute pan-fit demonstration storyboard: measure three pan interiors, compare a generic rectangle with a cut-to-size roll, and explain coverage versus dispensing convenience. Exact-product fit/handling results require a lawful sample and recorded measurements. Generic props labeled Similar item shown; no fabricated winner.",
+      "publication_holds": [
+        "needs_amazon_verification: exact US listing, 30-count format, selected dimensions, model, seller and availability",
+        "Resolve G79277 crosswalk and dimension differences against selected manufacturer package",
+        "Confirm product directions before heat-use, reuse or cleanup claims",
+        "Matching public /picks/ destination pending",
+        "Original/licensed footage and images not produced or cleared",
+        "Pinterest paused; existing reviewer clears evidence before existing KFF publication owner receives passing assets"
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B07L25WYS2",
+    "title": "Will pop-up parchment cover the pan you actually own?",
+    "duration_seconds": 180,
+    "status": "production_brief_only_no_video_created",
+    "format": "Vertical 9:16; realistic owned/licensed footage, minimal text and captions, spoken affiliate disclosure, no prices",
+    "segments": [
+      {
+        "start": 0,
+        "end": 20,
+        "action": "Open with two different empty pans, plain paper and ruler; label Similar item shown and speak affiliate disclosure. Introduce the flat-interior fit question."
+      },
+      {
+        "start": 20,
+        "end": 55,
+        "action": "Measure flat interior length and width of three unbranded pans. Show why outside pan labels and cooking surface dimensions differ."
+      },
+      {
+        "start": 55,
+        "end": 90,
+        "action": "Outline the researched 30-count pop-up format and nominal retail size, with package verification pending. Do not depict generic paper as the exact product."
+      },
+      {
+        "start": 90,
+        "end": 120,
+        "action": "Compare a generic pre-cut rectangle with a generic cut-to-size roll, showing edge coverage without claiming tested Reynolds performance. Plan exact-product footage after lawful sample clearance."
+      },
+      {
+        "start": 120,
+        "end": 150,
+        "action": "Explain what to check about folds, coverage and storing a dispensing box. No universal fit, curl-free or quantified waste/savings promise."
+      },
+      {
+        "start": 150,
+        "end": 177,
+        "action": "Give a conditional choice: pre-cut format if verified dimensions suit the pan, another format if they do not. Direct users to selected package directions before heat use; no fabricated test winner."
+      },
+      {
+        "start": 177,
+        "end": 180,
+        "action": "Three-second KFF end-card with site and approved social links, readable disclosure, guide CTA only after matching page exists."
+      }
+    ],
+    "release_holds": [
+      "needs_amazon_verification: exact US listing, 30-count format, selected dimensions, model, seller and availability",
+      "Resolve G79277 crosswalk and dimension differences against selected manufacturer package",
+      "Confirm product directions before heat-use, reuse or cleanup claims",
+      "Matching public /picks/ destination pending",
+      "Original/licensed footage and images not produced or cleared",
+      "Pinterest paused; existing reviewer clears evidence before existing KFF publication owner receives passing assets"
+    ]
+  },
+  "execution_ledger": {
+    "date": "2026-12-09",
+    "tools_run": [
+      "Sites get_site",
+      "GitHub search_prs, fetch_pr (83), fetch_file (four ledgers; two at existing draft heads)",
+      "ChatGPT Space read_page",
+      "Library read registry",
+      "exec local router instructions read and dry-run",
+      "Public web search/open/find",
+      "Private HTTPS GET /api/research with fresh token in hidden noncanonical stdin",
+      "Private HTTPS POST /api/research and GET readback",
+      "GitHub create_branch/create_file and committed-file readback"
+    ],
+    "baseline": {
+      "priorAsins": 131,
+      "queue": 390,
+      "products": 10
+    },
+    "access_limits": [
+      "Initial incorrect Bakeware URL returned Internal Error; public search resolved current category URL and it opened successfully",
+      "Target/Walmart secondary records search-indexed only",
+      "Exact Amazon listing/offer not verified; no Amazon requests attempted",
+      "No exact-ASIN current-package physical test established"
+    ],
+    "outcome": "1 saved, 0 duplicates; prior ASINs 131→132, draft queue 390→393, products unchanged at 10. Draft page/video/Pin queue records are preparation, not public releases.",
+    "next_action": "Existing reviewer resolves exact listing, model/size/count, destination and asset rights. Existing publication owner receives passing assets only. Pinterest stays paused.",
+    "desk_write_receipt": {
+      "status": 200,
+      "data": {
+        "added": [
+          "B07L25WYS2"
+        ],
+        "duplicates": []
+      }
+    },
+    "desk_readback": {
+      "status": 200,
+      "priorAsins": 132,
+      "queue": 393,
+      "products": 10,
+      "asin_present": true
+    }
+  }
+}
