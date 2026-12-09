@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "batch_name": "KFF US product research — December 9 morning",
+  "created": "2026-12-09",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft_not_public",
+  "methodology": {
+    "framework": "Requested 50-item weights: demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%. Scores are editorial heuristics; missing data remain unknown.",
+    "source_policy": "Public searches, selected individual public pages, primary brand sources and attributed published rank snapshot. No Amazon requests, Special Link clicks, paid credits, purchases, trial signups or paid exports. No authorized Creators API connection used.",
+    "dedup": {
+      "open_pr_snapshots": 82,
+      "desk_prior_asins": 130,
+      "files": [
+        "site/products.json",
+        "site/imports/sitestripe.json",
+        "site/imports/competitor-candidates.json",
+        "site/imports/pinterest-research-batch-50.json"
+      ],
+      "research_ledger_refs": [
+        "codex/competitor-product-candidates-2026-11-08",
+        "codex/pinterest-product-research-50-2026-11-08"
+      ],
+      "selected_duplicates": 0
+    },
+    "shortlist": [
+      {
+        "name": "Nostalgia black tabletop electric s'mores maker NSM200BK6A",
+        "asin": "B0C5S7KDTV",
+        "outcome": "Held as close same-purpose family expansion: existing research already covers brown SMM200 B00PY05VMS. New ASIN is absent, but distinct editorial need not established. Primary says two forks; a secondary record says four. Do not merge package/model details or transfer older editorial tests.",
+        "sources": [
+          {
+            "url": "https://nostalgiaproducts.com/products/indoor-electric-stainless-steel-smores-maker-with-4-compartment-trays",
+            "updated": null,
+            "accessed": "2026-12-09"
+          },
+          {
+            "url": "https://device.report/nostalgia/b0c5s7kdtv",
+            "updated": null,
+            "accessed": "2026-12-09"
+          }
+        ]
+      }
+    ],
+    "routing": "Current Keyword Product Scout and Network Product Picks adapted to precise kitchen intent and exact IDs. Existing research intake only; existing reviewer resolves holds and existing publication owner receives only passing assets. No archived scheduler/credentials or duplicate publisher.",
+    "pinterest": "Paused. Router dry-run returned hold_paused_channel and allow_external_action false; Pin is original draft only."
+  },
+  "candidates": [
+    {
+      "name": "ThermoMaven KYMQ-32A Electric Salt and Pepper Grinder Set — Silver",
+      "asin": "B0D7Q7LNNY",
+      "model": {
+        "value": "KYMQ-32A",
+        "status": "Primary brand sources expose model family; public secondary records crosswalk this ASIN to KYMQ-32A and UPC 850057819281. No direct Amazon verification."
+      },
+      "variant": {
+        "finish": "Silver",
+        "configuration": "Two-grinder rechargeable set",
+        "nominal_capacity": "110 ml in public title; not independently measured",
+        "status": "Secondary exact-ASIN records identify Silver and two grinders. Primary homepage offers Silver; other primary pages show Black and mixed finishes. Selected US Amazon package remains unverified. No claim that grams and millilitres are interchangeable."
+      },
+      "category": "Kitchen tools / electric salt and pepper grinders",
+      "keyword": "ThermoMaven KYMQ-32A silver rechargeable salt pepper grinder set",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/289754-kitchen-utensils-and-gadgets/",
+          "updated": "2026-12-09",
+          "accessed": "2026-12-09",
+          "access_method": "Individual public snapshot page opened",
+          "evidence": "December 9 US Kitchen Utensils & Gadgets snapshot records B0D7Q7LNNY at #36, two positions above the preceding daily snapshot (#38), with seven consecutive observations in the free window. Independent republished rank observation; not actual units or direct Amazon verification."
+        },
+        {
+          "publisher": "ThermoMaven",
+          "url": "https://www.thermomaven.com/",
+          "updated": null,
+          "accessed": "2026-12-09",
+          "access_method": "Public search-indexed excerpt",
+          "evidence": "Brand homepage identifies KYMQ-32A and separately lists a Silver Electric Salt and Pepper Grinder Set. Family advertises six grind settings. No exact Amazon selection, battery-runtime or grinding-performance verification."
+        },
+        {
+          "publisher": "ThermoMaven",
+          "url": "https://www.thermomaven.com/kitchen-tools",
+          "updated": null,
+          "accessed": "2026-12-09",
+          "access_method": "Search-indexed excerpt; direct open returned no readable lines",
+          "evidence": "Brand category lists separate Silver, Black, White and mixed-finish sets. Supports keeping variants distinct. Do not transfer photos, warranty promises, runtime, materials of cutting parts or bundle contents between versions."
+        },
+        {
+          "publisher": "Device.report",
+          "url": "https://device.report/thermomaven/kymq-32a",
+          "updated": null,
+          "accessed": "2026-12-09",
+          "access_method": "Public search-indexed specification record",
+          "evidence": "Secondary public record pairs B0D7Q7LNNY with KYMQ-32A, UPC 850057819281 and Silver configuration. This is an identity crosswalk, not independent testing or certification of the selected US Amazon offer."
+        },
+        {
+          "publisher": "PriceHistory.app",
+          "url": "https://pricehistory.app/p/upgraded-larger-capacity-electric-salt-pepper-grinder-349TwjG5",
+          "updated": null,
+          "accessed": "2026-12-09",
+          "access_method": "Public search-indexed record",
+          "evidence": "Secondary public product-code record independently presents B0D7Q7LNNY, KYMQ-32A and Silver. Used for identity corroboration only; prices, predictions, ratings and promotional claims excluded."
+        }
+      ],
+      "purpose": "Grind salt and pepper with powered mills rather than twisting a manual mill.",
+      "audience_fit": "KFF cooks considering rechargeable table or countertop mills who want to compare charging, refilling, finish and grind adjustment. Suitability for limited grip or arthritis is unknown and is not claimed.",
+      "buying_objections": [
+        "Charging and motor maintenance add tasks compared with manual mills.",
+        "Confirm two Silver grinders, included charging accessories and exact package before ordering; the model code appears across several finishes.",
+        "Check height, storage room and usable hopper capacity on the selected package; no exact-ASIN dimensions or capacity were measured.",
+        "Uniformity across grind settings, runtime, noise and long-term reliability are unknown.",
+        "Resolve the official selected-model cleaning instructions before production; secondary descriptions of washable parts do not establish that the whole mill can be washed."
+      ],
+      "score": {
+        "scale": "0–5 editorial heuristic; not a sales forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.5,
+          "audience_fit": 4.2,
+          "purchase_intent": 4,
+          "content_gap": 4,
+          "affiliate_editorial_suitability": 3.8
+        },
+        "weighted_total": 3.9,
+        "rationale": "Seven dated rank observations plus primary model-family and secondary exact-ASIN crosswalk justify research intake. Model/finish/charging/care comparison is a useful content gap. Exact-ASIN independent testing, current offer and buyer-query volumes remain unknown."
+      },
+      "confidence": "Medium",
+      "listing_confidence": "Low",
+      "demand_confidence": "Medium",
+      "actual_units_sold": null,
+      "estimated_unit_sales": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "rating_review_counts": null,
+      "exact_asin_independent_testing": null,
+      "dedup_note": "Exact ASIN and KYMQ-32A absent from four requested repository ledgers, 82 open PR snapshots and 130 Desk prior ASINs. Existing ThermoMaven thermometer coverage does not establish grinder coverage.",
+      "micrositeUrl": "https://gadget.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "ThermoMaven Salt and Pepper Grinders: Check KYMQ-32A, Finish and Charging",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Considering rechargeable salt and pepper mills? Our planned Kitchen Finds & Favorites guide will compare the KYMQ-32A model, Silver two-grinder package, charging needs and cleaning instructions. Exact listing and performance checks are pending.",
+        "destination": "https://kitchenfindsfavorites.com/picks/thermomaven-kymq-32a-silver-salt-pepper-grinder-set/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Kitchen Gadgets & Seasoning Tools",
+        "image_brief": "Original or licensed 1000 × 1500 photograph of generic unbranded peppercorn jars, salt bowl and two neutral mills on a kitchen counter. Prominent Similar item shown label. No reproduced ThermoMaven geometry, controls, brand art or merchant/Amazon images. No runtime, grind-uniformity or accessibility claim. Rights clearance pending.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute rechargeable-versus-manual buying checklist: model/finish/package, charging location, refilling and care. Plan exact-model grind comparison only after lawful sample/footage clearance; generic footage clearly labeled Similar item shown. No invented results or health/accessibility promises.",
+      "publication_holds": [
+        "needs_amazon_verification: exact US listing, Silver two-grinder package, selected model, accessories, seller and availability",
+        "Confirm official selected-version care, dimensions and hopper capacity before claims",
+        "Exact-ASIN independent performance testing unknown",
+        "Matching public /picks/ destination pending",
+        "Original/licensed images and footage not produced or cleared",
+        "Pinterest remains paused; existing reviewer clears research before existing KFF publication owner receives passing assets"
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B0D7Q7LNNY",
+    "title": "Rechargeable seasoning mills: the five checks before choosing a set",
+    "duration_seconds": 180,
+    "status": "production_brief_only_no_video_created",
+    "format": "Vertical 9:16; original/licensed realistic footage, captions, minimal text, spoken affiliate disclosure; no prices",
+    "segments": [
+      {
+        "start": 0,
+        "end": 20,
+        "action": "Open on generic unbranded mills, salt and pepper. Label Similar item shown and speak affiliate disclosure. Introduce the charging-versus-twisting decision."
+      },
+      {
+        "start": 20,
+        "end": 55,
+        "action": "Explain exact model KYMQ-32A and why finish and package need separate checks. No merchant photos or simulated product packaging."
+      },
+      {
+        "start": 55,
+        "end": 90,
+        "action": "Use generic props to plan a charging spot and storage. Show a checklist for included cables and selected package dimensions, marked unknown until verified."
+      },
+      {
+        "start": 90,
+        "end": 120,
+        "action": "Explain adjustable grind as a feature to investigate. Storyboard a future same-weight peppercorn test only with a lawful exact-model sample. Do not show fabricated output or uniformity results."
+      },
+      {
+        "start": 120,
+        "end": 150,
+        "action": "Discuss refilling and cleaning instructions as buying checks. Do not immerse a motor unit or transfer unverified secondary washing guidance."
+      },
+      {
+        "start": 150,
+        "end": 177,
+        "action": "Summarize audience fit and objections: charging tolerance, storage, manual alternative and unknown runtime/noise. No arthritis, strength, savings or durability claims."
+      },
+      {
+        "start": 177,
+        "end": 180,
+        "action": "Three-second KFF end-card with website and approved social links; guide CTA only after matching page exists. Readable affiliate disclosure."
+      }
+    ],
+    "release_holds": [
+      "needs_amazon_verification: exact US listing, Silver two-grinder package, selected model, accessories, seller and availability",
+      "Confirm official selected-version care, dimensions and hopper capacity before claims",
+      "Exact-ASIN independent performance testing unknown",
+      "Matching public /picks/ destination pending",
+      "Original/licensed images and footage not produced or cleared",
+      "Pinterest remains paused; existing reviewer clears research before existing KFF publication owner receives passing assets"
+    ]
+  },
+  "execution_ledger": {
+    "date": "2026-12-09",
+    "tools_run": [
+      "Sites get_site",
+      "GitHub search_prs, fetch_pr (82) and fetch_file (four ledgers, two at existing draft heads)",
+      "ChatGPT Space read_page",
+      "Library read registry",
+      "exec local router instructions read and check_event dry-run",
+      "Public web search/open/find",
+      "Private Site HTTPS GET /api/research using fresh token in hidden noncanonical stdin",
+      "Private HTTPS POST /api/research and GET readback",
+      "GitHub create_branch/create_file and committed-file readback"
+    ],
+    "baseline": {
+      "priorAsins": 130,
+      "queue": 387,
+      "products": 10
+    },
+    "access_limits": [
+      "ThermoMaven kitchen-tools direct open returned no readable lines; indexed evidence only",
+      "No direct Amazon product/variant/offer verification; explicitly held",
+      "Exact-ASIN independent testing not found"
+    ],
+    "outcome": "1 saved, 0 duplicates; prior ASINs 130→131, draft queue 387→390, products unchanged at 10. Queued page/video/Pin records are preparation, not public outputs.",
+    "next_action": "Existing reviewer verifies exact US listing, Silver two-grinder package, care, accessories and destination/asset rights. Existing publication owner receives passing assets only; Pinterest stays paused.",
+    "desk_write_receipt": {
+      "status": 200,
+      "data": {
+        "added": [
+          "B0D7Q7LNNY"
+        ],
+        "duplicates": []
+      }
+    },
+    "desk_readback": {
+      "status": 200,
+      "priorAsins": 131,
+      "queue": 390,
+      "products": 10,
+      "selected_asin_present": true
+    }
+  }
+}
