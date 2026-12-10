@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "batch_name": "KFF US product research — December 10 morning",
+  "created": "2026-12-10",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft_not_public",
+  "methodology": {
+    "framework": "Requested 50-item weights: demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%. Unknown data remain null; scores are editorial heuristics.",
+    "source_policy": "Public search and selected primary/editorial/snapshot page reads only. Bare ASIN from public product-link row. No Amazon request, Special Link click, purchase, paid credits, trial, paid export or Creators API connection used. No competitor reviews, ratings, prices, images or claims retained.",
+    "dedup": {
+      "open_pr_snapshots": 85,
+      "desk_prior_asins": 133,
+      "files": [
+        "site/products.json",
+        "site/imports/sitestripe.json",
+        "site/imports/competitor-candidates.json",
+        "site/imports/pinterest-research-batch-50.json"
+      ],
+      "research_ledger_refs": [
+        "codex/competitor-product-candidates-2026-11-08",
+        "codex/pinterest-product-research-50-2026-11-08"
+      ],
+      "selected_duplicates": 0
+    },
+    "shortlist": [
+      {
+        "name": "Ball wide-mouth 64-ounce jar six-pack",
+        "asin": "B0DBQYN4H2",
+        "outcome": "Held: current rank found, but secondary package/material/closure fields conflict and no authoritative exact-bundle model crosswalk was established. No preservation, canning, freezer or heat-use claim adopted.",
+        "sources": [
+          {
+            "url": "https://www.desertcart.com.eg/products/672286591-ball-64oz-wide-mouth-jars-with-lids-and-bands-6",
+            "updated": null,
+            "accessed": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "routing": "Current Keyword Product Scout and Network Product Picks equivalents applied to exact kitchen intent/model evidence within existing research intake. Existing reviewer resolves holds; existing publication owner receives cleared assets only. No duplicate publisher, queue or schedule.",
+    "pinterest": "Paused. Local router dry-run returned hold_paused_channel and allow_external_action false."
+  },
+  "candidates": [
+    {
+      "name": "Farberware Classic Series Stainless Steel 0.625-Quart Butter Warmer",
+      "asin": "B00006IFQJ",
+      "model": {
+        "value": "70369",
+        "upc": "631899703699",
+        "status": "Primary maker page exposes SKU 70369. Secondary public ASIN record crosswalks model and GTIN; direct Amazon selected version not verified."
+      },
+      "variant": {
+        "configuration": "One stainless-steel butter warmer, nominal 0.625 quart",
+        "status": "Maker confirms capacity/model family. Secondary ASIN text rounds capacity to 0.6 or 0.63 quart. Treat as nominal labels, not measured working fill. Generation, dimensions, handle construction and exact Amazon contents remain unverified."
+      },
+      "category": "Cookware / butter warmers and small saucepans",
+      "keyword": "Farberware 70369 butter warmer 0.625 quart pour spout",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "updated": "2026-12-10",
+          "accessed": "2026-12-10",
+          "access_method": "Individual public snapshot opened and date checked",
+          "evidence": "December 10 US Cookware snapshot records B00006IFQJ at #36, absent from preceding snapshot, with one consecutive observed day in the free window. List re-entry is not a product launch or proof of rising unit sales. Independent republished position, not direct Amazon verification."
+        },
+        {
+          "publisher": "Farberware",
+          "url": "https://farberwarecookware.com/products/classic-stainless-steel-butter-warmer",
+          "updated": null,
+          "accessed": "2026-12-10",
+          "access_method": "Individual primary model page opened and searched",
+          "evidence": "Maker page identifies SKU 70369 and nominal 0.625-quart capacity, brushed steel interior and plastic handle. It lists dishwasher and induction suitability. These statements apply to the current maker version; selected Amazon version/cooktop fit remain unverified. Heating and pouring performance were not tested."
+        },
+        {
+          "publisher": "Farberware",
+          "url": "https://farberwarecookware.com/pages/product-disclosures",
+          "updated": null,
+          "accessed": "2026-12-10",
+          "access_method": "Public primary disclosure-page search excerpt",
+          "evidence": "Primary disclosure record pairs SKU 70369 with Classic Series Stainless Steel Butter Warmer Melting Pot. Used for model identity only; no health, safety or material-absence claim inferred."
+        },
+        {
+          "publisher": "Desertcart UAE",
+          "url": "https://www.desertcart.ae/products/1369411-farberware-classic-series-stainless-steel-butter-warmer-melting-pot",
+          "updated": null,
+          "accessed": "2026-12-10",
+          "access_method": "Public search-indexed secondary retail record only",
+          "evidence": "Secondary record pairs B00006IFQJ with 70369 and GTIN 00631899703699. Regional seller, offers, ratings and dimensions excluded; this is identity corroboration, not US listing verification."
+        },
+        {
+          "publisher": "The Dream Home",
+          "url": "https://the-dreamhome.com/best-butter-warmers/",
+          "updated": "2026-11-21",
+          "accessed": "2026-12-10",
+          "access_method": "Individual public comparison page opened; explicit update date",
+          "evidence": "November 21 comparison includes Farberware 70369 among small warmers. Supplementary editorial selection only; controlled physical testing of this exact ASIN is not established. No performance, sales or recommendation claim adopted."
+        }
+      ],
+      "purpose": "Warm or melt small quantities in a stovetop pot and pour them through its spout.",
+      "audience_fit": "KFF cooks preparing small portions of melted butter, cream or sauce who want to assess whether a dedicated small vessel adds value beyond an existing saucepan. Audience inference, not measured conversion or unit demand.",
+      "buying_objections": [
+        "An existing small saucepan may already cover the task; another pot adds storage and cleanup.",
+        "Nominal capacity is not a recommended working fill; leave the required headspace under selected-package directions.",
+        "Check base diameter and cooktop minimum-vessel requirements before buying. Current maker induction wording does not prove every Amazon generation works on every burner.",
+        "Confirm actual dimensions and handle construction because secondary records differ from current maker wording.",
+        "Pouring control, handle temperature, heating uniformity and scorching behavior for this exact current ASIN are unknown.",
+        "This is a stovetop vessel; it does not establish unattended tabletop warming capability."
+      ],
+      "score": {
+        "scale": "0–5 comparative editorial heuristic, not a sales forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 2.8,
+          "audience_fit": 4.3,
+          "purchase_intent": 4,
+          "content_gap": 4,
+          "affiliate_editorial_suitability": 3.9
+        },
+        "weighted_total": 3.76,
+        "rationale": "One current rank observation limits demand confidence. Strong maker model evidence and a precise small-batch pouring/cooktop-fit question support research intake. Exact-ASIN physical testing, offer and query-volume evidence are unknown; dated desk comparison adds only limited context."
+      },
+      "confidence": "Medium",
+      "demand_confidence": "Low",
+      "listing_confidence": "Low",
+      "actual_units_sold": null,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "exact_asin_independent_testing": null,
+      "dedup_note": "ASIN, model 70369 and butter-warmer purpose absent from four requested repository ledgers, 85 open PR snapshots and 133 Desk prior ASINs.",
+      "micrositeUrl": "https://cookware-sets-small-apartments.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Farberware Butter Warmer 70369: Small-Batch Pouring and Cooktop Fit",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Considering a dedicated butter warmer? Check Farberware model 70369, nominal capacity, base size and your cooktop's requirements. Our planned Kitchen Finds & Favorites guide will compare the task with an ordinary small saucepan. Exact Amazon version and offer checks are pending.",
+        "destination": "https://kitchenfindsfavorites.com/picks/farberware-70369-classic-butter-warmer/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Small Kitchen Cookware & Prep",
+        "image_brief": "Original or licensed 1000 × 1500 still life of a generic unbranded small pouring pot, popcorn bowl and measuring cup on an unheated counter. Prominent Similar item shown label. No copied product geometry, brand imagery, merchant/Amazon photos or simulated exact-product pouring/heating results. Rights clearance pending.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute popcorn-night small-batch pouring story: compare the need for a dedicated spouted pot with a saucepan already in the drawer, show nominal versus working fill and cooktop-fit checks, then storyboard a future measured pour comparison. Actual exact-model results require lawful sample footage; generic visuals labeled Similar item shown.",
+      "publication_holds": [
+        "needs_amazon_verification: exact US model/version, nominal capacity, contents, handle, seller and availability",
+        "Resolve selected version's cooktop compatibility and base dimensions against actual cooktop requirements",
+        "Exact-ASIN heating/pouring performance unknown",
+        "Matching public /picks/ destination pending",
+        "Original/licensed images and footage not produced or cleared",
+        "Pinterest paused; existing reviewer clears research before existing KFF publication owner receives passing assets"
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B00006IFQJ",
+    "title": "Does popcorn night need its own little pouring pot?",
+    "duration_seconds": 180,
+    "status": "production_brief_only_no_video_created",
+    "format": "Vertical 9:16, realistic original/licensed footage, minimal text, captions and spoken affiliate disclosure; no prices",
+    "segments": [
+      {
+        "start": 0,
+        "end": 20,
+        "action": "Show an unheated counter, popcorn bowl and generic small pot. Label Similar item shown, speak affiliate disclosure and introduce the dedicated-vessel question."
+      },
+      {
+        "start": 20,
+        "end": 55,
+        "action": "Explain the task and model 70369 with original text graphics. Compare task coverage with an existing saucepan, without declaring a winner."
+      },
+      {
+        "start": 55,
+        "end": 90,
+        "action": "Use water and generic measuring props off heat to illustrate nominal capacity versus working headspace. Do not claim exact-product capacity measurements."
+      },
+      {
+        "start": 90,
+        "end": 120,
+        "action": "Storyboard a future pour test with equal quantities and spill measurement using a lawful exact-model sample. Record all outcomes then; no fabricated pouring result now."
+      },
+      {
+        "start": 120,
+        "end": 150,
+        "action": "Explain checking selected-package care and cooktop minimum-vessel/base requirements. Do not stage unverified heating or use a stand-in as the branded model."
+      },
+      {
+        "start": 150,
+        "end": 177,
+        "action": "Recap conditional fit: small-batch pouring matters and storage is available. Existing saucepan may suffice. No speed, stay-cool, scorch-proof or savings promise."
+      },
+      {
+        "start": 177,
+        "end": 180,
+        "action": "Three-second KFF end-card with website and approved social links, readable disclosure and guide CTA only after matching public page exists."
+      }
+    ],
+    "release_holds": [
+      "needs_amazon_verification: exact US model/version, nominal capacity, contents, handle, seller and availability",
+      "Resolve selected version's cooktop compatibility and base dimensions against actual cooktop requirements",
+      "Exact-ASIN heating/pouring performance unknown",
+      "Matching public /picks/ destination pending",
+      "Original/licensed images and footage not produced or cleared",
+      "Pinterest paused; existing reviewer clears research before existing KFF publication owner receives passing assets"
+    ]
+  },
+  "execution_ledger": {
+    "date": "2026-12-10",
+    "tools_run": [
+      "Sites get_site",
+      "GitHub search_prs, fetch_pr (85), fetch_file (four ledgers, two at existing draft heads)",
+      "ChatGPT Space read_page",
+      "Library read registry",
+      "exec router instructions read and local dry-run",
+      "Public web search/open/find",
+      "Private same-origin HTTPS GET /api/research with fresh token in hidden noncanonical stdin",
+      "Private HTTPS POST /api/research and GET readback",
+      "GitHub create_branch/create_file and committed-file readback"
+    ],
+    "baseline": {
+      "priorAsins": 133,
+      "queue": 396,
+      "products": 10
+    },
+    "access_limits": [
+      "Secondary ASIN/model record and maker disclosure search-indexed only",
+      "Direct Amazon listing/offer not verified; no Amazon requests attempted",
+      "Exact-ASIN independent physical testing not found"
+    ],
+    "outcome": "1 saved, 0 duplicates; prior ASINs 133→134, draft queue 396→399, products unchanged at 10. Queued page/video/Pin entries are preparation, not public outputs.",
+    "next_action": "Existing reviewer resolves selected-version identity, cooktop fit, seller/availability, destination and asset rights; existing publication owner receives passing assets only. Pinterest stays paused.",
+    "desk_write_receipt": {
+      "status": 200,
+      "data": {
+        "added": [
+          "B00006IFQJ"
+        ],
+        "duplicates": []
+      }
+    },
+    "desk_readback": {
+      "status": 200,
+      "priorAsins": 134,
+      "queue": 399,
+      "products": 10,
+      "asin_present": true
+    }
+  }
+}
