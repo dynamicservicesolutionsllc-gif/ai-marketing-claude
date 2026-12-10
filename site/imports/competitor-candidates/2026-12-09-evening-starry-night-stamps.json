@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "batch_name": "KFF US product research — December 9 evening",
+  "created": "2026-12-09",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "status": "research_draft_not_public",
+  "methodology": {
+    "framework": "Requested 50-item weights applied: demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%. Unknown evidence remains null and score is an editorial heuristic.",
+    "source_policy": "Public web search, selected primary/editorial pages and attributed published snapshot. Bare ASIN exposed beside public product link. No Amazon requests, Special Link clicks, purchases, paid credits, paid exports, trials or Creators API connection used. Competitor reviews, ratings, prices, claims and images not reused.",
+    "dedup": {
+      "open_pr_snapshots": 84,
+      "desk_prior_asins": 132,
+      "files": [
+        "site/products.json",
+        "site/imports/sitestripe.json",
+        "site/imports/competitor-candidates.json",
+        "site/imports/pinterest-research-batch-50.json"
+      ],
+      "research_ledger_refs": [
+        "codex/competitor-product-candidates-2026-11-08",
+        "codex/pinterest-product-research-50-2026-11-08"
+      ],
+      "selected_duplicates": 0
+    },
+    "rank_limits": "One observed current snapshot only; new list observation is not a product launch, trend velocity or unit sales. Historical 2021 use article does not verify current package performance.",
+    "routing": "Current Keyword Product Scout and Network Product Picks adapted to kitchen buyer intent and exact model IDs in the existing research workflow. Existing reviewer resolves holds; existing publication owner receives passing assets only. No duplicate queue, schedule or publisher.",
+    "pinterest": "Paused; router dry-run hold_paused_channel, allow_external_action false. Original Pin draft only."
+  },
+  "candidates": [
+    {
+      "name": "Nordic Ware Starry Night Cookie Stamps, Set of 3",
+      "asin": "B01N6939KZ",
+      "model": {
+        "value": "01270",
+        "upc": "011172012708",
+        "status": "Primary product page confirms SKU 01270; primary materials table pairs it with UPC. Secondary public record pairs ASIN with 01270/UPC. Amazon selection not verified."
+      },
+      "variant": {
+        "configuration": "Three stamps only, Starry Night patterns",
+        "nominal_cookie_size": "3-inch round cookies per manufacturer",
+        "status": "Maker describes three cast-aluminum stamps with midnight-blue hardwood handles. Exclude model 12438M pan bundle and individual-stamp packages. Exact Amazon contents/generation remain unverified."
+      },
+      "category": "Bakeware / cookie stamps",
+      "keyword": "Nordic Ware Starry Night cookie stamps 01270 set of 3",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/289668-bakeware/",
+          "updated": "2026-12-09",
+          "accessed": "2026-12-09",
+          "access_method": "Public search-indexed row and individual category page open",
+          "evidence": "December 9 US Bakeware snapshot lists B01N6939KZ at #71 with one consecutive observed day, absent from the previous snapshot. Entry into a published list is not proof of product launch or rising sales. Independent republished rank, not direct Amazon verification or actual units."
+        },
+        {
+          "publisher": "Nordic Ware",
+          "url": "https://www.nordicware.com/products/starry-night-cookie-stamps/",
+          "updated": null,
+          "accessed": "2026-12-09",
+          "access_method": "Individual primary product page opened and searched",
+          "evidence": "Maker lists SKU 01270, three stamps, cast aluminum with wood handles and nominal 3-inch round cookie designs. Hand washing and avoiding soaked handles are stated care guidance. Maker page showed out of stock; that does not establish Amazon availability. Performance promises not adopted."
+        },
+        {
+          "publisher": "Nordic Ware",
+          "url": "https://www.nordicware.com/materials/",
+          "updated": null,
+          "accessed": "2026-12-09",
+          "access_method": "Primary model table opened and searched",
+          "evidence": "Primary table pairs Starry Night model 01270 and packaging suffix variants with UPC 011172012708. Separate single-stamp codes have other UPCs. Model identity corroboration, not Amazon listing verification."
+        },
+        {
+          "publisher": "Desertcart India",
+          "url": "https://www.desertcart.in/products/79256774-01270-starry-night-cookie-stamps-set-of-3-sturdy-cast",
+          "updated": null,
+          "accessed": "2026-12-09",
+          "access_method": "Public search-indexed retail record only",
+          "evidence": "Secondary record pairs B01N6939KZ with model 01270, three stamps and GTIN 00011172012708. Regional record used for identity only; its rank, seller, reviews and offers are excluded."
+        },
+        {
+          "publisher": "Allrecipes",
+          "url": "https://www.allrecipes.com/article/nordic-ware-cookie-stamps-review/",
+          "updated": "2021-11-15",
+          "accessed": "2026-12-09",
+          "access_method": "Individual public editorial page opened; date is explicit publication date",
+          "evidence": "Maddy Sweitzer-Lammé's November 15, 2021 first-person article identifies Starry Night 3-inch stamps. Historical use coverage only, not recent testing or proof that the current ASIN/package matches the tested item. No results or claims transferred."
+        }
+      ],
+      "purpose": "Press decorative impressions into cookie dough before baking.",
+      "audience_fit": "KFF home bakers who want embossed cookies and are prepared to follow a suitable dough recipe and hand-care routine. This is audience inference, not conversion evidence.",
+      "buying_objections": [
+        "These stamps emboss; confirm whether a separate cutter is needed for the shape you want.",
+        "Recipe, dough condition and technique may affect the design; no KFF test established detail retention after baking.",
+        "Wood handles add hand-care requirements and should not be treated like dishwasher-safe utensils.",
+        "Confirm three-stamp package rather than a single stamp or baking-sheet bundle.",
+        "Primary maker availability was unavailable; selected Amazon seller/availability remains unknown.",
+        "Storage space and the value of three decorative patterns depend on how often the household bakes."
+      ],
+      "score": {
+        "scale": "0–5 comparative editorial heuristic, not a sales forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 2.8,
+          "audience_fit": 4.2,
+          "purchase_intent": 4,
+          "content_gap": 4,
+          "affiliate_editorial_suitability": 4
+        },
+        "weighted_total": 3.75,
+        "rationale": "One current rank observation limits demand confidence. Strong primary model/UPC evidence, seasonal baking fit and stamp-versus-cutter distinction support research intake. Historical editorial use is not scored as recent exact-ASIN testing. Current offer and query-volume data unknown."
+      },
+      "confidence": "Medium",
+      "demand_confidence": "Low",
+      "listing_confidence": "Low",
+      "actual_units_sold": null,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "exact_asin_independent_testing": null,
+      "dedup_note": "ASIN, Starry Night name and model 01270 absent from four requested ledgers, 84 open PR snapshots and 132 Desk prior ASINs. Cookie embossing is distinct from already-covered lever cookie presses and cutters.",
+      "micrositeUrl": "https://baking-pans-busy-families.kitchenfindsfavorites.com/",
+      "pinterest": {
+        "title": "Nordic Ware Starry Night Cookie Stamps: Three-Piece Set Buying Checks",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Planning embossed cookies? Check Nordic Ware model 01270, the three-stamp package, dough guidance and hand-wash care. Our planned Kitchen Finds & Favorites guide will explain stamps versus cutters. Exact Amazon listing and current availability remain unverified.",
+        "destination": "https://kitchenfindsfavorites.com/picks/nordic-ware-starry-night-cookie-stamps-01270/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Holiday Baking & Cookie Tools",
+        "image_brief": "Original or licensed 1000 × 1500 overhead still life of plain dough rounds, flour bowl and generic unbranded embossing tools. Prominent Similar item shown label. No imitation of Nordic Ware's distinctive stamp patterns, copied product images or fabricated baked results. Actual product footage requires a lawful sample and rights review; image rights pending.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute visual story: cookie stamp versus cutter, exact three-piece package versus pan bundle, and a future controlled before/after bake design-retention test. Record results only with lawful exact-product sample; generic storyboard props labeled Similar item shown. No invented success or speed claim.",
+      "publication_holds": [
+        "needs_amazon_verification: exact US ASIN title, model, package contents, seller, availability and generation",
+        "Maker page showed out of stock; do not infer Amazon availability",
+        "Current exact-ASIN baking performance and design retention unknown",
+        "Matching public /picks/ destination pending",
+        "Original/licensed assets not produced or cleared",
+        "Pinterest paused; existing reviewer clears research before existing KFF publication owner receives passing assets"
+      ]
+    }
+  ],
+  "strongest_video": {
+    "asin": "B01N6939KZ",
+    "title": "Stamp or cutter? A cookie-embossing buying guide",
+    "duration_seconds": 180,
+    "status": "production_brief_only_no_video_created",
+    "format": "Vertical 9:16, original/licensed realistic footage, minimal text, captions, spoken affiliate disclosure, no prices",
+    "segments": [
+      {
+        "start": 0,
+        "end": 20,
+        "action": "Start with a plain dough round, generic cutter and generic embossing tool. Label Similar item shown and speak affiliate disclosure; introduce shape cutting versus surface embossing."
+      },
+      {
+        "start": 20,
+        "end": 55,
+        "action": "Show the two tasks using unbranded generic props. Do not copy Starry Night patterns or imply exact-product performance."
+      },
+      {
+        "start": 55,
+        "end": 90,
+        "action": "Explain 01270 three stamps versus individual codes and 12438M pan bundle with original text graphics, no merchant photos."
+      },
+      {
+        "start": 90,
+        "end": 120,
+        "action": "Storyboard a future controlled bake: same dough recipe and measured portions, photograph before/after impressions under the same lighting, record failures too. Perform only after exact-product sample/footage clearance; no invented results."
+      },
+      {
+        "start": 120,
+        "end": 150,
+        "action": "Describe checking recipe suitability and hand-care directions. No automatic success, time savings or dishwasher claim."
+      },
+      {
+        "start": 150,
+        "end": 177,
+        "action": "Explain buyer fit: enjoys embossed-cookie projects and hand care. Skip-if angle: needs cutting action or already owns suitable embossing tools. Do not imply current availability."
+      },
+      {
+        "start": 177,
+        "end": 180,
+        "action": "Three-second KFF end-card with website and approved social links, readable disclosure and CTA only after guide exists."
+      }
+    ],
+    "release_holds": [
+      "needs_amazon_verification: exact US ASIN title, model, package contents, seller, availability and generation",
+      "Maker page showed out of stock; do not infer Amazon availability",
+      "Current exact-ASIN baking performance and design retention unknown",
+      "Matching public /picks/ destination pending",
+      "Original/licensed assets not produced or cleared",
+      "Pinterest paused; existing reviewer clears research before existing KFF publication owner receives passing assets"
+    ]
+  },
+  "execution_ledger": {
+    "date": "2026-12-09",
+    "tools_run": [
+      "Sites get_site",
+      "GitHub search_prs, fetch_pr (84) and fetch_file (four ledgers, two at existing draft heads)",
+      "ChatGPT Space read_page",
+      "Library read registry",
+      "exec local router instructions read and dry-run",
+      "Public web search/open/find",
+      "Private same-origin HTTPS GET /api/research with fresh token in hidden noncanonical stdin",
+      "Private HTTPS POST /api/research and GET readback",
+      "GitHub create_branch/create_file and committed-file readback"
+    ],
+    "baseline": {
+      "priorAsins": 132,
+      "queue": 393,
+      "products": 10
+    },
+    "access_limits": [
+      "Secondary ASIN/model record search-indexed only",
+      "No direct Amazon listing/offer request attempted",
+      "Recent exact-ASIN independent testing not established"
+    ],
+    "outcome": "1 saved, 0 duplicates; prior ASINs 132→133, draft queue 393→396, products unchanged at 10. Page/video/Pin queue records are preparation, not finished public outputs.",
+    "next_action": "Existing reviewer verifies current ASIN/package, seller/availability, destination and original/licensed asset rights. Existing publication owner receives passing assets only; Pinterest stays paused.",
+    "desk_write_receipt": {
+      "status": 200,
+      "data": {
+        "added": [
+          "B01N6939KZ"
+        ],
+        "duplicates": []
+      }
+    },
+    "desk_readback": {
+      "status": 200,
+      "priorAsins": 133,
+      "queue": 396,
+      "products": 10,
+      "asin_present": true
+    }
+  }
+}
