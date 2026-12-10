@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "batch": "2026-12-10-afternoon",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "methodology": {
+    "scope": "Supported subset of up to five; existing three-daily-batch workflow retained. No scheduler, publisher or duplicate queue created.",
+    "owner_model": "https://chatgpt.com/space/page_7a96f7e5f0a88191b7d8f69e1fd5284b",
+    "registry": "libfile_346ce72fdcfc819183636963882e740d",
+    "router": "libfile_63568014362881918bf0cd46a354847b",
+    "routing": "Adapted precise keyword scout and product picks in existing KFF intake. Dry-run returned hold_paused_channel; no external publishing allowed.",
+    "dedup": {
+      "files": [
+        "site/products.json (main)",
+        "site/imports/sitestripe.json (main)",
+        "site/imports/competitor-candidates.json (codex/competitor-product-candidates-2026-11-08)",
+        "site/imports/pinterest-research-batch-50.json (codex/pinterest-product-research-50-2026-11-08)"
+      ],
+      "open_prs_checked": 86,
+      "pr_read_errors": 0,
+      "desk_prior_count": 134
+    },
+    "limits": "Rank is a third-party dated observation, not verified current Amazon rank or unit sales. Unknowns remain null. No paid tools, Amazon API, Amazon scraping, automated product-link clicks, retained prices/ratings/reviews, competitor assets, merges or publication. Native Desk creates its existing draft trio. Full original Pin copy is in this file; no extra queue is created."
+  },
+  "candidates": [
+    {
+      "name": "Baketivity Cake Pop Kit Baking Kit",
+      "asin": "B01L5XL49G",
+      "model": {
+        "value": null,
+        "status": "unknown; no manufacturer model number confirmed"
+      },
+      "variant": {
+        "configuration": "Cake Pop Kit; manufacturer states 10–12 cake pops",
+        "status": "Manufacturer kit confirmed; exact current Amazon package crosswalk unverified. Excludes kit-and-stand and apron bundles."
+      },
+      "category": "Baking activity kits",
+      "keyword": "Baketivity cake pop kit for kids",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/289668-bakeware/",
+          "updated": "2026-12-10",
+          "accessed": "2026-12-10",
+          "access_method": "Public page opened",
+          "evidence": "Third-party US Bakeware snapshot records ASIN B01L5XL49G at #4 versus #6 in the preceding daily snapshot, with seven consecutive observed days. Observation, not a direct Amazon check or unit sales."
+        },
+        {
+          "publisher": "Baketivity",
+          "url": "https://baketivity.com/products/cake-pop-kit-baking-kit",
+          "updated": null,
+          "accessed": "2026-12-10",
+          "access_method": "Manufacturer page opened",
+          "evidence": "Manufacturer names Cake Pop Kit Baking Kit; states 10–12 cake pops and premeasured ingredients with recipe/activity materials. Current package labels govern ingredients and allergens. Page update date and manufacturer model number unknown."
+        },
+        {
+          "publisher": "Family Choice Awards",
+          "url": "https://www.familychoiceawards.com/family-choice-awards-winners/baketivity-cake-pop-learning-kit/",
+          "updated": null,
+          "accessed": "2026-12-10",
+          "access_method": "Public award page opened",
+          "evidence": "2024 entry links the Cake Pop Learning Kit to a public Amazon product URL exposing B01L5XL49G. Historical identity signal; not recent sales evidence, current variant verification or independent physical testing."
+        },
+        {
+          "publisher": "Yahoo Shopping / indexed editorial coverage",
+          "url": "https://shopping.yahoo.com/home-garden/kitchen/articles/6-best-baking-subscription-boxes-110927407.html",
+          "updated": null,
+          "accessed": "2026-12-10",
+          "access_method": "Search index only; direct open inaccessible",
+          "evidence": "Index labels publication two days before access; exact publication/update date unconfirmed. Names Caitlyn Fitzpatrick as cake-pop-kit tester and identifies waiting stages and individually wrapped portions as limitations. Exact ASIN/package tested and original test date unknown; limited corroboration only."
+        }
+      ],
+      "purpose": "An adult-supervised baking and decorating activity with portioned dry ingredients.",
+      "audience_fit": "Parents and grandparents planning a shared kitchen activity; gift buyers seeking an experience rather than another appliance. KFF fit is an editorial judgment, not measured conversion.",
+      "buying_objections": [
+        "Check current ingredient labels, allergens and expiry before choosing this food kit.",
+        "Allow cooling and setting time; this is not an instant activity.",
+        "Confirm additional fresh ingredients, tools and adult supervision required.",
+        "Portioned ingredients add packaging and reduce practice measuring.",
+        "Confirm single-kit contents; stand, apron and subscription are not assumed included."
+      ],
+      "score": {
+        "scale": "0–5 comparative editorial heuristic; not a sales forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 4.2,
+          "audience_fit": 4.3,
+          "purchase_intent": 4.1,
+          "content_gap": 3.8,
+          "affiliate_editorial_suitability": 3.7
+        },
+        "weighted_total": 4.07,
+        "rationale": "Current multi-day rank supports demand; precise gift/activity intent supports fit. Content gap is provisional because site-wide query performance is unknown. Package, food-label and editorial-access gaps lower suitability."
+      },
+      "confidence": "Medium",
+      "demand_confidence": "Medium",
+      "listing_confidence": "Low",
+      "actual_units_sold": null,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "exact_asin_independent_testing": null,
+      "dedup_note": "ASIN absent from four required file snapshots, all 86 open PRs and 134 prior Desk ASINs; distinct activity-kit purpose. Broader query-level content competition unknown.",
+      "micrositeUrl": "https://kitchenfindsfavorites.com/microsites/baking-pans-busy-families/",
+      "pinterest": {
+        "title": "Baketivity Cake Pop Kit: Plan a Family Baking Afternoon",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Planning a baking afternoon with kids? Our upcoming guide will cover kit contents to check, extra ingredients, waiting stages and cleanup questions before you choose a cake pop kit.",
+        "destination": "https://kitchenfindsfavorites.com/picks/baketivity-cake-pop-kit/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Family Baking Ideas | Kitchen Finds & Favorites",
+        "image_brief": "Original or licensed vertical 1000×1500 photo of generic homemade cake pops and a handwritten activity timeline; no branded packaging, copied product geometry or competitor/Amazon images. Label 'Activity inspiration — kit not shown.' Clear image rights before use.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute planning story: Can a cake-pop kit fill a family afternoon? Reveal active work versus waiting, what to check on the current package, and how to involve several people. Proposed demonstration only; no KFF test result claimed.",
+      "publication_holds": [
+        "needs_amazon_verification: current US ASIN title, exact package, seller and availability",
+        "Current food label, allergens, expiry and extra-ingredient checklist need confirmation",
+        "Exact-ASIN editorial testing unknown; Yahoo direct access blocked",
+        "Matching destination pending; original/licensed assets not cleared",
+        "Pinterest paused; existing reviewer/publication owner retains release control"
+      ]
+    }
+  ],
+  "strongest_product_video": {
+    "asin": "B01L5XL49G",
+    "duration_seconds": 180,
+    "status": "production_angle_only; no video rendered",
+    "title": "The family-afternoon cake-pop plan",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "action": "Presenter lays out an original activity timeline: mix, bake, cool, shape, set, decorate. Ask viewers to plan the whole afternoon."
+      },
+      {
+        "seconds": "20–55",
+        "action": "Use original generic props to separate included materials from fresh ingredients and tools to confirm. Do not depict unverified current package contents."
+      },
+      {
+        "seconds": "55–90",
+        "action": "Plan a measured demonstration after exact kit verification; show active work and waiting separately. Record actual time when filmed, never invent results."
+      },
+      {
+        "seconds": "90–120",
+        "action": "Show how adults can assign mixing and decorating roles; adults handle hot equipment. Read the actual current food label before filming."
+      },
+      {
+        "seconds": "120–150",
+        "action": "Compare an activity kit with a pantry recipe using effort, measuring practice, packaging and planning criteria. Avoid price and unsupported learning claims."
+      },
+      {
+        "seconds": "150–177",
+        "action": "Presenter recaps suitable households and honest objections; show disclosure and pending guide CTA only after the matching page is approved."
+      },
+      {
+        "seconds": "177–180",
+        "action": "Three-second end card: kitchenfindsfavorites.com plus verified KFF social links and like/share CTA, subject to existing publication-owner approval."
+      }
+    ],
+    "assets": "Original presenter footage and licensed/original props only. No competitor images; no KFF hands-on claims before testing."
+  },
+  "execution_ledger": [
+    {
+      "date": "2026-12-10",
+      "tools": "Sites get_site; secure exec_command/write_stdin HTTPS GET/POST/GET",
+      "source": "Named private KFF project /api/research only",
+      "outcome": "POST 200; one ASIN added; zero duplicates. GET confirms ASIN and counters.",
+      "receipt": {
+        "post": {
+          "status": 200,
+          "data": {
+            "added": [
+              "B01L5XL49G"
+            ],
+            "duplicates": []
+          }
+        },
+        "prior_before": 134,
+        "prior_after": 135,
+        "queue_before": 399,
+        "queue_after": 402,
+        "products_before": 10,
+        "products_after": 10
+      },
+      "next_action": "Existing reviewer verifies exact listing, labels, destination and rights; publication owner releases only cleared work."
+    },
+    {
+      "date": "2026-12-10",
+      "tools": "GitHub search_prs/fetch_pr/fetch_file; Space read_page; Library read; local router script; public web search/open",
+      "outcome": "Four dedup files and 86 PRs read. Manufacturer, award page and rank snapshot opened. Yahoo article and original Taste of Home URL inaccessible; indexed coverage retained with limitation.",
+      "next_action": "Direct editorial access and exact model/package testing remain unverified."
+    }
+  ],
+  "held_shortlist": [
+    {
+      "asin": "B01ACUA8HC",
+      "reason": "Already present in dedup corpus; excluded."
+    },
+    {
+      "asin": "B00K282KY4",
+      "reason": "Pre-cut parchment candidate not promoted: overlaps existing parchment coverage; exact-format editorial differentiation not resolved."
+    },
+    {
+      "asin": "B09QPQVK37",
+      "reason": "No completed authoritative exact-model crosswalk in this batch; held."
+    }
+  ]
+}
