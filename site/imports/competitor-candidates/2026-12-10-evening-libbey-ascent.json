@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "batch": "2026-12-10-evening",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "methodology": {
+    "owner_model": "https://chatgpt.com/space/page_7a96f7e5f0a88191b7d8f69e1fd5284b",
+    "registry": "libfile_346ce72fdcfc819183636963882e740d",
+    "router": "libfile_63568014362881918bf0cd46a354847b",
+    "scope": "One supported candidate from an up-to-five batch. Current keyword scout/product picks equivalent, unchanged existing cadence and publication owner. No new automation or duplicate publisher.",
+    "dedup": {
+      "files": [
+        {
+          "path": "site/products.json",
+          "ref": "main"
+        },
+        {
+          "path": "site/imports/sitestripe.json",
+          "ref": "main"
+        },
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "open_prs_checked": 87,
+      "pr_read_errors": 0,
+      "desk_prior_count": 135
+    },
+    "score_framework": "50-item batch weights: demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%. Comparative heuristic only; unsupported measured fields are unknown.",
+    "rank_limits": "Public third-party observations are imperfect demand signals. Neither rank nor editorial inclusion establishes units sold, conversion or current Amazon availability. No ratings, reviews, numeric prices, competitor prose or images retained.",
+    "publication_gate": "needs_amazon_verification; exact package and assets remain held. Pinterest paused. Existing reviewer/publication owner receives cleared research; these records remain preparation only."
+  },
+  "candidates": [
+    {
+      "name": "Libbey Ascent 16 Piece Tumbler and Rocks Glass Set",
+      "asin": "B0767QGBVD",
+      "model": {
+        "value": "655960",
+        "upc": "031009655960",
+        "status": "Manufacturer SKU/UPC confirmed for named clear set; exact Amazon ASIN-to-SKU crosswalk unverified"
+      },
+      "variant": {
+        "configuration": "Clear 16-piece set: eight 16-ounce tumblers and eight 13.3-ounce rocks glasses",
+        "status": "Manufacturer configuration confirmed; current Amazon variant unverified. Excludes Ascent Black Ribbon set."
+      },
+      "category": "Drinking glass sets",
+      "keyword": "Libbey Ascent 16 piece drinking glass set",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/13162311-dining-and-entertaining/",
+          "updated": "2026-12-10",
+          "accessed": "2026-12-10",
+          "access_method": "Public snapshot opened",
+          "evidence": "US Dining & Entertaining observation records B0767QGBVD at #35 versus #34 in the preceding daily snapshot; seven consecutive observed days. This is third-party rank evidence, not direct Amazon verification or unit sales."
+        },
+        {
+          "publisher": "Libbey",
+          "url": "https://shop.libbey.com/products/libbey-ascent-16-piece-tumbler-and-rocks-glass-set",
+          "updated": null,
+          "accessed": "2026-12-10",
+          "access_method": "Manufacturer page opened",
+          "evidence": "Named clear 16-piece set carries SKU 655960 and UPC 031009655960. Includes eight 16-ounce tumblers and eight 13.3-ounce rocks glasses. Published diameters/heights: 3 × 5.9 inches and 3.5 × 3.7 inches respectively. Manufacturer describes dishwasher care; verify current package instructions. Update date unknown."
+        },
+        {
+          "publisher": "Better Homes & Gardens",
+          "url": "https://www.bhg.com/best-drinking-glasses-7372483",
+          "updated": "2026-11-04",
+          "accessed": "2026-12-10",
+          "access_method": "Editorial page opened",
+          "evidence": "Updated roundup places the Ascent 16-piece set among gathering-oriented picks and flags hand fit around its base. Article describes combined research/testing; exact ASIN, test date and model-specific physical testing not established."
+        }
+      ],
+      "purpose": "A coordinated set of two glass sizes for cold drinks and home entertaining.",
+      "audience_fit": "Households replacing mismatched glasses and hosts planning eight place settings. A useful fit-check topic for KFF readers with limited cabinets or smaller hands; audience fit is editorial judgment.",
+      "buying_objections": [
+        "Check cabinet height, shelf space and handling comfort before committing to 16 pieces.",
+        "Do not assume the glasses safely nest or stack; stacking suitability is unknown.",
+        "Glass breakage and individual replacement availability need consideration; no durability guarantee.",
+        "No hot-drink, thermal-shock or drop-test claim is supported.",
+        "Confirm clear Ascent rather than Black Ribbon, package count and seller on the current Amazon listing."
+      ],
+      "score": {
+        "scale": "0–5 editorial heuristic, not sales or conversion forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 4,
+          "audience_fit": 4.1,
+          "purchase_intent": 4,
+          "content_gap": 3.8,
+          "affiliate_editorial_suitability": 4
+        },
+        "weighted_total": 4,
+        "rationale": "Multi-day rank and recent editorial coverage support selection. Exact set-search intent is clear. Proposed cabinet-and-hand-fit treatment is a content hypothesis; actual keyword volume, own-site ranking gap and conversion are unknown."
+      },
+      "confidence": "Medium",
+      "demand_confidence": "Medium",
+      "listing_confidence": "Low",
+      "actual_units_sold": null,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "exact_asin_independent_testing": null,
+      "dedup_note": "ASIN and Ascent family absent from four required file snapshots and 87 open PRs; ASIN absent from 135 prior Desk entries. No new color-only duplicate.",
+      "micrositeUrl": null,
+      "microsite_note": "No directly relevant drinkware/dining microsite returned by Desk; leave unassigned.",
+      "pinterest": {
+        "title": "Libbey Ascent Drinking Glass Set: Check Cabinet and Hand Fit",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Choosing a matching drinking glass set? Our planned Libbey Ascent guide will help you check cabinet space, two glass sizes and handling comfort before choosing a 16-piece set.",
+        "destination": "https://kitchenfindsfavorites.com/picks/libbey-ascent-16-piece-glass-set/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Kitchen Drinkware & Entertaining | Kitchen Finds & Favorites",
+        "image_brief": "Original or licensed 1000×1500 photograph of an empty cabinet shelf, ruler and generic unbranded glass silhouettes on a separate planning card. Label 'Fit-planning illustration; product not shown.' Do not copy branded shape, competitor photography or Amazon images. Rights clearance pending.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute video: will a 16-piece glass set fit your kitchen? Plan eight place settings, then check shelf height and hand comfort for the two sizes. Film a measured demonstration only after obtaining an authorized exact sample; no test result claimed now.",
+      "publication_holds": [
+        "needs_amazon_verification: exact current US ASIN/SKU, clear variant, package count, seller and availability",
+        "Matching destination pending; Desk draft is not a live KFF landing page",
+        "Exact-ASIN physical testing and current care instructions not verified",
+        "Original/licensed assets and filmed claims require review",
+        "Pinterest paused; existing publication owner retains release control"
+      ]
+    }
+  ],
+  "strongest_product_video": {
+    "asin": "B0767QGBVD",
+    "duration_seconds": 180,
+    "title": "Will a 16-piece glass set fit your kitchen?",
+    "status": "Production angle only; no video rendered or physical test performed",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "action": "Presenter opens an actual cabinet and introduces three planning checks: shelf space, place settings and hand comfort. State disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "action": "Use original paper templates for the manufacturer-listed sizes, clearly marked planning templates. Show that a nominal glass capacity is not a promised serving volume."
+      },
+      {
+        "seconds": "55–90",
+        "action": "Plan eight place settings on a table diagram, with one glass of each size per setting. Ask whether the household needs that many pieces."
+      },
+      {
+        "seconds": "90–120",
+        "action": "After exact sample approval, film adults handling the two sizes. Record observed comfort; do not generalize to all hands or claim accessible design."
+      },
+      {
+        "seconds": "120–150",
+        "action": "Measure actual shelf clearances and footprint when the exact set is available. No stacking, drop, hot-water or thermal-shock demonstration without supported instructions."
+      },
+      {
+        "seconds": "150–177",
+        "action": "Recap who may value a matched set and who should first check storage or handling. Link only to a verified matching guide after publication approval."
+      },
+      {
+        "seconds": "177–180",
+        "action": "Three-second approved end card: KFF website and verified social profiles with like/share CTA. Keep disclosure conspicuous."
+      }
+    ],
+    "assets": "Original presenter footage, licensed props or clearly labelled generic planning visuals; no competitor/Amazon assets. Product-specific claims await sample and rights review."
+  },
+  "execution_ledger": [
+    {
+      "date": "2026-12-10",
+      "tools": "Sites get_site; exec_command/write_stdin secure HTTPS GET/POST/GET",
+      "source": "Named private KFF Workflow Desk project /api/research, same HTTPS origin only",
+      "outcome": "POST HTTP 200; one added, zero duplicates. GET confirms ASIN and expected draft queue increment.",
+      "receipt": {
+        "post": {
+          "status": 200,
+          "data": {
+            "added": [
+              "B0767QGBVD"
+            ],
+            "duplicates": []
+          }
+        },
+        "prior_before": 135,
+        "prior_after": 136,
+        "queue_before": 402,
+        "queue_after": 405,
+        "products_before": 10,
+        "products_after": 10
+      },
+      "next_action": "Existing reviewer confirms exact ASIN/SKU, package, destination and rights; no public release yet."
+    },
+    {
+      "date": "2026-12-10",
+      "tools": "GitHub search_prs/fetch_pr/fetch_file; Space read_page; Library read; skills.read; local router dry-run; public web search/open/find/click",
+      "source": "Four required repository files, 87 open PRs, owner Page, 93-skill registry, existing router, manufacturer and dated public sources",
+      "outcome": "All 87 PR reads succeeded. Router returned hold_paused_channel. Libbey manufacturer and BHG pages accessible. Tea Forte selected link resolved to a different product; no Tea Forte import. Target follow-up find inaccessible; no Target model claims retained. Exact ASIN/SKU search returned no result.",
+      "next_action": "Resolve Amazon listing crosswalk through authorized access. No free authorized Creators API connection used or assumed."
+    },
+    {
+      "date": "2026-12-10",
+      "tools": "GitHub create_branch/create_file/fetch_file/create_pull_request",
+      "source": "Single evening research branch and JSON import file",
+      "outcome": "Planned native draft PR with exact content readback; final commit and PR receipts returned separately.",
+      "next_action": "Draft review only; no merge/deployment or SiteStripe ledger edit."
+    }
+  ],
+  "held_shortlist": [
+    {
+      "asin": "B008DVSATQ",
+      "name": "Tea Forte KATI Cherry Blossom cup",
+      "reason": "Manufacturer collection names intended cup, but selected link resolved to Rose Pink Cafe Cup. Exact model crosswalk and dated independent physical testing unresolved; no candidate saved."
+    },
+    {
+      "asin": "B085WSVZZ8",
+      "name": "Corelle Versa 30-ounce four-bowl set",
+      "reason": "Snapshot lead only; full primary identity and independent editorial evaluation not completed. Not promoted."
+    },
+    {
+      "asin": "B097HJXKDV",
+      "name": "Spoontiques acrylic moose cup",
+      "reason": "Snapshot lead only; manufacturer model and independent evaluation not completed. Not promoted."
+    }
+  ]
+}
