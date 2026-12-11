@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "batch": "2026-12-11-morning",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "methodology": {
+    "owner_model": "https://chatgpt.com/space/page_7a96f7e5f0a88191b7d8f69e1fd5284b",
+    "registry": "libfile_346ce72fdcfc819183636963882e740d",
+    "router": "libfile_63568014362881918bf0cd46a354847b",
+    "routing": "Adapted precise Keyword Product Scout and Network Product Picks within existing KFF research job. Router dry-run hold_paused_channel; Pinterest remains paused. Existing reviewer/publication owner only; no separate publisher or queue.",
+    "dedup": {
+      "files": [
+        {
+          "path": "site/products.json",
+          "ref": "main"
+        },
+        {
+          "path": "site/imports/sitestripe.json",
+          "ref": "main"
+        },
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "open_prs_checked": 88,
+      "pr_read_errors": 0,
+      "desk_prior_count": 136,
+      "prior_lead_exception": "PR164 listed this ASIN only under held_shortlist, explicitly not promoted. Not a duplicate imported product."
+    },
+    "scoring": "User's 50-item weights preserved. Unknown content gap stays null; range assigns the missing 15% its full possible 0–5 span. The interval is not a completed score and should not be directly ranked against fully evidenced totals.",
+    "evidence_policy": "Rank, primary specifications, secondary crosswalk and actual units remain separate. No unit-sales estimate, current seller, offer or exact-ASIN physical test is established. No retained prices, copied ratings/reviews, competitor prose or images. No Amazon scraping, automated Special Link clicks, purchase or paid credits.",
+    "scope": "One supported candidate from up to five. No new automation, change of cadence, publication, deployment, merge or approved SiteStripe-ledger modification."
+  },
+  "candidates": [
+    {
+      "name": "Corelle Winter Frost White 30-ounce Versa Meal Bowls, 4-pack",
+      "asin": "B085WSVZZ8",
+      "model": {
+        "value": "1139141",
+        "upc_as_displayed_by_manufacturer": "71160128453",
+        "status": "Manufacturer SKU confirmed; secondary retailer links this model to ASIN. Direct Amazon crosswalk unverified."
+      },
+      "variant": {
+        "configuration": "Winter Frost White; four 30-ounce meal bowls",
+        "status": "Manufacturer supports four-pack; exact Amazon package needs verification. Not 20-, 28- or 46-ounce bowls."
+      },
+      "category": "Dinner bowls",
+      "keyword": "Corelle 30 ounce Versa meal bowls 4 pack",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/13162311-dining-and-entertaining/",
+          "updated": "2026-12-11",
+          "accessed": "2026-12-11",
+          "access_method": "Public dated snapshot opened and ASIN found",
+          "evidence": "December 11 US Dining & Entertaining snapshot records B085WSVZZ8 at #23 versus #24 in preceding daily snapshot; four consecutive observed days. Third-party rank observation only; not direct Amazon verification or unit sales."
+        },
+        {
+          "publisher": "Corelle",
+          "url": "https://corelle.com/products/corelle-winter-frost-white-30-ounce-versa-meal-bowls-4-pack",
+          "updated": null,
+          "accessed": "2026-12-11",
+          "access_method": "Manufacturer page opened",
+          "evidence": "Named four-pack carries SKU 1139141 and displayed UPC 71160128453. Set table lists four 30-ounce bowls, approximately 8.5-inch diameter and 1.5-inch height. Manufacturer identifies Vitrelle glass. Page update date unknown. Its unavailable label does not establish Amazon availability."
+        },
+        {
+          "publisher": "Desertcart Jordan",
+          "url": "https://jordan.desertcart.com/products/262110686-corelle-4-pc-versa-bowls-for-pasta-salad-and-more",
+          "updated": null,
+          "accessed": "2026-12-11",
+          "access_method": "Public retailer page opened and identity fields found",
+          "evidence": "Secondary crosswalk exposes B085WSVZZ8 with model/part 1139141, white, four pieces and nominal 30 ounces. Other fields conflict with manufacturer dimensions and packaging; reject those fields and require direct listing verification. Regional offer, rank and availability are not adopted."
+        }
+      ],
+      "purpose": "A four-bowl set for individual pasta, grain and salad meals with a broad, shallow profile.",
+      "audience_fit": "Small households and apartment cooks seeking one bowl format for several meals; readers comparing shallow meal bowls with deeper soup bowls. Audience fit is original editorial judgment, not measured conversion.",
+      "buying_objections": [
+        "Check 8.5-inch approximate diameter against shelves and dishwasher layout.",
+        "A shallow meal bowl may not suit carrying generous liquid portions; confirm preferred depth.",
+        "Nominal capacity is not a promised comfortable serving volume.",
+        "Glass is breakable; no drop-proof or thermal-shock claims are supported.",
+        "Confirm current package, care instructions, warranty and availability through authorized listing access."
+      ],
+      "score": {
+        "scale": "0–5 comparative editorial heuristic, not a forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.8,
+          "audience_fit": 4.3,
+          "purchase_intent": 4,
+          "content_gap": null,
+          "affiliate_editorial_suitability": 3.6
+        },
+        "weighted_total": null,
+        "weighted_known_contribution": 3.365,
+        "weighted_range": [
+          3.365,
+          4.115
+        ],
+        "evidence_coverage_weight": 0.85,
+        "rationale": "Current rank and exact four-pack intent support demand/fit. Own-site query performance and competitive content gap unknown; retain missing 15% as an interval rather than invent a total. Model crosswalk conflicts and lack of exact testing reduce suitability."
+      },
+      "confidence": "Medium",
+      "demand_confidence": "Medium",
+      "listing_confidence": "Low",
+      "actual_units_sold": null,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "exact_asin_independent_testing": null,
+      "dedup_note": "ASIN absent from main product and SiteStripe ledgers, competitor and 50-item ledgers and 136 prior Desk ASINs. All 88 open PRs read; PR164 mentioned only an unpromoted lead, not an existing imported candidate. No other Corelle candidate found in PR diffs.",
+      "micrositeUrl": null,
+      "microsite_note": "No directly relevant dinnerware/bowl microsite returned by Desk. Main KFF planned destination only.",
+      "pinterest": {
+        "title": "Corelle 30-Ounce Versa Bowls: Is This Four-Pack the Right Fit?",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Comparing meal bowls for pasta, salads and grain bowls? Our planned Corelle Versa guide will cover the four-pack, shelf footprint and shallow-bowl fit questions to check before choosing.",
+        "destination": "https://kitchenfindsfavorites.com/picks/corelle-30-ounce-versa-meal-bowls-4-pack/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Everyday Kitchen Dinnerware | Kitchen Finds & Favorites",
+        "image_brief": "Original or licensed 1000×1500 overhead photo of a generic paper plate outline, ruler and handwritten meal-planning notes on a kitchen counter. Label 'Fit-planning illustration; product not shown.' No competitor/Amazon images or replicated branded bowl shape; rights pending.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute shallow-versus-deep meal-bowl planning video: measure a shelf footprint, explain nominal capacity versus comfortable serving volume, and compare pasta/salad use with liquid-heavy meals. Product footage and test results only after exact-sample and rights verification.",
+      "publication_holds": [
+        "needs_amazon_verification: current exact US listing, SKU, size, four-pack, seller and offer",
+        "Secondary retailer dimensions/package fields conflict; current package governs",
+        "Exact-ASIN independent physical testing unknown",
+        "Matching destination pending; asset rights not cleared",
+        "Pinterest paused; existing reviewer/publication owner retains release control"
+      ]
+    }
+  ],
+  "strongest_product_video": {
+    "asin": "B085WSVZZ8",
+    "duration_seconds": 180,
+    "title": "Shallow meal bowl or deep soup bowl: what fits your meals?",
+    "status": "Production angle only; no footage rendered or KFF test performed",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "action": "Presenter introduces a pasta night versus soup night planning question with generic original props; show disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "action": "Draw an approximate 8.5-inch footprint on paper and compare with an actual shelf. Label as manufacturer dimensions, not an actual product measurement."
+      },
+      {
+        "seconds": "55–90",
+        "action": "Explain that nominal 30-ounce capacity differs from comfortable serving volume. Plan an exact-sample fill-line demonstration after verification; no result invented."
+      },
+      {
+        "seconds": "90–120",
+        "action": "Use original meal sketches to compare broad/shallow eating space with a deeper liquid-oriented bowl. Make preference clear; avoid spill-proof or safety claims."
+      },
+      {
+        "seconds": "120–150",
+        "action": "Show four place settings on an original diagram. Discuss cupboard and dishwasher checks; exact stacked height and item weight remain unknown."
+      },
+      {
+        "seconds": "150–177",
+        "action": "Recap intended use, limitations and current package/care checks. Link to the matching KFF guide only after it exists and clears review."
+      },
+      {
+        "seconds": "177–180",
+        "action": "Approved three-second end card with KFF website, verified social profiles and like/share CTA. Disclosure stays conspicuous."
+      }
+    ],
+    "assets": "Original presenter footage and original/licensed planning props; no competitor or Amazon images. Actual bowl footage requires exact-item identification and rights verification."
+  },
+  "execution_ledger": [
+    {
+      "date": "2026-12-11",
+      "tools": "Sites get_site; exec_command/write_stdin HTTPS GET/POST/GET",
+      "source": "Named private KFF project /api/research only, same HTTPS origin with required headers",
+      "outcome": "POST HTTP 200; one ASIN added; zero duplicates. GET confirms ASIN and draft queue increment.",
+      "receipt": {
+        "post": {
+          "status": 200,
+          "data": {
+            "added": [
+              "B085WSVZZ8"
+            ],
+            "duplicates": []
+          }
+        },
+        "prior_before": 136,
+        "prior_after": 137,
+        "queue_before": 405,
+        "queue_after": 408,
+        "products_before": 10,
+        "products_after": 10
+      },
+      "next_action": "Existing reviewer resolves direct listing, secondary-field conflicts, destination and rights. Unverified records stay drafts."
+    },
+    {
+      "date": "2026-12-11",
+      "tools": "GitHub search_prs/fetch_pr/fetch_file; Space read_page; Library read; local router script; public web search/open/find",
+      "source": "Four required files, 88 open PRs, owner Page, 93-skill registry, local existing router and linked public sources",
+      "outcome": "All 88 PR reads succeeded. Manufacturer four-pack and secondary model crosswalk read. Fresh December 11 rank found. Food & Wine search result concerns a different 46-ounce bowl; direct access failed and no testing/claims were transferred.",
+      "next_action": "Exact-ASIN independent testing and content-gap metrics unknown; confirm through current authorized sources."
+    },
+    {
+      "date": "2026-12-11",
+      "tools": "GitHub create_branch/create_file/fetch_file/create_pull_request",
+      "source": "One morning research branch and JSON import",
+      "outcome": "Native draft PR and exact file readback; commit/PR receipts in final handoff.",
+      "next_action": "Draft review only; no publication."
+    }
+  ],
+  "excluded_evidence": [
+    {
+      "url": "https://www.foodandwine.com/corelle-meal-bowls-set-amazon-8771894",
+      "accessed": "2026-12-11",
+      "reason": "Indexed result describes 46-ounce, 9.25-inch bowls, not this 30-ounce four-pack; direct open inaccessible. No transferred rank, testing or claims."
+    }
+  ]
+}
