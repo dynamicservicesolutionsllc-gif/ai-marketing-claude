@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "batch": "2026-12-12-afternoon",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "methodology": {
+    "owner_model": "https://chatgpt.com/space/page_7a96f7e5f0a88191b7d8f69e1fd5284b",
+    "registry": "libfile_346ce72fdcfc819183636963882e740d",
+    "router": "libfile_63568014362881918bf0cd46a354847b",
+    "routing": "Adapted Keyword Product Scout and Network Product Picks within existing KFF research job. Router dry-run hold_paused_channel. No new publisher, automation or duplicate queue.",
+    "dedup": {
+      "files": [
+        {
+          "path": "site/products.json",
+          "ref": "main"
+        },
+        {
+          "path": "site/imports/sitestripe.json",
+          "ref": "main"
+        },
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "open_prs_checked": 90,
+      "pr_read_errors": 0,
+      "desk_prior_count": 138
+    },
+    "scoring": "50-item batch weights preserved. Content gap unknown and retained as null; score interval covers missing 15% weight. Do not compare interval as a completed total against fully evidenced products.",
+    "limits": "Public rank is imperfect demand evidence, not unit sales or verified current Amazon rank. Primary configuration and independent editorial coverage are separate. No exact-ASIN physical test, current seller or offer established. No retained prices, copied reviews/ratings, competitor prose or images.",
+    "scope": "One supported candidate, within up-to-five allowance. Existing scope, timing and budget retained. No Amazon scraping, automatic Special Link clicks, purchase, paid credits, merge, deployment, approved SiteStripe change or public output."
+  },
+  "candidates": [
+    {
+      "name": "Cutluxe 12-inch Slicing Carving Brisket Knife – Artisan Series",
+      "asin": "B07VLW8677",
+      "model": {
+        "value": null,
+        "series": "Artisan Series",
+        "status": "Named series and blade length supported by manufacturer. Numeric model/UPC unknown; exact current ASIN crosswalk unverified."
+      },
+      "variant": {
+        "configuration": "Single 12-inch slicing/carving knife with protective sheath",
+        "status": "Manufacturer supports single-knife configuration; exact Amazon package unverified. Excludes 9-inch knife and multi-knife BBQ sets."
+      },
+      "category": "Kitchen carving knives",
+      "keyword": "Cutluxe Artisan 12 inch brisket slicing knife",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/289754-kitchen-utensils-and-gadgets/",
+          "updated": "2026-12-12",
+          "accessed": "2026-12-12",
+          "access_method": "Public dated snapshot opened; ASIN found",
+          "evidence": "December 12 US Kitchen Utensils & Gadgets snapshot records B07VLW8677 at #74 versus #90 in preceding daily snapshot, with two consecutive observed days. Limited-window third-party rank, not verified current Amazon rank or unit sales."
+        },
+        {
+          "publisher": "Cutluxe",
+          "url": "https://www.cutluxe.com/products/12-inch-slicing-carving-knife-artisan-series",
+          "updated": null,
+          "accessed": "2026-12-12",
+          "access_method": "Manufacturer product page opened",
+          "evidence": "Artisan product page lists one 12-inch slicer and protective sheath, Pakkawood handle and full-tang construction. Care instructions require hand washing and immediate drying. Manufacturer page update date, numeric model and UPC unknown. No independent sharpness, metallurgy or durability verification claimed."
+        },
+        {
+          "publisher": "Food & Wine",
+          "url": "https://www.foodandwine.com/best-knives-for-slicing-brisket-7112385",
+          "updated": "2026-04-28",
+          "accessed": "2026-12-12",
+          "access_method": "Independent editorial testing page opened",
+          "evidence": "Jason Horn's testing article places Cutluxe Brisket Knife outside its final selections. Exact current ASIN/package and original test date unconfirmed; retain this counter-signal rather than imply uniform editorial approval."
+        },
+        {
+          "publisher": "Food Network",
+          "url": "https://www.foodnetwork.com/how-to/packages/shopping/product-reviews/best-carving-knife",
+          "updated": "2026-09-28",
+          "accessed": "2026-12-12",
+          "access_method": "Independent editorial page opened",
+          "evidence": "Artisan slicer included; exact ASIN unconfirmed."
+        }
+      ],
+      "purpose": "A specialty kitchen slicer for larger cooked roasts and brisket.",
+      "audience_fit": "Home cooks who regularly serve substantial roasts and have room to store a long blade. Less compelling for small households preparing mostly small portions or seeking one general-purpose knife; fit is editorial judgment.",
+      "buying_objections": [
+        "A 12-inch blade needs suitable storage and working space; overall knife length is unverified.",
+        "Single-purpose slicing may not justify another tool for occasional roast preparation.",
+        "Manufacturer requires hand washing and prompt drying.",
+        "Editorial inclusion is mixed and exact-ASIN test match remains unknown.",
+        "Confirm current single-knife package, sheath, series and seller before publication; do not substitute the 9-inch or bundled set."
+      ],
+      "score": {
+        "scale": "0–5 comparative editorial heuristic, not a forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.5,
+          "audience_fit": 3.8,
+          "purchase_intent": 4.1,
+          "content_gap": null,
+          "affiliate_editorial_suitability": 3.5
+        },
+        "weighted_total": null,
+        "weighted_known_contribution": 3.17,
+        "weighted_range": [
+          3.17,
+          3.92
+        ],
+        "evidence_coverage_weight": 0.85,
+        "rationale": "Precise roast-slicing intent and a current rank observation support intake. Only two snapshot days and uncertain exact test matching limit confidence. Mixed editorial findings reduce suitability. Own-site query performance/content gap unknown, so missing 15% remains an interval."
+      },
+      "confidence": "Medium",
+      "demand_confidence": "Low",
+      "listing_confidence": "Low",
+      "actual_units_sold": null,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "exact_asin_independent_testing": null,
+      "dedup_note": "ASIN and Cutluxe family absent from four required file snapshots and all 90 open PRs. ASIN absent from 138 prior Desk records.",
+      "micrositeUrl": "https://knife-sets-busy-families.kitchenfindsfavorites.com/",
+      "microsite_note": "Existing knife-topic microsite matched for an editorial single-tool-versus-set comparison; candidate is one knife, not a knife set.",
+      "pinterest": {
+        "title": "Cutluxe 12-Inch Brisket Knife: Do You Need a Dedicated Slicer?",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Planning more roast dinners? Our upcoming Cutluxe Artisan guide will cover the single 12-inch slicer, storage space and hand-washing requirements to consider before adding another kitchen knife.",
+        "destination": "https://kitchenfindsfavorites.com/picks/cutluxe-artisan-12-inch-brisket-knife/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Kitchen Knives & Roast Dinner Prep | Kitchen Finds & Favorites",
+        "image_brief": "Original or licensed vertical 1000×1500 photo of a roast-dinner planning card, ruler and empty cutting board. No exposed knife or replicated branded product. Label 'Planning illustration; product not shown.' No competitor or Amazon images. Rights clearance pending.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute video: do your meals justify a dedicated 12-inch slicer? Map meal size, board space, storage and cleaning before planning a verified-sample carving demonstration. Do not claim one-stroke performance, superior sharpness or KFF hands-on results.",
+      "publication_holds": [
+        "needs_amazon_verification: current exact US ASIN/series, length, single package, sheath, seller and availability",
+        "Numeric model/UPC and exact-ASIN physical testing unknown",
+        "Editorial signals differ; no unqualified winner or transferred test result",
+        "Matching destination pending; original/licensed assets not cleared",
+        "Pinterest paused; existing reviewer/publication owner retains release control"
+      ]
+    }
+  ],
+  "strongest_product_video": {
+    "asin": "B07VLW8677",
+    "duration_seconds": 180,
+    "title": "Do your meals justify a dedicated 12-inch slicer?",
+    "status": "Production angle only; no rendered video or KFF hands-on test",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "action": "Presenter compares a weeknight meal plan with a roast-dinner plan using original cards. Introduce disclosure and tool-selection question."
+      },
+      {
+        "seconds": "20–55",
+        "action": "Use a ruler and paper blade-length strip to illustrate 12 inches; do not imply this is total knife length. Check real board space and storage."
+      },
+      {
+        "seconds": "55–90",
+        "action": "Plan a side-by-side kitchen carving demonstration with an existing chef's knife and the exact verified sample. Record actual observations only when filmed; no promised performance outcome."
+      },
+      {
+        "seconds": "90–120",
+        "action": "Use generic diagrams to explain dedicated slicing versus broader meal-prep needs, with calm kitchen handling. Do not frame the knife for non-kitchen use."
+      },
+      {
+        "seconds": "120–150",
+        "action": "Show the planned hand-washing, drying and protected-storage routine from current manufacturer instructions. No dishwasher demonstration."
+      },
+      {
+        "seconds": "150–177",
+        "action": "Recap relevant households, storage burden and uncertain test match. No unqualified winner, guaranteed thin slices, edge-life or savings claims. CTA only after matching guide exists."
+      },
+      {
+        "seconds": "177–180",
+        "action": "Approved three-second KFF end card with site, verified social profiles and like/share CTA; disclosure stays clear."
+      }
+    ],
+    "assets": "Original presenter footage and licensed/original kitchen planning props only. Actual-product footage requires exact identity and rights review; no competitor/Amazon assets."
+  },
+  "execution_ledger": [
+    {
+      "date": "2026-12-12",
+      "tools": "Sites get_site; exec_command/write_stdin secure HTTPS GET/POST/GET",
+      "source": "Named private KFF project /api/research only; required authorization and Origin headers, no redirects",
+      "outcome": "POST HTTP 200; one ASIN added, zero duplicates. GET confirms ASIN and expected existing draft trio increment.",
+      "receipt": {
+        "post": {
+          "status": 200,
+          "data": {
+            "added": [
+              "B07VLW8677"
+            ],
+            "duplicates": []
+          }
+        },
+        "prior_before": 138,
+        "prior_after": 139,
+        "queue_before": 411,
+        "queue_after": 414,
+        "products_before": 10,
+        "products_after": 10
+      },
+      "next_action": "Existing reviewer verifies exact listing/package and clears destination/assets; publication owner controls release."
+    },
+    {
+      "date": "2026-12-12",
+      "tools": "GitHub search_prs/fetch_pr/fetch_file; Space read_page; Library read; local router script; public web search/open/find",
+      "source": "Four required files, 90 open PRs, owner Page, 93-skill registry, existing router and cited public sources",
+      "outcome": "All 90 PR reads succeeded; ASIN and family absent. Current rank, maker configuration and editorial pages opened. Numeric model/UPC not found; direct Amazon verification not attempted by scraping. No authorized free Creators API connection used or assumed.",
+      "next_action": "Exact US listing and model crosswalk required; no public claims of verified Amazon variant or offer."
+    },
+    {
+      "date": "2026-12-12",
+      "tools": "GitHub create_branch/create_file/fetch_file/create_pull_request",
+      "source": "Single afternoon branch and evidence JSON",
+      "outcome": "Draft-only handoff with exact file readback; native commit and PR receipt returned separately.",
+      "next_action": "Review only; no merge or publication."
+    }
+  ],
+  "held_shortlist": [
+    {
+      "asin": "B094NBSRT4",
+      "name": "TempPro TP510 candy thermometer",
+      "reason": "Secondary 10-inch probe/response descriptions differ from current manufacturer 8-inch configuration. Hold exact generation and model crosswalk."
+    },
+    {
+      "asin": "B0BSK2HF19",
+      "name": "Pyrex four-cup measuring cup",
+      "reason": "Snapshot lead only; exact current model crosswalk and variant differentiation not completed. Not imported."
+    }
+  ]
+}
