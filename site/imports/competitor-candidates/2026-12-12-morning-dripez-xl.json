@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "batch": "2026-12-12-morning",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "methodology": {
+    "owner_model": "https://chatgpt.com/space/page_7a96f7e5f0a88191b7d8f69e1fd5284b",
+    "registry": "libfile_346ce72fdcfc819183636963882e740d",
+    "router": "libfile_63568014362881918bf0cd46a354847b",
+    "routing": "Adapted Keyword Product Scout and Network Product Picks in existing research job. Local router returned hold_paused_channel. Existing reviewer/publication owner retains release control; no new publisher or duplicate queue.",
+    "dedup": {
+      "files": [
+        {
+          "path": "site/products.json",
+          "ref": "main"
+        },
+        {
+          "path": "site/imports/sitestripe.json",
+          "ref": "main"
+        },
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "open_prs_checked": 89,
+      "pr_read_errors": 0,
+      "desk_prior_count": 137
+    },
+    "scoring": "User's 50-item weights retained. Missing content-gap evidence is null; its 15% weight produces a score interval rather than an invented completed total. Interval is not directly comparable to fully evidenced totals.",
+    "evidence_limits": "Dated third-party rank is an imperfect demand signal, not unit sales or verified current Amazon rank. Manufacturer configuration, retailer model and independent family testing are separate evidence types. Exact-ASIN physical testing, current seller and offer unknown. No prices, ratings/reviews, competitor text or images retained.",
+    "scope": "Supported subset of up to five; existing cadence/account/budget retained. No paid credits, purchases, Amazon scraping, automatic Special Link clicks, merge, deployment, public output or approved SiteStripe-ledger changes."
+  },
+  "candidates": [
+    {
+      "name": "Drip EZ BBQ & Meal Prep Tub, XL, Black",
+      "asin": "B0DB4DXK1F",
+      "model": {
+        "value": "TUBV2-XL-1-BL",
+        "status": "Home Depot identifies this model for XL Pit Master Black. Manufacturer selected page confirms XL/Black; direct ASIN-to-model crosswalk unverified."
+      },
+      "variant": {
+        "size": "XL",
+        "color": "Black",
+        "quantity": 1,
+        "status": "Selected manufacturer page supports XL/Black single tub; current Amazon variant unverified. Not Original, JR or multipack."
+      },
+      "category": "Meal prep tubs",
+      "keyword": "Drip EZ XL black collapsible prep tub",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/289754-kitchen-utensils-and-gadgets/",
+          "updated": "2026-12-12",
+          "accessed": "2026-12-12",
+          "access_method": "Public snapshot opened; ASIN found",
+          "evidence": "December 12 US Kitchen Utensils & Gadgets snapshot records B0DB4DXK1F at #79, unchanged versus preceding daily snapshot, with five consecutive observed days. Third-party rank observation, not direct Amazon verification or unit sales."
+        },
+        {
+          "publisher": "Drip EZ",
+          "url": "https://bbqdripez.com/products/bbq-prep-tub-v2",
+          "updated": null,
+          "accessed": "2026-12-12",
+          "access_method": "Manufacturer product page opened",
+          "evidence": "Selected XL/Black tub has collapsible sides, integrated nylon cutting board, lid and handles. Published XL dimensions are 22.5 × 16.25 × 5.5 inches. Manufacturer instructs thorough drying before collapsing, avoiding direct heat, and no microwave use. Exact page update date unknown."
+        },
+        {
+          "publisher": "Home Depot",
+          "url": "https://www.homedepot.com/p/DRIP-EZ-XL-BBQ-Prep-Tub-V2-Pit-Master-Black-TUBV2-XL-1-BL/337983302",
+          "updated": null,
+          "accessed": "2026-12-12",
+          "access_method": "Retailer page opened",
+          "evidence": "Identifies XL BBQ Prep Tub V2 Pit Master Black with model TUBV2-XL-1-BL. Identity corroboration only; not evidence of current Amazon variant, seller or availability."
+        },
+        {
+          "publisher": "AmazingRibs.com",
+          "url": "https://amazingribs.com/ratings_reviews/drip-ez-original-bbq-meal-prep-tub-review-and-rating/",
+          "updated": "2026-07-27",
+          "accessed": "2026-12-12",
+          "access_method": "Independent review opened",
+          "evidence": "Max Good explicitly tested the smaller Original tub, not this XL ASIN. Notes lack of a leakproof gasket and care around sidewalls when cutting. Family-level limitation prompts only; no transfer of test results, dimensions or performance to XL."
+        }
+      ],
+      "purpose": "A collapsible container with integrated cutting surface for batch preparation, holding and serving food.",
+      "audience_fit": "Home cooks who prepare larger batches and move between kitchen worktop and serving area. Content should focus on footprint and workflow tradeoffs rather than assume every small kitchen benefits from a large tub.",
+      "buying_objections": [
+        "Measure sink, refrigerator shelf and counter against the published XL footprint; collapsed height unknown.",
+        "No verified XL leakproof or airtight claim; a locking lid does not establish either.",
+        "Check current board and sidewall care instructions before cutting or cleaning.",
+        "Integrated components may be less convenient than separate boards and bowls for some workflows.",
+        "Not microwave-safe per manufacturer; keep away from direct heat.",
+        "Confirm exact XL single black tub, model, package and seller through authorized Amazon access."
+      ],
+      "score": {
+        "scale": "0–5 comparative editorial heuristic, not a forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.6,
+          "audience_fit": 4,
+          "purchase_intent": 3.9,
+          "content_gap": null,
+          "affiliate_editorial_suitability": 3.7
+        },
+        "weighted_total": null,
+        "weighted_known_contribution": 3.235,
+        "weighted_range": [
+          3.235,
+          3.985
+        ],
+        "evidence_coverage_weight": 0.85,
+        "rationale": "Current multi-day rank supports demand, and named size/color intent is precise. Large footprint narrows audience. Independent testing covers another size and exact listing remains unverified. Own-site query data and competitive content gap unknown; missing 15% remains an interval."
+      },
+      "confidence": "Medium",
+      "demand_confidence": "Medium",
+      "listing_confidence": "Low",
+      "actual_units_sold": null,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "exact_asin_independent_testing": null,
+      "dedup_note": "Exact ASIN and Drip EZ family absent from four required file snapshots and all 89 open PRs. ASIN absent from 137 prior Desk records.",
+      "micrositeUrl": "https://gadget.kitchenfindsfavorites.com/",
+      "microsite_note": "Existing Gadget microsite returned by Desk; broad kitchen-tool editorial match, not a verified product destination.",
+      "pinterest": {
+        "title": "Drip EZ XL Prep Tub: Measure Your Kitchen Fit Before Choosing",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Considering a collapsible prep tub for larger meals? Our planned Drip EZ XL guide will cover footprint, lid questions and the tradeoffs of combining a cutting surface with a food container.",
+        "destination": "https://kitchenfindsfavorites.com/picks/drip-ez-xl-black-prep-tub/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Kitchen Meal Prep Tools | Kitchen Finds & Favorites",
+        "image_brief": "Original or licensed vertical 1000×1500 kitchen-counter photo of a tape measure, empty shelf and generic paper footprint diagram. Label 'Fit-planning illustration; tub not shown.' No Amazon/competitor images or copied branded shape. Rights clearance pending.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute video: can one XL prep tub replace your bowl-and-board workflow? Map four stations—prep, hold, carry and clean—with footprint templates first. Film actual XL handling only after exact-item and rights verification; no tested savings or spillproof claim.",
+      "publication_holds": [
+        "needs_amazon_verification: exact current US ASIN-to-model, XL single black package, seller and availability",
+        "Exact XL physical testing, collapsed height, weight and leak resistance unknown",
+        "Original-size review is context only; no transferred performance claims",
+        "Matching destination pending; original/licensed assets not cleared",
+        "Pinterest paused; existing reviewer/publication owner controls release"
+      ]
+    }
+  ],
+  "strongest_product_video": {
+    "asin": "B0DB4DXK1F",
+    "duration_seconds": 180,
+    "title": "One XL prep tub, four kitchen stations: does the workflow fit?",
+    "status": "Production angle only; no rendered video or KFF hands-on test",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "action": "Presenter shows separate prep, holding, carrying and cleanup stations with original props. Introduce disclosure and the workflow question."
+      },
+      {
+        "seconds": "20–55",
+        "action": "Mark the manufacturer-listed XL footprint on paper and compare it with a real counter and refrigerator shelf. Label template as approximate, not an actual product measurement."
+      },
+      {
+        "seconds": "55–90",
+        "action": "Show a storyboard for food preparation using the integrated board. Film the real tub only after exact model/sample verification; do not copy competitor demonstrations."
+      },
+      {
+        "seconds": "90–120",
+        "action": "Plan a holding-and-carry demonstration with no liquid-tightness claim. Explain that a locking lid alone does not establish leakproof performance. Actual observations await testing."
+      },
+      {
+        "seconds": "120–150",
+        "action": "Demonstrate the planned cleaning/storage sequence with generic props; consult actual care instructions. Do not show microwave, oven or grill use."
+      },
+      {
+        "seconds": "150–177",
+        "action": "Recap who might prefer a combined tub and who may prefer separate tools. Avoid promised time, space or cleanup savings without measured results. CTA only after matching page exists."
+      },
+      {
+        "seconds": "177–180",
+        "action": "Approved three-second KFF end card with website and verified social profiles; like/share CTA and conspicuous disclosure."
+      }
+    ],
+    "assets": "Original presenter footage and licensed/original generic planning props. No competitor/Amazon imagery. Exact-item footage and claims require verification and rights review."
+  },
+  "execution_ledger": [
+    {
+      "date": "2026-12-12",
+      "tools": "Sites get_site; exec_command/write_stdin HTTPS GET/POST/GET",
+      "source": "Named private KFF project /api/research, same HTTPS origin and required authorization/Origin headers",
+      "outcome": "POST 200 accepted one candidate with zero duplicates. GET confirms ASIN and three additional existing draft entries.",
+      "receipt": {
+        "post": {
+          "status": 200,
+          "data": {
+            "added": [
+              "B0DB4DXK1F"
+            ],
+            "duplicates": []
+          }
+        },
+        "prior_before": 137,
+        "prior_after": 138,
+        "queue_before": 408,
+        "queue_after": 411,
+        "products_before": 10,
+        "products_after": 10
+      },
+      "next_action": "Existing reviewer resolves listing/model/variant and rights; publication owner releases cleared work only."
+    },
+    {
+      "date": "2026-12-12",
+      "tools": "GitHub search_prs/fetch_pr/fetch_file; Space read_page; Library read; local router dry-run; public web search/open/find",
+      "source": "Four required files, 89 open PRs, owner Page, 93-skill registry, existing router, public rank, manufacturer, Home Depot and independent review",
+      "outcome": "All 89 PR reads succeeded. ASIN and family absent. Current December 12 rank confirmed. Selected maker page XL/Black; Home Depot model is supporting secondary identity. Review explicitly tested Original, not XL; no size-transfer claims.",
+      "next_action": "Verify exact US Amazon ASIN-to-model via authorized accessible source. No authorized free Creators API connection used or assumed."
+    },
+    {
+      "date": "2026-12-12",
+      "tools": "GitHub create_branch/create_file/fetch_file/create_pull_request",
+      "source": "Single morning research branch and JSON evidence file",
+      "outcome": "Draft-only research handoff; exact file readback and native commit/PR receipts returned separately.",
+      "next_action": "Review only; no merge or public release."
+    }
+  ],
+  "excluded_duplicates": [
+    {
+      "asin": "B00MUEHPGQ",
+      "reason": "PriorityChef ricer already in required dedup corpus."
+    },
+    {
+      "asin": "B005KDEIZ0",
+      "reason": "Rubbermaid oven thermometer already covered."
+    },
+    {
+      "asin": "B07YP2VL68",
+      "reason": "KitchenAid pizza wheel already covered."
+    },
+    {
+      "asin": "B07N9JTJ6K",
+      "reason": "S&T drying mat already covered."
+    },
+    {
+      "asin": "B0D8R9QRWL",
+      "reason": "Zulay black opener already in open product PR."
+    }
+  ]
+}
