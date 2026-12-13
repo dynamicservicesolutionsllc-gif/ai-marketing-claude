@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "batch": "2026-12-12-evening",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "methodology": {
+    "owner_model": "https://chatgpt.com/space/page_7a96f7e5f0a88191b7d8f69e1fd5284b",
+    "registry": "libfile_346ce72fdcfc819183636963882e740d",
+    "router": "libfile_63568014362881918bf0cd46a354847b",
+    "routing": "Adapted Keyword Product Scout and Network Product Picks within existing research batch. Router dry-run hold_paused_channel. Existing reviewer/publication owner retains release control; no duplicate publisher or queue.",
+    "dedup": {
+      "files": [
+        {
+          "path": "site/products.json",
+          "ref": "main"
+        },
+        {
+          "path": "site/imports/sitestripe.json",
+          "ref": "main"
+        },
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "open_prs_checked": 91,
+      "pr_read_errors": 0,
+      "desk_prior_count": 139
+    },
+    "scoring": "User's 50-item weights preserved. Content gap unknown; retain null and score interval for missing 15% rather than invent a completed total. Do not rank interval as fully evidenced score.",
+    "limits": "Dated third-party rank is an imperfect demand signal, not unit sales/current verified Amazon rank. Manufacturer configuration and independent physical test are separate. Exact current formulation/test match, model, seller and offer unknown. No prices, copied reviews/ratings, competitor text/images, health superiority or purity claims retained.",
+    "scope": "One supported candidate from up to five. No paid credits, purchase, scraping Amazon, automated Special Link clicks, public publishing, deployment, merge or approved SiteStripe-ledger modification. Existing timing/account/budget retained."
+  },
+  "candidates": [
+    {
+      "name": "Supernatural Plant-Based Food Colors, Holiday Edition (Red & Green)",
+      "asin": "B08JJ3MXVP",
+      "model": {
+        "value": null,
+        "status": "Numeric model/UPC unknown; manufacturer identifies Holiday Edition by name."
+      },
+      "variant": {
+        "configuration": "Four sachets: two Holiday Red and two Holiday Green",
+        "status": "Manufacturer confirms four-sachet red/green edition. Exact current Amazon package and formulation unverified; excludes everyday four-color pack."
+      },
+      "category": "Baking food colors",
+      "keyword": "Supernatural holiday red green food coloring powder",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/289668-bakeware/",
+          "updated": "2026-12-12",
+          "accessed": "2026-12-12",
+          "access_method": "Public snapshot opened; ASIN found",
+          "evidence": "December 12 US Bakeware snapshot records B08JJ3MXVP at #52, unchanged versus preceding daily snapshot, with seven consecutive observed days. Third-party rank observation only, not verified current Amazon rank or unit sales."
+        },
+        {
+          "publisher": "Supernatural",
+          "url": "https://www.supernaturalkitchen.com/shop-supernatural/natural-red-and-green-food-color",
+          "updated": null,
+          "accessed": "2026-12-12",
+          "access_method": "Manufacturer page opened",
+          "evidence": "Named Holiday Edition contains four sachets: two red and two green. Product page identifies powder food colors for baking/decorating. Update date and numeric model unknown. Page's unavailable notice does not establish Amazon availability; current package governs formula and instructions."
+        },
+        {
+          "publisher": "A Cake To Remember LLC",
+          "url": "https://acaketorememberblog.com/testing-out-supernatural-natural-food-coloring-in-red-and-green/",
+          "updated": "2026-08-26",
+          "accessed": "2026-12-12",
+          "access_method": "Independent named-author physical test opened",
+          "evidence": "Kara documents a red/green four-packet test. Resulting shade differed with preparation and concentration. Tested package ASIN and current formulation not established; do not transfer exact results or reproduce the author's mixing instructions."
+        }
+      ],
+      "purpose": "Powder colors for red-and-green seasonal baking and frosting decoration.",
+      "audience_fit": "Home bakers planning seasonal decorated cookies or cakes who prefer the convenience of a two-color powder pack. Suitability is an editorial judgment; color preference and dietary suitability require the buyer's own label check.",
+      "buying_objections": [
+        "Final shade depends on the base mixture, concentration and current instructions; no guaranteed vivid result.",
+        "Four sachets may suit a small project but current yield and reuse/storage instructions need checking.",
+        "Confirm ingredients, allergen information, expiry and formulation on the actual package.",
+        "Confirm the holiday red/green edition rather than the everyday four-color set.",
+        "Manufacturer unavailable status and blocked retailer access leave current offer unknown; no urgency or delivery promise."
+      ],
+      "score": {
+        "scale": "0–5 comparative editorial heuristic, not a forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.8,
+          "audience_fit": 4.1,
+          "purchase_intent": 4.2,
+          "content_gap": null,
+          "affiliate_editorial_suitability": 3.5
+        },
+        "weighted_total": null,
+        "weighted_known_contribution": 3.34,
+        "weighted_range": [
+          3.34,
+          4.09
+        ],
+        "evidence_coverage_weight": 0.85,
+        "rationale": "Multi-day rank and precise holiday-color intent support intake. Independent test documentation adds context, but exact-ASIN/formula match and current availability are unknown. Content-gap/search metrics unknown; missing 15% remains an interval."
+      },
+      "confidence": "Medium",
+      "demand_confidence": "Medium",
+      "listing_confidence": "Low",
+      "actual_units_sold": null,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "exact_asin_independent_testing": null,
+      "dedup_note": "Exact ASIN and Supernatural family absent from four required file snapshots and all 91 open PRs; ASIN absent from 139 prior Desk records.",
+      "micrositeUrl": "https://kitchenfindsfavorites.com/microsites/baking-pans-busy-families/",
+      "microsite_note": "Existing family-baking microsite returned by Desk; optional ingredient/accessory context, not a baking pan or verified product destination.",
+      "pinterest": {
+        "title": "Supernatural Red & Green Food Colors: Plan Your Holiday Baking Palette",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Planning red-and-green cookies or frosting? Our upcoming Supernatural holiday food-color guide will cover the four-sachet pack, label checks and why a small color trial belongs in your baking plan.",
+        "destination": "https://kitchenfindsfavorites.com/picks/supernatural-holiday-red-green-food-colors/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Holiday Baking Ideas | Kitchen Finds & Favorites",
+        "image_brief": "Original or licensed 1000×1500 kitchen still life of blank recipe cards, plain cookies and red/green paper color swatches. Label 'Palette inspiration; product results not shown.' No product packaging, copied competitor images or simulated color-performance claims. Rights pending.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute holiday palette planning video: choose a decorating project, verify the current four-sachet pack and labels, and plan a small controlled frosting color trial before decorating a whole batch. Film exact-product outcomes only after verification; no health, purity or guaranteed color claim.",
+      "publication_holds": [
+        "needs_amazon_verification: current exact US ASIN, red/green four-sachet pack, formula, seller and availability",
+        "Current ingredients, allergens, expiry, yield and instructions need package confirmation",
+        "Independent test exact-ASIN/formulation match unknown",
+        "Matching destination pending; original/licensed assets not cleared",
+        "Pinterest paused; existing reviewer/publication owner retains release control"
+      ]
+    }
+  ],
+  "strongest_product_video": {
+    "asin": "B08JJ3MXVP",
+    "duration_seconds": 180,
+    "title": "Plan a red-and-green holiday palette before decorating the whole batch",
+    "status": "Production angle only; no rendered video or KFF physical test",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "action": "Presenter introduces a cookie-decorating plan with original paper swatches. Show disclosure; label swatches as palette inspiration, not product results."
+      },
+      {
+        "seconds": "20–55",
+        "action": "Plan a verified-package close-up to confirm Holiday Edition, sachet count, expiry and current instructions. Do not use copied retailer images."
+      },
+      {
+        "seconds": "55–90",
+        "action": "Storyboard a small controlled frosting trial following current package directions. Keep base mixture, lighting and camera settings consistent; record quantities when actually filmed."
+      },
+      {
+        "seconds": "90–120",
+        "action": "Compare intended palette with actual filmed test portions only after exact sample verification. Show honest variation rather than promise a certain shade."
+      },
+      {
+        "seconds": "120–150",
+        "action": "Plan the decorating amount and storage according to the actual label. No unverified yield, allergen-free, contaminant-testing or health claims."
+      },
+      {
+        "seconds": "150–177",
+        "action": "Recap best-fit projects and the need to trial a small portion first. CTA goes to the matching guide only after that page exists and passes review."
+      },
+      {
+        "seconds": "177–180",
+        "action": "Approved three-second KFF end card with website, verified social profiles and like/share CTA; disclosure remains clear."
+      }
+    ],
+    "assets": "Original presenter footage, licensed/original recipe-planning props and verified exact-product footage only. No competitor/Amazon assets or simulated performance results."
+  },
+  "execution_ledger": [
+    {
+      "date": "2026-12-12",
+      "tools": "Sites get_site; exec_command/write_stdin HTTPS GET/POST/GET",
+      "source": "Named private KFF project /api/research only; same HTTPS origin, required authorization/Origin headers and no redirects",
+      "outcome": "POST HTTP 200 accepted one ASIN with zero duplicates. GET confirms ASIN and three existing draft entries added.",
+      "receipt": {
+        "post": {
+          "status": 200,
+          "data": {
+            "added": [
+              "B08JJ3MXVP"
+            ],
+            "duplicates": []
+          }
+        },
+        "prior_before": 139,
+        "prior_after": 140,
+        "queue_before": 414,
+        "queue_after": 417,
+        "products_before": 10,
+        "products_after": 10
+      },
+      "next_action": "Existing reviewer resolves listing/formula, package labels, destination and rights. Publication owner receives cleared work only."
+    },
+    {
+      "date": "2026-12-12",
+      "tools": "GitHub search_prs/fetch_pr/fetch_file; Space read_page; Library read; local router script; public web search/open/find",
+      "source": "Four required files, 91 open PRs, owner Page, 93-skill registry, local router and linked public sources",
+      "outcome": "All 91 PR reads succeeded. New ASIN/family absent. December 12 rank, manufacturer configuration and dated independent test opened. Whole Foods product page direct access failed; indexed ASIN record was a discovery clue only and no specifications transferred. Numeric model/UPC and direct Amazon variant unverified.",
+      "next_action": "Authorized exact current US listing/package confirmation required. No authorized free Creators API connection used or assumed."
+    },
+    {
+      "date": "2026-12-12",
+      "tools": "GitHub create_branch/create_file/fetch_file/create_pull_request",
+      "source": "One evening research branch and JSON evidence file",
+      "outcome": "Draft-only handoff with exact file readback; native commit and PR receipts returned separately.",
+      "next_action": "Review only; no merge or public release."
+    }
+  ],
+  "excluded_duplicates": [
+    {
+      "asin": "B000VPCF9S",
+      "reason": "Farberware covered pan already in open product PR."
+    },
+    {
+      "asin": "B019FHD0FK",
+      "reason": "OXO dish already in required catalog corpus."
+    },
+    {
+      "asin": "B09ZLT4FZJ",
+      "reason": "Pyrex deep dish already covered."
+    },
+    {
+      "asin": "B0064OM53G",
+      "reason": "Nordic Ware Big Sheet already in product PR."
+    },
+    {
+      "asin": "B081THCMXB",
+      "reason": "Ultra Cuisine cooling-rack set already in product PR."
+    }
+  ],
+  "held_shortlist": [
+    {
+      "asin": "B09QPQVK37",
+      "name": "HONGBAKE three-sheet champagne set",
+      "reason": "Prior held lead; new manufacturer discovery still requires exact model/package/material-generation crosswalk. Not imported."
+    }
+  ]
+}
