@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "batch": "2026-12-13-morning",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "methodology": {
+    "owner_model": "https://chatgpt.com/space/page_7a96f7e5f0a88191b7d8f69e1fd5284b",
+    "registry": "libfile_346ce72fdcfc819183636963882e740d",
+    "router": "libfile_63568014362881918bf0cd46a354847b",
+    "routing": "Adapted Keyword Product Scout and Network Product Picks within existing research job. Router returned hold_paused_channel. Existing reviewer/publication owner retains release control; no replacement job, publisher or duplicate queue.",
+    "dedup": {
+      "files": [
+        {
+          "path": "site/products.json",
+          "ref": "main"
+        },
+        {
+          "path": "site/imports/sitestripe.json",
+          "ref": "main"
+        },
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "open_prs_checked": 92,
+      "pr_read_errors": 0,
+      "desk_prior_count": 140
+    },
+    "scoring": "User's 50-item weights retained. Content-gap metrics unknown; leave null and express missing 15% as an interval, not an invented completed total.",
+    "evidence_limits": "Third-party dated rank is imperfect demand evidence, not unit sales or verified current Amazon rank. Manufacturer specifications and secondary ASIN crosswalk are separate. Exact-ASIN physical testing, current seller and offer unknown. No prices, copied reviews/ratings, competitor prose or images retained.",
+    "scope": "One supported candidate from up to five. Existing timing/account/budget retained. No paid credits, purchase, Amazon scraping, automatic Special Link clicks, merge, deployment, public publishing or approved SiteStripe-ledger edits."
+  },
+  "candidates": [
+    {
+      "name": "Nostalgia 10-Ounce Electric Fondue Party Set, Black",
+      "asin": "B0CJKTBMZM",
+      "model": {
+        "value": "NFPS4BK6A",
+        "upc": "810061709084",
+        "status": "Manufacturer model/UPC confirmed; secondary retailer maps matching identifiers to ASIN. Direct Amazon crosswalk unverified."
+      },
+      "variant": {
+        "configuration": "Black 10-ounce electric fondue pot, three-section tray and four dipping forks",
+        "status": "Manufacturer supports named model and contents; exact current Amazon package unverified. Not the three-quart/eight-fork set or stainless-steel variant."
+      },
+      "category": "Electric fondue sets",
+      "keyword": "Nostalgia 10 ounce black electric fondue party set",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "updated": "2026-12-13",
+          "accessed": "2026-12-13",
+          "access_method": "Public dated snapshot opened; ASIN found",
+          "evidence": "December 13 US Cookware snapshot records B0CJKTBMZM at #68 versus #69 in the preceding daily snapshot, with seven consecutive observed days. Third-party rank only, not direct Amazon verification or unit sales."
+        },
+        {
+          "publisher": "Nostalgia Products",
+          "url": "https://nostalgiaproducts.com/products/10-ounce-electric-fondue-party-set",
+          "updated": null,
+          "accessed": "2026-12-13",
+          "access_method": "Manufacturer page opened",
+          "evidence": "Identifies model NFPS4BK6A, UPC 810061709084; nominal 10-ounce capacity, three-section tray and four forks. Published dimensions 10.75 × 10.75 × 2.96 inches and weight 1.4 pounds. Describes melt/keep-warm control and hand cleaning. Page update date unknown."
+        },
+        {
+          "publisher": "Desertcart UAE",
+          "url": "https://www.desertcart.ae/products/919098826-nostalgia-10-oz-electric-fondue-party-set-for-melted-chocolate",
+          "updated": null,
+          "accessed": "2026-12-13",
+          "access_method": "Public regional retailer page opened; identity fields found",
+          "evidence": "ASIN B0CJKTBMZM maps to manufacturer part NFPS4BK6A and UPC 810061709084, black, nominal 10-ounce set. Identity corroboration only. Regional rank, offer, seller, review data and availability not adopted."
+        }
+      ],
+      "purpose": "A small electric fondue station with surrounding snack tray for dipping desserts and other maker-supported recipes.",
+      "audience_fit": "Households wanting an occasional small dessert activity with a compact dedicated appliance. Less suited to buyers seeking a full dinner fondue setup or large-batch serving; audience fit is editorial judgment, not measured conversion.",
+      "buying_objections": [
+        "Ten-ounce nominal capacity may require replenishment; usable serving quantity and number of servings unknown.",
+        "Measure outlet access, cord route and full tray footprint; cord length and voltage not verified.",
+        "Manufacturer describes hand cleaning; do not assume dishwasher-safe parts.",
+        "Actual heating time, temperature control precision and long-term durability are untested for this exact ASIN.",
+        "Confirm the black NFPS4BK6A package rather than larger or stainless variants."
+      ],
+      "score": {
+        "scale": "0–5 comparative editorial heuristic, not a forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 3.7,
+          "audience_fit": 3.9,
+          "purchase_intent": 4,
+          "content_gap": null,
+          "affiliate_editorial_suitability": 3.7
+        },
+        "weighted_total": null,
+        "weighted_known_contribution": 3.255,
+        "weighted_range": [
+          3.255,
+          4.005
+        ],
+        "evidence_coverage_weight": 0.85,
+        "rationale": "Multi-day rank and consistent model/UPC support intake. Precise small-dessert intent is clear, but exact testing and current offer are unknown. Content-gap/query metrics unknown; preserve missing 15% as an interval."
+      },
+      "confidence": "Medium",
+      "demand_confidence": "Medium",
+      "listing_confidence": "Low",
+      "actual_units_sold": null,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "exact_asin_independent_testing": null,
+      "dedup_note": "Exact ASIN and model absent from four required file snapshots, all 92 open PRs and 140 prior Desk ASINs. Existing Cuisinart fondue candidate and Nostalgia s'mores products have different purposes/configurations; this is not a color-only expansion.",
+      "micrositeUrl": "https://gadget.kitchenfindsfavorites.com/",
+      "microsite_note": "Existing Gadget microsite returned by Desk; broad small-kitchen-appliance context, not a verified product landing page.",
+      "pinterest": {
+        "title": "Nostalgia 10-Ounce Fondue Set: Plan a Small Dessert Night",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Planning a small dessert night? Our upcoming Nostalgia fondue guide will cover the 10-ounce set, four-fork package, table footprint and cleanup questions before you choose a dedicated appliance.",
+        "destination": "https://kitchenfindsfavorites.com/picks/nostalgia-10-ounce-black-fondue-party-set/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Kitchen Dessert & Entertaining Tools | Kitchen Finds & Favorites",
+        "image_brief": "Original or licensed 1000×1500 tabletop still life of plain fruit, pretzels, a dessert-night planning card and a paper footprint circle. Label 'Serving inspiration; appliance not shown.' No replicated branded appliance or competitor/Amazon images; rights pending.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute dessert-night planning video: is a 10-ounce fondue set enough for your evening? Map the tray footprint, explain nominal capacity versus actual portions, and plan a measured chocolate-melting trial only after exact-sample verification. No promised heating time, servings or unattended-use claim.",
+      "publication_holds": [
+        "needs_amazon_verification: current exact US ASIN/model, black ten-ounce package, seller and availability",
+        "Current manual, voltage, cord length and cleaning limits unverified",
+        "Exact-ASIN physical testing unknown; larger-model review results excluded",
+        "Matching destination pending; original/licensed assets not cleared",
+        "Pinterest paused; existing reviewer/publication owner retains release control"
+      ]
+    }
+  ],
+  "strongest_product_video": {
+    "asin": "B0CJKTBMZM",
+    "duration_seconds": 180,
+    "title": "Is a 10-ounce fondue set enough for your dessert night?",
+    "status": "Production angle only; no video rendered or KFF physical test",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "action": "Presenter lays out a small dessert-night plan with original fruit/pretzel props; introduce disclosure and the capacity question."
+      },
+      {
+        "seconds": "20–55",
+        "action": "Plan a verified-package close-up identifying black NFPS4BK6A, tray and four forks. No copied retailer photos or assumed accessories."
+      },
+      {
+        "seconds": "55–90",
+        "action": "Use a labelled paper footprint based on manufacturer dimensions to check table room and a safe cord route. Actual cord length and manual guidance must be verified before setup."
+      },
+      {
+        "seconds": "90–120",
+        "action": "Plan a measured chocolate trial following current instructions; record actual fill quantity, elapsed time and results when filmed. Do not promise heating time or servings."
+      },
+      {
+        "seconds": "120–150",
+        "action": "Storyboard serving and cleanup from the exact manual. Do not show raw-meat or oil cooking, unattended operation or assumed dishwasher compatibility."
+      },
+      {
+        "seconds": "150–177",
+        "action": "Recap small-batch fit, replenishment questions and dedicated-appliance storage. CTA only after matching KFF page exists and clears review."
+      },
+      {
+        "seconds": "177–180",
+        "action": "Approved three-second end card with KFF website, verified social profiles and like/share CTA; disclosure remains clear."
+      }
+    ],
+    "assets": "Original presenter footage, original/licensed props and verified exact-product footage only. No competitor/Amazon images or simulated heating results."
+  },
+  "execution_ledger": [
+    {
+      "date": "2026-12-13",
+      "tools": "Sites get_site; exec_command/write_stdin secure HTTPS GET/POST/GET",
+      "source": "Named private KFF project /api/research only; same HTTPS origin with required authorization/Origin headers, redirects refused",
+      "outcome": "POST HTTP 200 added one ASIN with zero duplicates. GET confirms ASIN and three additional existing draft entries.",
+      "receipt": {
+        "post": {
+          "status": 200,
+          "data": {
+            "added": [
+              "B0CJKTBMZM"
+            ],
+            "duplicates": []
+          }
+        },
+        "prior_before": 140,
+        "prior_after": 141,
+        "queue_before": 417,
+        "queue_after": 420,
+        "products_before": 10,
+        "products_after": 10
+      },
+      "next_action": "Existing reviewer confirms listing/package, manual, destination and rights; existing publication owner releases cleared work only."
+    },
+    {
+      "date": "2026-12-13",
+      "tools": "GitHub search_prs/fetch_pr/fetch_file; Space read_page; Library read; local router dry-run; public web search/open/find",
+      "source": "Four required files, 92 open PRs, owner Page, 93-skill registry, router and linked public sources",
+      "outcome": "All 92 PR reads succeeded. Current rank and primary model/UPC match a secondary ASIN record. Larger-model independent test excluded. A retailer's ten-ounce versus 2.5-cup wording conflicts; do not adopt the cup conversion or wattage. No free authorized Creators API connection used or assumed.",
+      "next_action": "Exact current US Amazon model/variant/offer remains needs_amazon_verification; current manual and exact testing unknown."
+    },
+    {
+      "date": "2026-12-13",
+      "tools": "GitHub create_branch/create_file/fetch_file/create_pull_request",
+      "source": "One morning research branch and JSON evidence file",
+      "outcome": "Draft-only handoff with exact file readback; native commit/PR receipts returned separately.",
+      "next_action": "Review only; no merge or public release."
+    }
+  ],
+  "excluded_testing": [
+    {
+      "publisher": "Serious Eats",
+      "url": "https://www.seriouseats.com/best-fondue-pots-8422973",
+      "updated": "2025-11-24",
+      "accessed": "2026-12-13",
+      "reason": "Independent test covers a three-quart/eight-fork Nostalgia unit, not this ten-ounce/four-fork set. No performance results or care instructions transferred."
+    }
+  ],
+  "excluded_duplicates": [
+    {
+      "asin": "B00008CM69",
+      "reason": "Cuisinart 1.5-quart saucepan already present in dedup corpus."
+    }
+  ]
+}
