@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "batch": "2026-12-13-afternoon",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "methodology": {
+    "owner_model": "https://chatgpt.com/space/page_7a96f7e5f0a88191b7d8f69e1fd5284b",
+    "registry": "libfile_346ce72fdcfc819183636963882e740d",
+    "router": "libfile_63568014362881918bf0cd46a354847b",
+    "routing": "Adapted Keyword Product Scout and Network Product Picks within existing KFF research job. Router dry-run hold_paused_channel. Existing reviewer/publication owner retains release control; no duplicate job, publisher or queue.",
+    "dedup": {
+      "files": [
+        {
+          "path": "site/products.json",
+          "ref": "main"
+        },
+        {
+          "path": "site/imports/sitestripe.json",
+          "ref": "main"
+        },
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "codex/competitor-product-candidates-2026-11-08"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08"
+        }
+      ],
+      "open_prs_checked": 93,
+      "pr_read_errors": 0,
+      "desk_prior_count": 141
+    },
+    "scoring": "User's 50-item weights retained. Content-gap/query data unknown; leave null and express missing 15% as an interval, not an invented completed score.",
+    "evidence_limits": "Rank observations are imperfect demand evidence, not unit sales/current verified Amazon rank. Manufacturer specifications, model-matched testing and secondary ASIN crosswalk remain distinct. Exact current production revision, seller and offer unknown. No prices, copied ratings/reviews, competitor text or images retained.",
+    "scope": "One supported candidate from up to five. Existing cadence/account/budget retained. No paid credits, purchase, Amazon scraping, automated Special Link clicks, publication, merge, deployment or approved SiteStripe-ledger edits."
+  },
+  "candidates": [
+    {
+      "name": "All-Clad D3 Stainless 3-Ply Bonded Fry Pan with Lid, 12 inch",
+      "asin": "B00FUF5K8W",
+      "model": {
+        "value": "41126",
+        "upc": "011644901318",
+        "status": "Manufacturer model/UPC confirmed; secondary supplier record links matching UPC to ASIN. Current Amazon listing/revision unverified."
+      },
+      "variant": {
+        "configuration": "Silver stainless 12-inch fry pan with lid; two pieces including lid",
+        "status": "Manufacturer supports configuration; current Amazon package unverified. Excludes D3 nonstick, D3 Everyday, open pan and HA1 sets."
+      },
+      "category": "Stainless steel frying pans",
+      "keyword": "All Clad D3 12 inch stainless fry pan with lid 41126",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "ParseShelf",
+          "url": "https://parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "updated": "2026-12-13",
+          "accessed": "2026-12-13",
+          "access_method": "Public dated snapshot opened",
+          "evidence": "December 13 US Cookware snapshot records B00FUF5K8W at #56 versus #57 in preceding daily snapshot; seven consecutive observed days. Third-party rank only, not direct Amazon verification or unit sales."
+        },
+        {
+          "publisher": "All-Clad",
+          "url": "https://www.all-clad.com/d3-stainless-3ply-bonded-cookware-fry-pan-with-lid-12-inch.html",
+          "updated": null,
+          "accessed": "2026-12-13",
+          "access_method": "Official US manufacturer page opened",
+          "evidence": "Model 41126, UPC 011644901318, silver stainless, nominal 12-inch pan plus lid. Published overall dimensions 20.8 × 12.5 × 3.7 inches. Current page specifies hand washing and induction compatibility. Page update date unknown; no manufacturing revision or independent performance inferred."
+        },
+        {
+          "publisher": "America's Test Kitchen",
+          "url": "https://www.americastestkitchen.com/equipment-reviews/1944",
+          "published": "2026-09-30",
+          "updated": null,
+          "accessed": "2026-12-13",
+          "access_method": "Public editorial testing page opened",
+          "evidence": "September 30 testing article selects the D3 pan with lid and explicitly identifies model 41126. Exact tested ASIN, production revision and original physical-test date unconfirmed; treat as model-level editorial evidence, not a KFF test."
+        },
+        {
+          "publisher": "device.report",
+          "url": "https://device.report/all-clad/11644901318",
+          "updated": null,
+          "accessed": "2026-12-13",
+          "access_method": "Public secondary supplier-specification page opened",
+          "evidence": "Exposes B00FUF5K8W with UPC 011644901318 and uncoated D3 pan-with-lid identity. Supplier metadata is not a certification of Amazon availability or variant. Reject nonsensical capacity field and do not transfer retailer rating/rank, seller or offer data."
+        }
+      ],
+      "purpose": "A covered stainless skillet for everyday stovetop cooking and recipes suited to a metal cooking surface.",
+      "audience_fit": "Home cooks who want to add one uncoated skillet instead of another full cookware set, and can accommodate a long handle and separate lid. Fit is original editorial judgment, not measured conversion.",
+      "buying_objections": [
+        "Confirm the published overall dimensions fit storage and cooking space; 12 inches is a nominal pan size.",
+        "A stainless cooking surface needs a different routine from coated cookware; do not assume effortless food release.",
+        "Current manufacturer page specifies hand washing.",
+        "Check pan-only handling weight separately from packaged/lidded weight; exact comparable measurement unknown.",
+        "Confirm model 41126 and lid in the current US listing; similarly named nonstick and Everyday versions are excluded."
+      ],
+      "score": {
+        "scale": "0–5 comparative editorial heuristic, not a forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 4.1,
+          "audience_fit": 4,
+          "purchase_intent": 4.2,
+          "content_gap": null,
+          "affiliate_editorial_suitability": 4.1
+        },
+        "weighted_total": null,
+        "weighted_known_contribution": 3.48,
+        "weighted_range": [
+          3.48,
+          4.23
+        ],
+        "evidence_coverage_weight": 0.85,
+        "rationale": "Multi-day rank, precise model intent and dated model-matched testing support selection. Exact current Amazon revision remains unknown. Content-gap/query metrics missing; retain 15% as an interval rather than invent a total."
+      },
+      "confidence": "Medium",
+      "demand_confidence": "Medium",
+      "listing_confidence": "Low",
+      "actual_units_sold": null,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "exact_asin_independent_testing": null,
+      "dedup_note": "Exact ASIN, model 41126 and D3 candidate absent from four required file snapshots and 93 open PRs; ASIN absent from 141 prior Desk records. Existing All-Clad HA1 nonstick 8/10-inch set is a different construction/purpose, not a duplicate of this uncoated covered skillet.",
+      "micrositeUrl": "https://cookware-sets-busy-families.kitchenfindsfavorites.com/",
+      "microsite_note": "Existing cookware-topic microsite matched for a single-pan-versus-set editorial comparison; candidate is not a cookware set.",
+      "pinterest": {
+        "title": "All-Clad D3 12-Inch Pan With Lid: A Single-Pan Kitchen Upgrade?",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Comparing one covered skillet with a new cookware set? Our planned All-Clad D3 guide will cover model 41126, cabinet fit, stainless cooking expectations and hand-washing requirements.",
+        "destination": "https://kitchenfindsfavorites.com/picks/all-clad-d3-12-inch-fry-pan-with-lid/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Kitchen Cookware Comparisons | Kitchen Finds & Favorites",
+        "image_brief": "Original or licensed 1000×1500 overhead kitchen-planning photo with a paper pan footprint, ruler and two meal cards. Label 'Fit-planning illustration; pan not shown.' No copied branded shape or Amazon/competitor images. Rights clearance pending.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute video: would one covered stainless skillet fill the gap in your cookware? Map two weeknight recipes, storage and cleanup needs, then plan a controlled exact-model cooking demonstration after listing/sample verification. No KFF test or guaranteed browning/release claim.",
+      "publication_holds": [
+        "needs_amazon_verification: current exact US ASIN/model, uncoated D3 with lid, revision, seller and offer",
+        "Independent testing matches model number, not confirmed exact-ASIN/current revision",
+        "Pan-only weight and current care/manual details need confirmation",
+        "Matching destination pending; original/licensed assets not cleared",
+        "Pinterest paused; existing reviewer/publication owner retains release control"
+      ]
+    }
+  ],
+  "strongest_product_video": {
+    "asin": "B00FUF5K8W",
+    "duration_seconds": 180,
+    "title": "One covered stainless skillet or another cookware set?",
+    "status": "Production angle only; no video rendered or KFF physical test",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "action": "Presenter lays out two original weeknight recipe cards and asks which cookware task is missing at home. Display disclosure."
+      },
+      {
+        "seconds": "20–55",
+        "action": "Identify planned exact 41126 pan-plus-lid package after verification. Keep nonstick, Everyday and HA1 alternatives visually separate."
+      },
+      {
+        "seconds": "55–90",
+        "action": "Use approximate paper footprint based on manufacturer overall dimensions to check storage and handle clearance. Do not call it a measured sample."
+      },
+      {
+        "seconds": "90–120",
+        "action": "Plan an exact-model controlled cooking demonstration; log actual ingredients, heat setting and observations when filmed. No guaranteed browning, release or time result."
+      },
+      {
+        "seconds": "120–150",
+        "action": "Storyboard hand washing and cooled-pan cleaning according to current instructions. Pan-only handling weight remains a check for filming."
+      },
+      {
+        "seconds": "150–177",
+        "action": "Recap who may want one skillet and who needs a different format. No unqualified universal winner or forecast savings. CTA only once matching guide exists and clears review."
+      },
+      {
+        "seconds": "177–180",
+        "action": "Approved three-second end card with KFF site, verified social profiles and like/share CTA; disclosure remains conspicuous."
+      }
+    ],
+    "assets": "Original presenter footage, original/licensed planning props and exact-product footage after identity/rights verification only. No competitor/Amazon images or simulated performance."
+  },
+  "execution_ledger": [
+    {
+      "date": "2026-12-13",
+      "tools": "Sites get_site; exec_command/write_stdin HTTPS GET/POST/GET",
+      "source": "Named private KFF project /api/research only; same HTTPS origin with required authorization/Origin headers and redirects refused",
+      "outcome": "POST HTTP 200 added one ASIN, zero duplicates. GET confirms ASIN and three additional existing draft entries.",
+      "receipt": {
+        "post": {
+          "status": 200,
+          "data": {
+            "added": [
+              "B00FUF5K8W"
+            ],
+            "duplicates": []
+          }
+        },
+        "prior_before": 141,
+        "prior_after": 142,
+        "queue_before": 420,
+        "queue_after": 423,
+        "products_before": 10,
+        "products_after": 10
+      },
+      "next_action": "Existing reviewer resolves current listing/revision, destination and rights; publication owner receives cleared work only."
+    },
+    {
+      "date": "2026-12-13",
+      "tools": "GitHub search_prs/fetch_pr/fetch_file; Space read_page; Library read; local router script; public web search/open/find",
+      "source": "Four required files, 93 open PRs, owner Page, 93-skill registry, existing router and cited public sources",
+      "outcome": "All 93 PR reads succeeded. D3 exact ASIN/model absent; existing HA1 set differentiated. Public manufacturer/UPC, September 30 model-level test and secondary supplier ASIN record opened. Exact ASIN/revision not directly confirmed. No free authorized Creators API connection used or assumed.",
+      "next_action": "Authorized current US listing verification remains required; no seller/offer or KFF testing claim."
+    },
+    {
+      "date": "2026-12-13",
+      "tools": "GitHub create_branch/create_file/fetch_file/create_pull_request",
+      "source": "Single afternoon research branch and evidence JSON",
+      "outcome": "Draft-only handoff with exact file readback; native commit/PR receipts returned separately.",
+      "next_action": "Review only; no merge or public release."
+    }
+  ]
+}
