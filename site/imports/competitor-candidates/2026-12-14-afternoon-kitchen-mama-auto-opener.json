@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "batch": "2026-12-14-afternoon",
+  "marketplace": "US",
+  "candidate_count": 1,
+  "methodology": {
+    "owner_model": "https://chatgpt.com/space/page_7a96f7e5f0a88191b7d8f69e1fd5284b",
+    "registry": "libfile_346ce72fdcfc819183636963882e740d",
+    "router": "libfile_63568014362881918bf0cd46a354847b",
+    "routing": "Adapted Keyword Product Scout and Network Product Picks within existing KFF research work. No duplicate job or publisher. Existing reviewer/publication owner retains release control.",
+    "dedup": {
+      "files": [
+        {
+          "path": "site/products.json",
+          "ref": "main",
+          "result": "ASIN absent"
+        },
+        {
+          "path": "site/imports/sitestripe.json",
+          "ref": "main",
+          "result": "ASIN absent"
+        },
+        {
+          "path": "site/imports/competitor-candidates.json",
+          "ref": "main",
+          "result": "Path absent from current main imports directory; check incomplete"
+        },
+        {
+          "path": "site/imports/pinterest-research-batch-50.json",
+          "ref": "codex/pinterest-product-research-50-2026-11-08",
+          "result": "ASIN absent from all 50 records"
+        }
+      ],
+      "open_prs_checked": 100,
+      "pr_read_errors": 0,
+      "exact_asin_search": "No open PR title/body search result for B07FVQLBL3"
+    },
+    "scoring": "Demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%. Content gap unknown; show known contribution and possible range rather than inventing a total.",
+    "evidence_limits": "Third-party category ranks and rank history are imperfect demand evidence, not unit sales or verified Amazon rank. Manufacturer SKU/model/UPC corroboration is separate from Amazon page/offer verification. No estimated sales, competitor ratings/reviews, or copied competitor text/assets.",
+    "scope": "One supported candidate from up to five. No purchase, scraping, paid credits, automated Special Link clicks, publishing, or approved SiteStripe-ledger change."
+  },
+  "candidates": [
+    {
+      "name": "Kitchen Mama Auto Electric Can Opener, Red",
+      "asin": "B07FVQLBL3",
+      "model": {
+        "value": "CO1100-R",
+        "upc": "704831585513",
+        "status": "Official manufacturer SKU and color confirmed; Amazon ASIN crosswalk appears in public link and independent product record; current Amazon page not directly verified."
+      },
+      "variant": {
+        "configuration": "Standard-size, red, single battery-operated electric can opener; CO1100-R",
+        "status": "Manufacturer SKU CO1100-R and red color confirmed. Current Amazon variation and offer unverified."
+      },
+      "category": "Electric can openers",
+      "keyword": "Kitchen Mama CO1100-R automatic electric can opener review",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "publisher": "SanePrice",
+          "url": "https://saneprice.com/product/3871437/kitchen-mama-auto-electric-can-opener-battery-operated-sky-blue-automatic-hands-",
+          "updated": "2026-12-14",
+          "accessed": "2026-12-14",
+          "evidence": "Dated public product snapshot reports #2 in Amazon Electric Can Openers on December 14, 2026. This is a third-party category-rank observation, not units sold or an Amazon page verification. Snapshot product color is Sky Blue; do not transfer color/variation to the red CO1100-R."
+        },
+        {
+          "publisher": "Top 50 Kitchen",
+          "url": "https://top50kitchen.com/item/kitchen-mama-auto-electric-can-opener/",
+          "updated": "2026-12-05",
+          "accessed": "2026-12-14",
+          "evidence": "December 5 snapshot records the product at #44 overall and #28 in Amazon Kitchen Utensils & Gadgets; its prior November 29 observation was #27 in the category. Rank movement is mixed and must not be described as sustained growth or sales."
+        },
+        {
+          "publisher": "Kitchen Mama (manufacturer)",
+          "url": "https://shopkitchenmama.com/products/kitchen-mama-auto-safety-electric-can-opener-handheld",
+          "updated": null,
+          "accessed": "2026-12-14",
+          "evidence": "Official product page identifies SKU CO1100-R, Red/Teal/White/Sky Blue options, tilted side-cut blade, stainless steel blade, and four AA alkaline batteries. Page does not expose an update date. Does not verify current Amazon ASIN, seller, or offer."
+        },
+        {
+          "publisher": "America's Test Kitchen",
+          "url": "https://www.americastestkitchen.com/equipment-reviews/2323-testing-electric-can-openers",
+          "updated": null,
+          "accessed": "2026-12-14",
+          "evidence": "Editorial test identifies model CO1100-R and evaluates ease, performance and durability. It found smooth edges and straightforward operation, while noting the cutting wheel bent slightly after more than a dozen cans. Original publication was approximately 2020; exact current Amazon ASIN and production revision match remain unconfirmed."
+        },
+        {
+          "publisher": "TechGearLab",
+          "url": "https://www.techgearlab.com/topics/kitchen/best-can-opener",
+          "updated": null,
+          "accessed": "2026-12-14",
+          "evidence": "Independent comparative testing names Kitchen Mama Electric as a hand-saver and discusses smoothness, battery power, compact footprint and durability concerns. Page is several years old; do not treat as current market-demand evidence."
+        },
+        {
+          "publisher": "Kitchen Mama Support",
+          "url": "https://support.shopkitchenmama.com/knowledge-base/article/auto-electric-can-opener",
+          "updated": null,
+          "accessed": "2026-12-14",
+          "evidence": "Official support knowledge-base entry for the CO1100 Auto Electric Can Opener. Manual availability is linked from the product support entry; current page does not expose a publication date."
+        }
+      ],
+      "purpose": "A battery-powered automatic can opener that travels around the can and cuts along the side of the lid rather than requiring repeated manual turning.",
+      "audience_fit": "Home cooks who open cans frequently and prefer a powered alternative; potentially useful for people who find manual turning difficult. Do not imply a medical benefit or universal accessibility fit.",
+      "buying_objections": [
+        "Requires four AA alkaline batteries, which are not included.",
+        "Battery-operated cutting is slower than some corded electric alternatives.",
+        "Users must seat the cutting mechanism correctly and may need to reposition it if the can is dented or the cut does not complete.",
+        "The unit should not be submerged or rinsed under running water; cleaning is a wipe-down task.",
+        "Current Amazon red variation, seller, package and offer remain unverified."
+      ],
+      "score": {
+        "scale": "0–5 comparative editorial heuristic, not a sales forecast",
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 4.2,
+          "audience_fit": 4.3,
+          "purchase_intent": 4.4,
+          "content_gap": null,
+          "affiliate_editorial_suitability": 3.8
+        },
+        "weighted_total": null,
+        "weighted_known_contribution": 3.55,
+        "weighted_range": [
+          3.55,
+          4.3
+        ],
+        "evidence_coverage_weight": 0.85,
+        "rationale": "Current dated third-party category-rank observation, manufacturer SKU match, and model-specific independent testing support a useful shortlist. The exact listing/offer remains unverified. Search-result content-gap review was not completed, so the 15% content-gap weight remains unknown."
+      },
+      "confidence": "Medium",
+      "demand_confidence": "Medium",
+      "listing_confidence": "Low",
+      "actual_units_sold": null,
+      "estimated_unit_sales": null,
+      "rating_review_counts": null,
+      "current_seller": null,
+      "current_offer_verified": false,
+      "exact_asin_independent_testing": null,
+      "dedup_note": "B07FVQLBL3 absent from site/products.json, site/imports/sitestripe.json and all 50 ASINs in the open batch-50 PR branch. No open PR search result contains the exact ASIN. site/imports/competitor-candidates.json was not present in the current main imports directory, so that check is incomplete.",
+      "micrositeUrl": null,
+      "pinterest": {
+        "title": "Kitchen Mama Electric Can Opener Review: What to Check Before Buying",
+        "description": "#ad As an Amazon Associate I earn from qualifying purchases. Compare the Kitchen Mama CO1100-R automatic can opener's battery setup, side-cut mechanism, handling and cleanup before choosing a hands-free alternative to a manual opener.",
+        "destination": "https://kitchenfindsfavorites.com/picks/kitchen-mama-co1100-r-electric-can-opener/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Small Kitchen Gadgets We Love",
+        "image_brief": "Original 1000×1500 portrait photograph of the red CO1100-R beside a sealed can and a clearly visible four-AA battery checklist. Use KFF-owned photography of the exact verified product or a licensed image with documented rights; do not use competitor or Amazon images. Rights clearance pending.",
+        "status": "draft_only_channel_paused"
+      },
+      "angle": "Three-minute video: Is a one-touch can opener easier than a manual one? 0:00–0:20 show the problem and identify the exact CO1100-R; 0:20–0:50 explain the side-cut mechanism and four-AA requirement; 0:50–1:35 demonstrate a real can after exact sample verification; 1:35–2:10 inspect lid separation and edge handling without touching sharp metal; 2:10–2:40 show correct wipe-clean care and battery replacement; 2:40–3:00 give a balanced verdict covering slower operation, batteries and who may prefer a manual or corded model. No claim of KFF testing until filmed.",
+      "publication_holds": [
+        "needs_amazon_verification: current US Amazon page, red CO1100-R variation, ASIN mapping, seller and offer",
+        "No current Amazon listing or Creators API verification available",
+        "Exact-ASIN independent testing match unknown; editorial test matches CO1100-R model only",
+        "Destination pending until matching KFF page exists",
+        "Image rights pending; Pinterest publisher remains paused",
+        "Existing reviewer/publication owner retains release control"
+      ]
+    }
+  ],
+  "strongest_product_video": {
+    "asin": "B07FVQLBL3",
+    "duration_seconds": 180,
+    "title": "Is a One-Touch Can Opener Easier Than a Manual One?",
+    "status": "Production angle only; no video rendered and no KFF physical test",
+    "segments": [
+      {
+        "seconds": "0–20",
+        "action": "Open with the manual-turning problem; disclose affiliate relationship."
+      },
+      {
+        "seconds": "20–50",
+        "action": "Identify exact CO1100-R red unit after listing/sample verification; show four-AA battery requirement."
+      },
+      {
+        "seconds": "50–95",
+        "action": "Demonstrate one real can on camera; record setup, time and whether it completes without repositioning."
+      },
+      {
+        "seconds": "95–130",
+        "action": "Show lid separation and explain safe handling without touching cutting edges."
+      },
+      {
+        "seconds": "130–155",
+        "action": "Demonstrate manufacturer-consistent wipe cleaning and battery access."
+      },
+      {
+        "seconds": "155–180",
+        "action": "Balanced verdict: convenience versus battery replacement, slower operation and manual/corded alternatives."
+      }
+    ],
+    "assets": "Original presenter footage and KFF-owned exact-product demonstration after listing and sample verification. No competitor/Amazon images or simulated performance."
+  },
+  "execution_ledger": [
+    {
+      "date": "2026-12-14",
+      "tools": "GitHub fetch_file, GitHub search_prs, GitHub get_users_recent_prs_in_repo, GitHub list_pr_changed_filenames, GitHub get_pr_info, GitHub fetch_file (PR head), public web search/open/click",
+      "source": "KFF main catalog and SiteStripe ledger; open PR #63 batch-50 branch; open product PR search; dated public rank, manufacturer, support and editorial pages",
+      "outcome": "ASIN absent from main catalog, SiteStripe and all 50 batch-50 ASINs. No open PR exact-ASIN match. Competitor-candidates root file missing from main imports directory; dedup incomplete for that source.",
+      "receipt": {
+        "products_sha": "579a4bc4c1ee1c2dee55f1fd10f921cc361d632c",
+        "sitestripe_sha": "46ddfe217f3e0246d42618a2da05412684366049",
+        "batch50_sha": "b715bcabdfe78745b480331c585f8b06164e59d3",
+        "batch50_pr": 63,
+        "open_prs_checked": 100,
+        "exact_asin_pr_search_results": 0
+      },
+      "next_action": "Complete competitor-candidates check and authorized Amazon listing verification; no import or publishing until then."
+    },
+    {
+      "date": "2026-12-14",
+      "tools": "Hostinger operation discovery search",
+      "source": "Connected Hostinger operations catalog",
+      "outcome": "No Sites get_site operation exposed; no current_live_url or fresh siwc_bypass_bearer_token could be retrieved. No authenticated KFF Desk GET or POST attempted.",
+      "next_action": "Authorized Sites connector/get_site access required before Desk write."
+    }
+  ]
+}
