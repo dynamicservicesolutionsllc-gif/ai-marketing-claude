@@ -125,10 +125,10 @@
           "affiliate_editorial_suitability": 3.8
         },
         "weighted_total": null,
-        "weighted_known_contribution": 3.55,
+        "weighted_known_contribution": 3.575,
         "weighted_range": [
-          3.55,
-          4.3
+          3.575,
+          4.325
         ],
         "evidence_coverage_weight": 0.85,
         "rationale": "Current dated third-party category-rank observation, manufacturer SKU match, and model-specific independent testing support a useful shortlist. The exact listing/offer remains unverified. Search-result content-gap review was not completed, so the 15% content-gap weight remains unknown."
