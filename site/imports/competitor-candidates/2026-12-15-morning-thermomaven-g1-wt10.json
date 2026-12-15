@@ -1,0 +1,96 @@
+{
+  "candidate": {
+    "name": "ThermoMaven Wireless Meat Thermometer, Red",
+    "asin": "B0DG5GKJKB",
+    "variant": "ThermoMaven G1, model WT10, red, single-probe kit; supported by manufacturer model declaration/manual and independent G1 test; Amazon variation mapping not verified",
+    "category": "Wireless meat thermometers",
+    "public_sources": [
+      {
+        "url": "https://parseshelf.com/best-sellers/kitchen/289754-kitchen-utensils-and-gadgets/",
+        "updated": "2026-12-15",
+        "evidence": "ParseShelf US Amazon Best Sellers snapshot records #27 in Kitchen Utensils & Gadgets; 7 consecutive observed daily snapshots; 3,926 reviews reported. Rank and review count are not unit sales."
+      },
+      {
+        "url": "https://healthyrecipes101.com/food/tips/best-wireless-thermometers-5-popular-models-tested/",
+        "updated": "2026-06-30",
+        "evidence": "Hands-on comparison tested ThermoMaven G1 and reports stable connection at all tested distances, calibration results, response, battery and usability methods; article identifies G1 as the budget pick."
+      },
+      {
+        "url": "https://www.thermomaven.com/ce-declaration",
+        "updated": "not stated",
+        "evidence": "Manufacturer conformity declaration identifies ThermoMaven G1 as model WT10."
+      },
+      {
+        "url": "https://m.media-amazon.com/images/I/C19%2BXVTyfNL.pdf",
+        "updated": "manual revision 2024-09-04",
+        "evidence": "ThermoMaven G1 user manual identifies product model WT10."
+      },
+      {
+        "url": "https://www.basketprice.com/p/thermomaven-sub-1g-smart-wireless-meat-thermometer-with-b0dg5gkjkb",
+        "updated": "2026-12-02",
+        "evidence": "Secondary public product snapshot associates ASIN B0DG5GKJKB with ThermoMaven G1/WT10 and reports Amazon category rank #3 in Meat Thermometers & Timers; not current offer verification."
+      }
+    ],
+    "access_date": "2026-12-15",
+    "research_evidence": "Independent rank evidence: ParseShelf's 2026-12-15 US category snapshot reports #27 in Kitchen Utensils & Gadgets, observed seven consecutive days, and 3,926 reviews; BasketPrice's 2026-12-02 snapshot reports #3 in Meat Thermometers & Timers. These are rank observations and review counts, not actual units sold or estimated sales. No sales estimate used. HealthyRecipes101 published a hands-on five-model wireless thermometer test on 2026-06-30 and specifically tested ThermoMaven G1. Manufacturer CE declaration and G1 manual identify model WT10. Amazon ASIN-to-variant, seller, current offer and current product page remain needs_amazon_verification.",
+    "audience_fit": "Home cooks, grill owners and backyard smokers who want to monitor internal food temperature while moving away from the cooking area; strongest use case is a long cook where connection stability matters.",
+    "buying_objections": "Wireless setup and app/Wi-Fi compatibility; whether the base and probe remain connected through the user's actual walls and outdoor layout; single-probe capacity; probe dimensions; battery runtime and recharge routine; warranty period; whether a simpler instant-read thermometer is enough.",
+    "score": {
+      "demand": {
+        "weight": 0.25,
+        "score": 4.1
+      },
+      "audience_fit": {
+        "weight": 0.25,
+        "score": 4.5
+      },
+      "purchase_intent": {
+        "weight": 0.2,
+        "score": 4.4
+      },
+      "content_gap": {
+        "weight": 0.15,
+        "score": null
+      },
+      "affiliate_editorial_suitability": {
+        "weight": 0.15,
+        "score": 4.2
+      },
+      "known_weighted_contribution": 3.66,
+      "possible_range": [
+        3.66,
+        4.41
+      ],
+      "coverage": "85%",
+      "confidence": "Medium research confidence; Low Amazon listing confidence"
+    },
+    "verification_status": "needs_amazon_verification"
+  },
+  "pinterest": {
+    "title": "ThermoMaven G1 Wireless Meat Thermometer Review: Range & Accuracy",
+    "description": "Considering the ThermoMaven G1 wireless meat thermometer? See what independent testing says about temperature accuracy, signal stability, setup, probe size and battery use—and what to verify before choosing it for grilling or smoking. #ad As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "https://kitchenfindsfavorites.com/picks/thermomaven-g1-wireless-meat-thermometer/",
+    "destination_status": "pending_until_matching_site_page_exists",
+    "board": "Grilling & BBQ Tools",
+    "image_brief": "Original vertical KFF photograph of a red wireless thermometer base beside a probe inserted into a roast or thick steak, with a phone showing a generic temperature-alert screen. Use KFF-owned footage/photography of the exact verified model or properly licensed assets; do not use competitor images.",
+    "publish_status": "draft_only"
+  },
+  "video_angle": {
+    "title": "Can You Trust a Wireless Meat Thermometer When You Walk Away?",
+    "duration_seconds": 180,
+    "beats": [
+      "0:00-0:20 — Hook: show the problem of repeatedly opening the grill or oven to check food.",
+      "0:20-0:45 — Identify the G1/WT10, base, probe and app workflow after exact sample verification.",
+      "0:45-1:20 — Reproduce the independent review's calibration approach with ice water and boiling water; show KFF's own readings only after actually testing.",
+      "1:20-1:55 — Test connection through a wall and at practical indoor/outdoor distances; do not repeat published range claims as KFF results.",
+      "1:55-2:25 — Demonstrate alerts, probe placement, cleanup and charging/battery routine.",
+      "2:25-3:00 — Balanced verdict: best fit for long cooks and remote monitoring, objections for single-probe users, app setup and warranty."
+    ],
+    "status": "production_brief_only_not_filmed"
+  },
+  "workflow": {
+    "github_draft_only": true,
+    "desk_write": "blocked: Sites get_site operation not exposed; no fresh current_live_url or siwc_bypass_bearer_token; GET /api/research and POST /api/research not executed",
+    "no_publication": true
+  }
+}
