@@ -1,0 +1,102 @@
+{
+  "batch": "2026-12-15-afternoon",
+  "candidate": {
+    "asin": "B08JKXDFQ9",
+    "name": "PGYARD Meat Chopper Hamburger Grinder, Kitchen Smasher for Ground Beef | Heat Resistant, 5 Nylon Blade, Burger Grinder Potato Mix Tool, Meat & Poultry Tenderizers, Dishwasher Safe, Black",
+    "variant": "Black, five-blade nylon meat chopper; ASIN-to-variant mapping supported by public catalog sources, not freshly verified on Amazon",
+    "category": "kitchen gadgets / food preparation",
+    "publicAmazonUrl": "https://www.amazon.com/dp/B08JKXDFQ9",
+    "model": "Not established",
+    "upc": "Not established",
+    "accessDate": "2026-12-15",
+    "sources": [
+      {
+        "url": "https://parseshelf.com/best-sellers/kitchen/weekly/",
+        "updated": "2026-12-15",
+        "type": "independent Amazon category-rank snapshot"
+      },
+      {
+        "url": "https://parseshelf.com/best-sellers/brand/pgyard/",
+        "updated": "2026-12-11 (page crawled 2026-12-11; current listing observed)",
+        "type": "brand bestseller and public bought-in-past-month badge snapshot"
+      },
+      {
+        "url": "https://www.pgyard.com/products/premium-meat-chopper-hamburger-grinder-heat-resistant-nylon-ground-beef-smasher",
+        "updated": "accessed 2026-12-15; page publication date not stated",
+        "type": "manufacturer product page"
+      },
+      {
+        "url": "https://img.team/products/B08JKXDFQ9",
+        "updated": "accessed 2026-12-15; contains dated US purchaser feedback through 2026-10-09",
+        "type": "ASIN-linked customer feedback; not controlled editorial testing"
+      },
+      {
+        "url": "https://discompare.com/product/pgyard-premium-heat-resistant-meat-chopper/",
+        "updated": "accessed 2026-12-15; publication date not stated",
+        "type": "independent catalog identity cross-check"
+      }
+    ],
+    "evidence": {
+      "rank": "ParseShelf 2026-12-15 weekly comparison: Kitchen & Dining category rank improved #89 to #41 between 2026-12-08 and 2026-12-15 (+48 positions). Its Kitchen Utensils & Gadgets snapshot shows #13 on 2026-12-15.",
+      "publicSalesBadge": "ParseShelf's PGYARD brand snapshot observed an Amazon public 'Bought in past month' floor badge of 20,000+. This is a platform-displayed threshold, not an exact unit count or independent sales estimate; access to the exact Amazon listing was not performed.",
+      "reviews": "ParseShelf recorded 21,184 reviews and a 4.7 rating on 2026-12-15. These are attributed listing observations, not unit sales.",
+      "specs": "Manufacturer page describes five-blade food-grade heat-resistant nylon, 11-inch length, matte black finish, dishwasher-safe top rack, use for ground beef/turkey/sausage. Manufacturer page says heat safe to 450°F. Catalog cross-check associates ASIN B08JKXDFQ9 with black PGYARD model; no model number or UPC confirmed.",
+      "limitations": "No direct Amazon listing, current seller, offer, variation, or ASIN-to-manufacturer SKU confirmation through an authorized source. needs_amazon_verification."
+    },
+    "purpose": "Break up and mix ground meat directly in cookware during browning; manufacturer also describes use with turkey and sausage.",
+    "audienceFit": "Home cooks who frequently prepare tacos, chili, pasta sauce, sloppy joes, or ground poultry; especially useful for people who find a spoon or spatula awkward for breaking up meat.",
+    "objections": "Will nylon withstand repeated high-heat use? Does the five-blade head reach pan edges? Does it work in nonstick cookware without scratching? Is the handle comfortable? Does the head trap meat during cleanup? How does it compare with a sturdy spatula?",
+    "weightedScore": {
+      "demand": {
+        "weight": 0.25,
+        "score": 4.5,
+        "reason": "Strong current category position, +48 rank movement over seven days, and a third-party observation of Amazon's 20,000+ past-month badge."
+      },
+      "audienceFit": {
+        "weight": 0.25,
+        "score": 4.5,
+        "reason": "Clear frequent-use problem with broad weeknight cooking relevance."
+      },
+      "purchaseIntent": {
+        "weight": 0.2,
+        "score": 4.4,
+        "reason": "Specific ground-meat chopper / hamburger grinder query indicates product-level shopping intent."
+      },
+      "contentGap": {
+        "weight": 0.15,
+        "score": null,
+        "reason": "Google top-ten organic review and content-gap audit not completed; unknown, not zero."
+      },
+      "affiliateEditorialSuitability": {
+        "weight": 0.15,
+        "score": 3.8,
+        "reason": "Simple, demonstrable, kitchen-relevant item; relatively low price point and durability/heat-use caveats require balanced content."
+      },
+      "knownContribution": 3.72,
+      "possibleRange": "3.72–4.47 / 5",
+      "factorCoverage": "85%",
+      "confidence": "Medium"
+    },
+    "pinterest": {
+      "title": "PGYARD Meat Chopper Review: Does It Break Up Ground Beef Better?",
+      "description": "Make taco meat, chili and weeknight ground-beef recipes easier to prep. See what to check on the PGYARD five-blade nylon meat chopper, including pan reach, heat limits, grip and cleanup. #ad As an Amazon Associate I earn from qualifying purchases.",
+      "destination": "https://kitchenfindsfavorites.com/picks/pgyard-five-blade-meat-chopper/",
+      "destinationStatus": "pending_matching_site_page",
+      "board": "Small Kitchen Gadgets We Love",
+      "imageBrief": "Original vertical KFF kitchen photograph of the exact black five-blade nylon chopper breaking up browned ground beef in a neutral nonstick skillet. Show the utensil head and finished crumbles clearly. Photograph an actual verified sample or use licensed imagery; no competitor images."
+    },
+    "video": {
+      "title": "Does a Five-Blade Meat Chopper Actually Make Ground Beef Easier?",
+      "durationSeconds": 180,
+      "beats": [
+        "0:00–0:20 — Hook: compare a pan of large ground-beef clumps with evenly crumbled meat.",
+        "0:20–0:45 — Identify the exact PGYARD black five-blade tool and manufacturer-stated material/heat limit.",
+        "0:45–1:20 — Demonstrate breaking up ground beef in a skillet; use original footage of an actual sample.",
+        "1:20–1:50 — Test reach at pan edges and corners; compare with a standard spatula.",
+        "1:50–2:20 — Show handle grip, cleanup and any food caught between blades.",
+        "2:20–3:00 — Balanced verdict: frequent ground-meat cooks versus occasional cooks; disclose limitations and no untested claims."
+      ]
+    },
+    "status": "research_only_needs_amazon_verification"
+  }
+}
