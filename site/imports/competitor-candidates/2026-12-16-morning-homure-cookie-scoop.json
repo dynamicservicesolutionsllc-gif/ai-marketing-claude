@@ -1,0 +1,93 @@
+{
+  "research_date": "2026-12-16",
+  "batch": "morning",
+  "candidates": [
+    {
+      "asin": "B08LVXLG76",
+      "name": "HOMURE H Cookie Scoop 2 Tablespoon, Size #40 Cookie Dough Scoop, 2 Tbsp/ 30 ml/ 1 oz Cookie Scoops for Baking, Spring-Loaded, 18/8 Stainless Steel, Comfortable Grip",
+      "variant": "Single 2-tablespoon / #40 / 30 ml scoop; black handle is supported by a secondary catalog listing, not directly confirmed on Amazon.",
+      "category": "Bakeware and cookie tools",
+      "sources": [
+        {
+          "url": "https://parseshelf.com/best-sellers/kitchen/289754-kitchen-utensils-and-gadgets/",
+          "updated": "2026-12-16",
+          "accessed": "2026-12-16",
+          "type": "US Amazon Best Sellers snapshot"
+        },
+        {
+          "url": "https://parseshelf.com/best-sellers/asin/B08LVXLG76/",
+          "updated": "2026-12-14 observation",
+          "accessed": "2026-12-16",
+          "type": "ASIN-specific rank history"
+        },
+        {
+          "url": "https://magasense.com/homure-h-cookie-scoop-tablespoon/",
+          "updated": "2026-11-17",
+          "accessed": "2026-12-16",
+          "type": "single-publisher hands-on editorial test; exact 2-Tbsp product name linked"
+        },
+        {
+          "url": "https://www.neweggbusiness.com/p/9B-2BC-00SK-004R3",
+          "updated": "not stated",
+          "accessed": "2026-12-16",
+          "type": "secondary retail identity/specification cross-check"
+        }
+      ],
+      "evidence": {
+        "demand": "ParseShelf's US Kitchen Utensils & Gadgets snapshot dated 2026-12-16 lists this ASIN at #31 with 4,014 reported reviews. Its ASIN history records #29 on 2026-12-14, #36 on 2026-12-13, #36 on 2026-12-12, #33 on 2026-12-11 and #64 on 2026-12-07; it appeared in 8 of 8 recent product dates. These are observed list positions and source-reported review counts, not unit sales.",
+        "estimatedSales": "Not used; no third-party sales estimate is treated as actual sales.",
+        "productPurpose": "Portions cookie dough and other soft foods into approximately 2-Tbsp portions using a spring-trigger release.",
+        "audienceFit": "Frequent home bakers, holiday-cookie makers, bake-sale and school-event bakers who want repeatable medium cookie portions and a trigger scoop rather than hand-rolling.",
+        "objections": "Stiff or cold dough may require more squeeze force; dough may stick under the sweeper; single size is less flexible than a multi-size set; trigger mechanism durability and cleanup need sample testing.",
+        "variantSupport": "ParseShelf's public ASIN-linked title specifies the single 2-Tbsp / #40 / 30 ml product. Magasense links the same exact product name to an Amazon product page. A secondary retail catalog identifies black and 30 ml. Amazon listing, black variant, seller and current offer are not directly verified; mark needs_amazon_verification.",
+        "contentGap": "Unknown; Google organic top-ten gap audit not completed."
+      },
+      "score": {
+        "weights": {
+          "demand": 0.25,
+          "audience_fit": 0.25,
+          "purchase_intent": 0.2,
+          "content_gap": 0.15,
+          "affiliate_editorial_suitability": 0.15
+        },
+        "factors": {
+          "demand": 4.2,
+          "audience_fit": 4.5,
+          "purchase_intent": 4.3,
+          "content_gap": null,
+          "affiliate_editorial_suitability": 4
+        },
+        "known_weighted_contribution": 3.635,
+        "possible_range": [
+          3.635,
+          4.385
+        ],
+        "coverage": "85%; content gap unknown"
+      },
+      "confidence": "Medium",
+      "amazon_status": "needs_amazon_verification",
+      "pin": {
+        "title": "HOMURE H Cookie Scoop Review: Are 2-Tbsp Cookies More Consistent?",
+        "description": "A two-tablespoon cookie scoop can make batch baking more consistent, but does it release stiff dough cleanly? See the #40 portion size, trigger comfort, dough release, cookie spread and cleanup before choosing a single scoop or a multi-size set. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/homure-2-tbsp-cookie-scoop/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Baking Tools & Cookie Ideas",
+        "image_brief": "Create an original vertical KFF kitchen photograph using a verified sample of the exact black #40 scoop. Show several equal dough portions on parchment, a close-up of the trigger and a finished cookie tray. Use only KFF-owned or licensed imagery; no competitor images."
+      },
+      "video_angle": {
+        "title": "Does a 2-Tablespoon Cookie Scoop Actually Make Better Cookies?",
+        "duration_seconds": 180,
+        "beats": [
+          "0:00–0:20 — Show uneven hand-portioned dough and explain why portion size matters.",
+          "0:20–0:45 — Identify the single #40 / 2-Tbsp scoop; verify the capacity with a kitchen scale.",
+          "0:45–1:25 — Portion room-temperature chocolate-chip dough and a firmer dough; observe release and trigger effort.",
+          "1:25–2:00 — Bake the portions together and compare spread, size and browning without promising identical results.",
+          "2:00–2:30 — Inspect dough residue, disassemble only as instructed, and demonstrate cleanup.",
+          "2:30–3:00 — Verdict: who benefits from one medium scoop, who should choose a multi-size set, and the stiff-dough limitation."
+        ],
+        "production_gate": "Film only after obtaining and identifying the exact sample. Do not claim hands-on testing before then."
+      },
+      "site_section_match": "Existing KFF subcategory: bakeware — “Best Bakeware for Holiday Baking in Small Kitchens”; exact live subcategory URL not verified, so no micrositeUrl supplied."
+    }
+  ]
+}
