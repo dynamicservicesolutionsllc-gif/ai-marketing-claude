@@ -25,6 +25,13 @@
           "evidence": "Maps ASIN B0BWNXZWHJ to KitchenAid KHBV53CU Contour Silver and reports #2 in Amazon Hand Blenders as of December 10. This is a third-party snapshot, not direct Amazon verification."
         },
         {
+          "url": "https://sngl.net/home-home-improvement/kitchenaid-khbv53-corded-hand-blender",
+          "updated": "last observed 2026-12-02; 254 rank observations across 2024-04-04 to 2026-12-02",
+          "accessed": "2026-12-16",
+          "type": "ASIN-specific rank history and variant cross-check",
+          "evidence": "Maps ASIN B0BWNXZWHJ to model KHBV53CU, Contour Silver, and reports Hand Blenders category rank #2 as last observed December 2, 2026. The page records 254 observations; it is third-party data, not Amazon listing verification."
+        },
+        {
           "url": "https://www.rtings.com/blender/reviews/kitchenaid/variable-speed-corded-hand-blender",
           "updated": "test bench 2026-02-20; review page updated 2023-03-20",
           "accessed": "2026-12-16",
@@ -46,7 +53,7 @@
           "evidence": "Confirms KHBV53CU Contour Silver, removable 8-inch blending arm, 4-point stainless-steel blade, variable-speed trigger, 3-cup BPA-free jar and pan guard."
         }
       ],
-      "demand_evidence": "Top 50 Kitchen's December 13, 2026 US list records #11 in Small Appliances and 18,562 reviews. Eye on the Price's December 10, 2026 ASIN-specific page reports #2 in Hand Blenders. These are independent rank snapshots; no actual unit-sales data was found. Review count is a separate accumulated social-proof signal, not sales.",
+      "demand_evidence": "Top 50 Kitchen's December 13, 2026 US list records #11 in Small Appliances and 18,562 reviews. Eye on the Price's December 10, 2026 ASIN-specific page reports #2 in Hand Blenders. These are independent rank snapshots; no actual unit-sales data was found. Review count is a separate accumulated social-proof signal, not sales. Sngl's ASIN-specific history independently maps the same ASIN to KHBV53CU Contour Silver and reports Hand Blenders rank #2 last observed December 2, across 254 observations.",
       "audience_fit": "Home cooks who regularly puree soups, sauces, hummus or small smoothie batches and want a handheld appliance that can blend directly in a cooking pot.",
       "buying_objections": "Corded rather than cordless; trigger must be held during operation and may fatigue fingers; ice crushing is poor; fibrous ingredients may remain grainy; build feels somewhat plasticky; no whisk attachment; compare included jar size and cleaning routine.",
       "weighted_score": {
