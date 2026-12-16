@@ -98,7 +98,37 @@
           "2:25-3:00 — Verdict by use case: strong fit for soups and sauces; skip if cordless use, ice crushing or long trigger holds are priorities."
         ],
         "production_condition": "Do not portray demonstrations as KFF hands-on testing unless an actual unit is available and tested."
-      }
+      },
+      "keyword": "KitchenAid KHBV53 hand blender review"
     }
-  ]
+  ],
+  "run_receipt": {
+    "run_date": "2026-12-16",
+    "batch": "afternoon",
+    "tools_actually_run": [
+      "Public web search and source-link inspection for US bestseller snapshots, ASIN-specific rank evidence, manufacturer specifications and independent testing.",
+      "GitHub repository file reads for site/products.json and site/imports/sitestripe.json.",
+      "GitHub recent open pull-request search (97 returned records) with exact-ASIN matching, including PR #62 and PR #63 head diffs.",
+      "GitHub branch creation, candidate-file commit, draft pull-request creation and readback.",
+      "Files Library search/list/materialization to read the 93-skill registry and Network-Skill-Router instructions.",
+      "Hostinger operation search for Sites get_site."
+    ],
+    "outcomes": {
+      "catalog_dedupe": "ASIN absent from site/products.json and site/imports/sitestripe.json.",
+      "open_pr_dedupe": "ASIN absent from the 97 recent open PR diffs searched.",
+      "missing_root_ledgers": "site/imports/competitor-candidates.json and site/imports/pinterest-research-batch-50.json returned 404 at repository root; PR #62 and #63 heads were included in the open-PR search.",
+      "amazon": "Public Amazon product link exposes ASIN, but Amazon product page was inaccessible to the available browser/search tool. Do not treat offer or variant as verified.",
+      "google_search_console": "Not connected/queried in this run.",
+      "google_trends_autocomplete": "Not available in the current tool session; no search volume or trend growth asserted.",
+      "organic_top_ten": "Not completed; content-gap factor remains unknown.",
+      "workflow_desk": "Blocked because no Sites get_site operation was exposed; no current_live_url or fresh siwc_bypass_bearer_token obtained. GET and POST /api/research were not attempted."
+    },
+    "next_action": "Obtain the authorized Sites get_site operation and fresh Site credentials, read GET /api/research for priorAsins and microsites, then submit only after Amazon identity verification and organic top-ten content-gap review.",
+    "exact_receipt": {
+      "github_pr": "https://github.com/dynamicservicesolutionsllc-gif/ai-marketing-claude/pull/175",
+      "branch": "research/kff-2026-12-16-afternoon-kitchenaid-khbv53",
+      "initial_commit": "6d8f065594bcb09db2153b0507eff857104a241c"
+    },
+    "access_status": "Workflow Desk blocked; no live output, Pin publication, or SiteStripe change."
+  }
 }
