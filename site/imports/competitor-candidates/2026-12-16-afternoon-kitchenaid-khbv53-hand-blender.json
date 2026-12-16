@@ -1,0 +1,104 @@
+{
+  "research_date": "2026-12-16",
+  "batch": "afternoon",
+  "marketplace": "US",
+  "candidates": [
+    {
+      "name": "KitchenAid Variable Speed Corded Hand Blender, KHBV53, Contour Silver",
+      "asin": "B0BWNXZWHJ",
+      "variant": "KHBV53CU, Contour Silver, 5-speed corded hand blender. Secondary product/rank sources map ASIN B0BWNXZWHJ to this variant; manufacturer confirms KHBV53CU, but Amazon listing/variation remains unverified.",
+      "category": "Small kitchen appliances / immersion blenders",
+      "product_purpose": "Handheld corded immersion blender for pureeing soups and sauces in a pot and blending smoothies, shakes and hummus in the included jar.",
+      "sources": [
+        {
+          "url": "https://top50kitchen.com/item/kitchenaid-variable-speed-corded-hand-blender-khbv53/",
+          "updated": "2026-12-13",
+          "accessed": "2026-12-16",
+          "type": "Independent US bestseller snapshot",
+          "evidence": "Top 50 Kitchen records the KHBV53 at #11 on Amazon's Small Appliances best-seller list, with 18,562 reviews; these are category-rank and review-count observations, not unit sales."
+        },
+        {
+          "url": "https://www.eyeontheprice.com/p/B0BWNXZWHJ",
+          "updated": "2026-12-10",
+          "accessed": "2026-12-16",
+          "type": "ASIN-specific rank and variant snapshot",
+          "evidence": "Maps ASIN B0BWNXZWHJ to KitchenAid KHBV53CU Contour Silver and reports #2 in Amazon Hand Blenders as of December 10. This is a third-party snapshot, not direct Amazon verification."
+        },
+        {
+          "url": "https://www.rtings.com/blender/reviews/kitchenaid/variable-speed-corded-hand-blender",
+          "updated": "test bench 2026-02-20; review page updated 2023-03-20",
+          "accessed": "2026-12-16",
+          "type": "Independent comparative product testing",
+          "evidence": "RTINGS reports strong soup performance and acceptable results with some fibrous ingredients, but weak ice crushing and a somewhat plasticky build."
+        },
+        {
+          "url": "https://shouldit.com/blenders/reviews/kitchenaid/kitchenaid-variable-speed-corded-khbv53/",
+          "updated": "2026-01-20",
+          "accessed": "2026-12-16",
+          "type": "Independent hands-on test",
+          "evidence": "Reports usability and ergonomic strengths, while noting that holding the pressure-sensitive trigger for extended periods can tire fingers."
+        },
+        {
+          "url": "https://www.kitchenaid.com/countertop-appliances/hand-blenders/hand-blender-products/p.variable-speed-corded-hand-blender.KHBV53CU.html",
+          "updated": "not stated; accessed 2026-12-16",
+          "accessed": "2026-12-16",
+          "type": "Manufacturer product page",
+          "evidence": "Confirms KHBV53CU Contour Silver, removable 8-inch blending arm, 4-point stainless-steel blade, variable-speed trigger, 3-cup BPA-free jar and pan guard."
+        }
+      ],
+      "demand_evidence": "Top 50 Kitchen's December 13, 2026 US list records #11 in Small Appliances and 18,562 reviews. Eye on the Price's December 10, 2026 ASIN-specific page reports #2 in Hand Blenders. These are independent rank snapshots; no actual unit-sales data was found. Review count is a separate accumulated social-proof signal, not sales.",
+      "audience_fit": "Home cooks who regularly puree soups, sauces, hummus or small smoothie batches and want a handheld appliance that can blend directly in a cooking pot.",
+      "buying_objections": "Corded rather than cordless; trigger must be held during operation and may fatigue fingers; ice crushing is poor; fibrous ingredients may remain grainy; build feels somewhat plasticky; no whisk attachment; compare included jar size and cleaning routine.",
+      "weighted_score": {
+        "demand": {
+          "weight": 0.25,
+          "score": 4.5
+        },
+        "audience_fit": {
+          "weight": 0.25,
+          "score": 4.5
+        },
+        "purchase_intent": {
+          "weight": 0.2,
+          "score": 4
+        },
+        "content_gap": {
+          "weight": 0.15,
+          "score": null,
+          "status": "unknown; US organic top-ten audit not completed"
+        },
+        "affiliate_editorial_suitability": {
+          "weight": 0.15,
+          "score": 4.3
+        },
+        "known_weighted_contribution": 3.695,
+        "maximum_if_unknown_factor_scores_5": 4.445,
+        "evidence_coverage": "85%"
+      },
+      "confidence": "Medium",
+      "amazon_verification": "needs_amazon_verification",
+      "amazon_public_url": "https://www.amazon.com/dp/B0BWNXZWHJ",
+      "existing_site_match": "blenders-and-mixers subcategory; relevant existing KFF content concept identified, but live page URL not verified.",
+      "pinterest": {
+        "title": "KitchenAid KHBV53 Hand Blender Review: Soups, Sauces & Trade-Offs",
+        "description": "Thinking about an immersion blender for soups, sauces and smoothies? The KitchenAid KHBV53 has a variable-speed trigger, removable blending arm and pan guard. Compare its blending strengths, trigger comfort, ice-crushing limits and cleanup considerations before choosing. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/kitchenaid-khbv53-hand-blender/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Small Kitchen Appliances Worth the Counter Space",
+        "image_brief": "Create an original vertical KFF photograph of the verified KHBV53CU in Contour Silver beside a saucepan of blended soup and the included blending jar. Add close-up frames of the trigger, removable arm and pan guard. Use KFF-owned or properly licensed imagery only; no competitor imagery."
+      },
+      "three_minute_video_angle": {
+        "title": "KitchenAid KHBV53: What It Blends Well—and Where It Struggles",
+        "beats": [
+          "0:00-0:20 — Establish the buyer problem: pureeing soup without transferring hot liquid to a countertop blender.",
+          "0:20-0:45 — Identify the exact KHBV53CU model and included accessories; show the trigger and pan guard.",
+          "0:45-1:25 — Demonstrate a soup puree in a deep pot, using safe depth and splash control.",
+          "1:25-1:55 — Show a small smoothie or sauce batch in the included jar.",
+          "1:55-2:25 — Explain independent test findings: ice-crushing limitation, fibrous-texture trade-off and trigger fatigue.",
+          "2:25-3:00 — Verdict by use case: strong fit for soups and sauces; skip if cordless use, ice crushing or long trigger holds are priorities."
+        ],
+        "production_condition": "Do not portray demonstrations as KFF hands-on testing unless an actual unit is available and tested."
+      }
+    }
+  ]
+}
