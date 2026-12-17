@@ -1,0 +1,141 @@
+{
+  "batch_date": "2026-12-17",
+  "access_date": "2026-12-17",
+  "status": "research_only",
+  "amazon_verification": "needs_amazon_verification",
+  "product": {
+    "name": "Ninja CREAMi 7-in-1 Ice Cream Maker, NC301, Cloud Silver",
+    "asin": "B08QXB9BH5",
+    "variant": "NC301 model, Cloud Silver; manufacturer confirms model/color, but ASIN-to-variation relationship and Amazon offer not directly confirmed through an authorized Amazon source",
+    "category": "Countertop ice cream maker"
+  },
+  "keyword": "Ninja CREAMi NC301 review",
+  "source_records": [
+    {
+      "url": "https://parseshelf.com/best-sellers/kitchen/weekly/",
+      "updated": "2026-12-17",
+      "type": "independent Amazon public-rank snapshot",
+      "evidence": "NC301 ASIN B08QXB9BH5 moved from #99 to #69 in Amazon US Kitchen & Dining between 2026-12-10 and 2026-12-17; rank is position, not units sold."
+    },
+    {
+      "url": "https://parseshelf.com/best-sellers/kitchen/",
+      "updated": "2026-12-17",
+      "type": "independent Amazon public-rank snapshot",
+      "evidence": "Seven-day category comparison identifies the same ASIN as the largest climber, +30 places; 81-day category history available. Rank is not sales."
+    },
+    {
+      "url": "https://www.outletpicks.com/deals/ninja-creami-7-in-1-ice-cream-maker-ice-cream-gelato-and-more-nc-b08qxb9bh5",
+      "updated": "2026-12-16",
+      "type": "independent product/retailer tracker",
+      "evidence": "Identifies ASIN B08QXB9BH5 as Ninja CREAMi NC301 and reports #1 in Ice Cream Machines on its December 16 observation. Its rank and price feed are third-party reported, not direct Amazon verification."
+    },
+    {
+      "url": "https://trendsearly.com/t/mini-ice-cream-maker/",
+      "updated": "2026-12-17 access; Google Trends window through Nov 2026",
+      "type": "lawfully published Google Trends snapshot",
+      "evidence": "US weekly Google Trends shows mini ice cream maker searches 2.98x year-ago and +54% over the preceding eight-week period; seasonal effects are explicitly noted. This is category/search interest, not sales for this ASIN."
+    },
+    {
+      "url": "https://www.americastestkitchen.com/equipment-reviews/1698-ice-cream-makers",
+      "updated": "2026-06-11 published",
+      "type": "independent editorial testing",
+      "evidence": "ATK describes blade-style machines including Ninja CREAMi: fully frozen base required (about 24 hours), small pint quantities, recipe-specific texture requirements and fast processing. Search result details identify NC301; the page is broader category testing."
+    },
+    {
+      "url": "https://www.goodhousekeeping.com/what-to-buy/a71628020/ninja-creami-reviews/",
+      "updated": "2026-07 (publication month inferred from indexed age; exact date not exposed)",
+      "type": "independent editorial testing",
+      "evidence": "Testing notes loud operation, 24-hour freezing, occasional need for an extra spin and uneven mix-in distribution. Exact publication day not exposed in the accessible result."
+    },
+    {
+      "url": "https://www.sharkninja.com/ninja-creami-7-in-1-ice-cream-maker/NC301.html",
+      "updated": "2026-12-17 access; page update date not shown",
+      "type": "manufacturer primary source",
+      "evidence": "Manufacturer identifies NC301 in Cloud Silver, 7 one-touch programs plus Respin, two 16-oz pints, 15.94-lb weight and dishwasher-safe parts. Manufacturer page confirms model and color, not the Amazon ASIN/offer."
+    }
+  ],
+  "research_evidence": {
+    "rank": "Observed rank #99 to #69 in Amazon US Kitchen & Dining, 2026-12-10 to 2026-12-17; independent tracker record.",
+    "category_rank": "Third-party tracker reports #1 in Ice Cream Machines on 2026-12-16.",
+    "estimated_sales": "A third-party ASIN insight report estimated about 9,000 monthly units in August 2026. This is a model estimate, not verified units; excluded from the weighted score.",
+    "verified_specs": "Manufacturer-confirmed NC301 / Cloud Silver; two 16-oz pints; 15.94 lb; dishwasher-safe parts; 7 named programs plus Respin. Amazon listing/variant/offer not verified.",
+    "trend": "Google Trends US mini-ice-cream-maker query 2.98x year-over-year; last eight weeks +54% versus prior eight weeks; seasonal effect noted."
+  },
+  "audience_fit_and_objections": {
+    "audience": "Home dessert makers who want ingredient control, pint-sized custom flavors, frozen fruit sorbet or small-batch frozen treats; households willing to plan a day ahead and reserve freezer/counter space.",
+    "objections": "Base must freeze fully ahead of processing; one-pint batch size; loud operation; machine is heavy; texture can depend on recipes and may need a Re-Spin; add-ins may not distribute evenly; freezer and storage space required.",
+    "differentiation": "A buyer-focused test of preparation lead time, texture across different bases, noise, footprint, cleanup and whether a pint-sized workflow is worth the planning."
+  },
+  "weighted_score": {
+    "weights": {
+      "demand": 0.25,
+      "audience_fit": 0.25,
+      "purchase_intent": 0.2,
+      "content_gap": 0.15,
+      "affiliate_editorial_suitability": 0.15
+    },
+    "scores": {
+      "demand": 4.7,
+      "audience_fit": 4.6,
+      "purchase_intent": 4.3,
+      "content_gap": null,
+      "affiliate_editorial_suitability": 4.2
+    },
+    "known_weighted_contribution": 3.815,
+    "maximum_if_unknown_content_gap_were_5": 4.565,
+    "evidence_coverage": "85%",
+    "confidence": "Medium",
+    "note": "Content gap remains unknown pending Google US top-ten organic SERP audit; no score imputed. The 9K monthly-sales figure is a third-party estimate and is not treated as actual units."
+  },
+  "pin": {
+    "title": "Ninja CREAMi NC301 Review: What to Know Before You Buy",
+    "description": "The Ninja CREAMi NC301 turns a fully frozen pint into ice cream, sorbet and more. Independent testing highlights customizable recipes, but also a 24-hour freeze, loud operation, small pint size and recipe-dependent texture. See who it suits and what to plan for. #ad As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "https://kitchenfindsfavorites.com/picks/ninja-creami-nc301-review/",
+    "destination_status": "pending_matching_site_page",
+    "board": "Ice Cream Makers & Frozen Dessert Ideas",
+    "image_brief": "Create an original vertical KFF photograph of the verified NC301 Cloud Silver unit with one finished pint and a second panel showing the frozen-base preparation step. Use KFF-owned footage or separately licensed assets only; no competitor images."
+  },
+  "three_minute_video": {
+    "title": "Ninja CREAMi NC301: Is the Pint-by-Pint Process Worth It?",
+    "beats": [
+      "0:00–0:20 — Explain the frozen-base blade process and the one-pint use case.",
+      "0:20–0:50 — Show the exact NC301, included pint containers and counter footprint.",
+      "0:50–1:25 — Demonstrate a fully frozen fruit or dairy base; state the advance-freezing requirement.",
+      "1:25–2:00 — Compare texture across two pre-frozen recipes and explain when Re-Spin may be needed.",
+      "2:00–2:30 — Show noise, cleanup and freezer-storage realities.",
+      "2:30–3:00 — Verdict: who benefits from ingredient control and small batches, and who should choose a larger or faster alternative."
+    ],
+    "production_gate": "Hands-on footage and performance claims require an actual verified NC301 sample; this is a production plan only."
+  },
+  "keyword_scout_pairing": {
+    "dish": "Pint-sized strawberry sorbet or vanilla frozen dessert (illustrative content angle, not a product performance claim).",
+    "cookbook_pairing": "Unknown; no verified KFF cookbook pairing source was available in this run."
+  },
+  "tools_and_receipt": {
+    "tools_run": [
+      "Public web search/open",
+      "GitHub repository reads",
+      "GitHub open-PR search",
+      "Library registry/skill retrieval"
+    ],
+    "not_run": [
+      "Google Autocomplete helper",
+      "Google Search Console",
+      "Google organic top-ten SERP audit",
+      "Amazon Creators API",
+      "Hostinger Sites get_site",
+      "Workflow Desk GET/POST"
+    ],
+    "blockers": [
+      "Hostinger Sites get_site operation search requires interactive authorization; non-interactive run cannot complete that step. No current_live_url or fresh bearer token obtained.",
+      "No authorized Amazon Creators API connection was exposed or used."
+    ],
+    "next_action": "Complete organic top-ten audit, obtain authorized Amazon listing/variant confirmation, then obtain Sites authorization and perform GET-before-POST plus readback."
+  },
+  "existing_microsite_match": {
+    "subcategory_key": "countertop-cooking",
+    "title": "Best Small Kitchen Appliances for Small Spaces",
+    "match_type": "closest existing category fit",
+    "url_status": "canonical live URL not verified; micrositeUrl intentionally omitted"
+  }
+}
