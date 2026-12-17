@@ -131,5 +131,11 @@
       "No authorized Amazon Creators API connection was exposed or used."
     ],
     "next_action": "Complete organic top-ten audit, obtain authorized Amazon listing/variant confirmation, then obtain Sites authorization and perform GET-before-POST plus readback."
+  },
+  "existing_microsite_match": {
+    "subcategory_key": "countertop-cooking",
+    "title": "Best Small Kitchen Appliances for Small Spaces",
+    "match_type": "closest existing category fit",
+    "url_status": "canonical live URL not verified; micrositeUrl intentionally omitted"
   }
 }
