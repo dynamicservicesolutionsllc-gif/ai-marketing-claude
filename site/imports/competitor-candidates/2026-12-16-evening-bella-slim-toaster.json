@@ -1,0 +1,142 @@
+{
+  "research_date": "2026-12-16",
+  "batch": "evening",
+  "marketplace": "US",
+  "candidates": [
+    {
+      "name": "bella Fits-Anywhere™ 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk",
+      "asin": "B0CYJBB2JQ",
+      "variant": "Oatmilk, 2-slice long-slot version. The public product-link title exposes Oatmilk and the 2-slice configuration; secondary retailer records map the product family to model T30184 / part 35117. Amazon variation and current offer remain needs_amazon_verification.",
+      "category": "Small kitchen appliances / toasters",
+      "product_purpose": "Compact 2-slice toaster with one long slot intended for two standard slices side-by-side or a longer bakery slice; intended for kitchens where counter depth and storage clearance matter.",
+      "sources": [
+        {
+          "url": "https://parseshelf.com/best-sellers/kitchen/",
+          "updated": "2026-12-16",
+          "accessed": "2026-12-16",
+          "type": "Independent US Amazon category-rank snapshot",
+          "evidence": "The 2026-12-16 Kitchen & Dining top-100 table records the exact title and ASIN B0CYJBB2JQ at #12, with seven consecutive observed days. The tracker separately reports 24,456 accumulated reviews. Rank is list position, and review count is not unit sales."
+        },
+        {
+          "url": "https://top50kitchen.com/category/small-appliances/",
+          "updated": "2026-12-13",
+          "accessed": "2026-12-16",
+          "type": "Independent US category-rank snapshot",
+          "evidence": "The December 13, 2026 Top 10 Small Appliances edition places bella Fits-Anywhere 2-Slice Slim Toaster #1 in its Small Appliances ranking and reports 24,320 reviews. This is a separate published snapshot; it does not establish unit sales."
+        },
+        {
+          "url": "https://parseshelf.com/best-sellers/asin/B0CYJBB2JQ/",
+          "updated": "2026-11-14",
+          "accessed": "2026-12-16",
+          "type": "ASIN-specific historical rank record",
+          "evidence": "The ASIN-specific tracker records the Oatmilk 2-slice model at #3 in Kitchen & Dining on November 14 and in the top 100 on 14 of 14 recorded days in that historical window. This is historical corroboration, not current seller or offer verification."
+        },
+        {
+          "url": "https://www.rtings.com/toaster/reviews/bella/2-slice-slim",
+          "updated": "2026-08-10",
+          "accessed": "2026-12-16",
+          "type": "Independent hands-on product testing",
+          "evidence": "RTINGS reviewed the bella 2-Slice Slim using its toaster test methodology. It identifies strong compact-size performance but only middling everyday toasting performance and limitations in features. Model-family match is based on product name/configuration; no ASIN-specific test linkage is asserted."
+        },
+        {
+          "url": "https://www.bonappetit.com/story/best-toasters",
+          "updated": "2026-10-02",
+          "accessed": "2026-12-16",
+          "type": "Independent editorial test kitchen comparison",
+          "evidence": "Bon Appétit reports testing 32 toasters and discusses the bella 2-Slice Slim's compact footprint alongside uneven browning and limited browning-level differentiation. This is model-level editorial evidence, not a direct ASIN test."
+        },
+        {
+          "url": "https://www.bjs.com/product/bella-2-slice-slim-toaster/3000000000006053259/",
+          "updated": "not stated",
+          "accessed": "2026-12-16",
+          "type": "Retailer product detail / model cross-check",
+          "evidence": "The retailer record identifies the bella 2-Slice Slim Toaster as model T30184 / part 35117 and lists a 2-slice, 900-watt configuration. This supports family/model identification only; it is not a manufacturer source or Amazon verification."
+        },
+        {
+          "url": "https://www.target.com/p/-/A-92080027",
+          "updated": "not stated",
+          "accessed": "2026-12-16",
+          "type": "Retailer product detail / configuration cross-check",
+          "evidence": "The retailer record identifies the bella 2-Slice Slim Toaster in Oatmilk and provides dimensions and 2-slice configuration. It does not establish the Amazon ASIN-to-variation relationship."
+        }
+      ],
+      "demand_evidence": "Two independent category snapshots show sustained bestseller visibility: Top 50 Kitchen places the bella Fits-Anywhere 2-Slice Slim Toaster #1 in Small Appliances on 2026-12-13; ParseShelf records the ASIN-linked Oatmilk title at #12 in Kitchen & Dining on 2026-12-16 after seven consecutive observed days. The two sources report different accumulated review counts at their respective snapshot dates (24,320 and 24,456); those are separate social-proof observations, not purchases. No verified actual unit-sales data was found. No estimated-sales figure is used in the score.",
+      "audience_fit": "Renters and homeowners with shallow or crowded counters; small-apartment cooks; people who regularly toast long artisan slices and want a compact appliance footprint.",
+      "buying_objections": "Independent testing flags uneven browning and limited differentiation between shade settings. The single long slot may be too narrow for some thick bagels or unusually wide slices; there is no dedicated frozen or bagel mode on this simple configuration. Buyers should compare the actual slot width and depth with the bread they use, and decide whether counter-space savings outweigh toast consistency and feature trade-offs.",
+      "weighted_score": {
+        "demand": {
+          "weight": 0.25,
+          "score": 4.8
+        },
+        "audience_fit": {
+          "weight": 0.25,
+          "score": 4.4
+        },
+        "purchase_intent": {
+          "weight": 0.2,
+          "score": 4.3
+        },
+        "content_gap": {
+          "weight": 0.15,
+          "score": null,
+          "status": "unknown; US organic top-ten audit not completed"
+        },
+        "affiliate_editorial_suitability": {
+          "weight": 0.15,
+          "score": 4
+        },
+        "known_weighted_contribution": 3.76,
+        "maximum_if_unknown_factor_scores_5": 4.51,
+        "evidence_coverage": "85%"
+      },
+      "confidence": "Medium",
+      "amazon_verification": "needs_amazon_verification",
+      "amazon_public_url": "https://www.amazon.com/dp/B0CYJBB2JQ",
+      "existing_site_match": "Small Kitchen Appliances Worth the Counter Space; relevant appliance roundup concept identified, but no matching /picks/ destination page verified.",
+      "pinterest": {
+        "title": "bella Slim Toaster Review: Is the Long Slot Worth the Counter Space?",
+        "description": "Need a toaster for a crowded counter? The bella Fits-Anywhere 2-Slice Slim Toaster uses one long slot for everyday slices and longer bread. Compare its compact footprint with independent testing notes on browning consistency, shade controls and bread fit before choosing. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/bella-fits-anywhere-2-slice-slim-toaster/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Small Kitchen Appliances & Space-Saving Ideas",
+        "image_brief": "Create an original vertical KFF photograph of the actual Oatmilk toaster on a genuinely narrow kitchen counter. Include a measured side-profile comparison with a standard countertop footprint, plus original test shots of standard slices and a long bakery slice. KFF-owned or commercially licensed imagery only; no competitor images."
+      },
+      "three_minute_video_angle": {
+        "title": "Is the bella Slim Toaster Worth It for a Small Kitchen?",
+        "beats": [
+          "0:00-0:20 — Show the counter-space problem with a standard toaster footprint and the slim model side by side.",
+          "0:20-0:50 — Identify the Oatmilk 2-slice model and measure its actual depth and long-slot opening.",
+          "0:50-1:25 — Test two standard slices side by side and one longer bakery slice; document fit without implying every bagel fits.",
+          "1:25-2:00 — Run repeat cycles at the same shade setting and compare browning consistency across slices.",
+          "2:00-2:30 — Show crumb-tray removal, cord storage and small-item retrieval with an English muffin.",
+          "2:30-3:00 — Verdict by use case: who benefits from the slim footprint, and who should prioritize more consistent browning or dedicated bagel/frozen settings."
+        ],
+        "production_condition": "The segment is a production plan only. Do not present performance demonstrations as KFF hands-on findings until an exact sample is obtained and tested."
+      },
+      "keyword": "bella Fits-Anywhere 2-slice slim toaster review"
+    }
+  ],
+  "run_receipt": {
+    "run_date": "2026-12-16",
+    "batch": "evening",
+    "tools_actually_run": [
+      "Public web search and page inspection for dated US Amazon category-rank snapshots, ASIN-specific rank history, independent toaster testing, editorial comparison and retailer model cross-checks.",
+      "GitHub reads of site/products.json and site/imports/sitestripe.json; exact ASIN absent from both.",
+      "GitHub reads of competitor-candidates.json on PR #62 head and pinterest-research-batch-50.json on PR #63 head; exact ASIN absent from both.",
+      "GitHub open-PR searches for exact ASIN and bella toaster; no matching product PR returned.",
+      "Library search of the 93-skill registry and Network Product Picks instructions; checked the router package inventory entry."
+    ],
+    "outcomes": {
+      "catalog_dedupe": "ASIN absent from current site/products.json and site/imports/sitestripe.json.",
+      "research_ledger_dedupe": "ASIN absent from PR #62 competitor-candidates ledger and PR #63 50-item Pinterest research ledger.",
+      "open_pr_dedupe": "Exact ASIN search returned no open PR; product-name search returned no matching candidate (one unrelated Bella agency PR excluded).",
+      "amazon": "Public rank-tracker product link exposes B0CYJBB2JQ and Oatmilk title; no authorized Amazon listing access used. Amazon variation, seller and current offer remain needs_amazon_verification.",
+      "google_keyword_scout": "Registry route is wired to existing research/production jobs; no live Autocomplete or Search Console connector was exposed in this run.",
+      "organic_top_ten": "Not completed; content-gap factor remains unknown.",
+      "workflow_desk": "Hostinger connected operation search exposed Horizons/hosting website operations but not Sites get_site. No current_live_url or fresh siwc_bypass_bearer_token obtained; GET and POST /api/research not attempted.",
+      "pinterest": "Pin text and creative brief prepared only; PinBridge remains paused."
+    },
+    "next_action": "Existing reviewer/publication owner to assess the candidate. Obtain authorized Sites get_site and fresh Site credentials, complete the Google organic top-ten audit and Amazon authorized listing verification, then perform Desk GET-before-POST and readback.",
+    "access_status": "Workflow Desk blocked; no live output, Pin publication or SiteStripe change."
+  }
+}
