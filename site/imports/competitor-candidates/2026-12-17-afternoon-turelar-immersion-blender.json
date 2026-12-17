@@ -1,0 +1,126 @@
+{
+  "research_date": "2026-12-17",
+  "access_date": "2026-12-17",
+  "status": "research_only",
+  "product": {
+    "name": "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set | Trigger Variable Speed, Emulsion Stick Mixer with Food Processor, Whisk, Frother, for Soup, Puree, Baby Food, Anti-scratch",
+    "asin": "B0CPLVLFK2",
+    "amazon_url": "https://www.amazon.com/dp/B0CPLVLFK2",
+    "category": "small kitchen appliances / immersion blenders",
+    "variant": "Public ASIN-linked title identifies black 1100W 5-in-1 set. Exact manufacturer model is unresolved: BasketPrice identifies HB-8805, while Turelar's official site identifies 8808-HB02 as 1100W and HB-8805 as 800W. needs_amazon_verification.",
+    "verification_status": "needs_amazon_verification"
+  },
+  "sources": [
+    {
+      "url": "https://parseshelf.com/best-sellers/kitchen/289754-kitchen-utensils-and-gadgets/",
+      "updated": "2026-12-17",
+      "accessed": "2026-12-17",
+      "evidence": "ParseShelf daily US Amazon Kitchen Utensils & Gadgets snapshot lists this ASIN-linked product at #19; observed in the latest 7 daily snapshots. Rank is position, not sales."
+    },
+    {
+      "url": "https://www.basketprice.com/p/turelar-immersion-blender-handheld-corded-1100w-5-in-1-hand-b0cplvlfk2",
+      "updated": "2026-12-16",
+      "accessed": "2026-12-17",
+      "evidence": "BasketPrice product page reports Amazon Hand Blenders category position #1 as of Dec 16 and associates the ASIN with a black 5-in-1 set. The model field conflicts with the manufacturer site; no offer or variant verification claimed."
+    },
+    {
+      "url": "https://shouldit.com/blenders/reviews/turelar/turelar-5-in-1-immersion-blender/",
+      "updated": "2026-01-20",
+      "accessed": "2026-12-17",
+      "evidence": "Dated hands-on test reports strong soup and mayonnaise use but poor frozen-fruit performance, difficult trigger modulation, and a small blending head. Editorial test, not manufacturer proof."
+    },
+    {
+      "url": "https://www.shopperadvocate.com/turelar-immersion-blender-1100w-5-in-1/",
+      "updated": "2026-07 (relative publisher date; exact day not exposed)",
+      "accessed": "2026-12-17",
+      "evidence": "Separate hands-on test of soup, frozen-fruit smoothie and mayonnaise reports usable results with some texture and effort limitations."
+    },
+    {
+      "url": "https://theturelar.com/en-us/",
+      "updated": "2026-07 (relative search index date; exact day not exposed)",
+      "accessed": "2026-12-17",
+      "evidence": "Manufacturer product-family page lists 8808-HB02 at 1100W and HB-8805 at 800W, demonstrating unresolved model/variant identity for the ASIN-linked 1100W title."
+    }
+  ],
+  "evidence_summary": {
+    "demand": "Observed Amazon category ranks: #19 in Kitchen & Dining on Dec 17 (ParseShelf) and #1 in Hand Blenders on Dec 16 (BasketPrice). These are ranks, not units.",
+    "actual_units_sold": "Unknown; no verified unit count.",
+    "estimated_sales": "Third-party modeled estimates exist but are excluded from scoring and not treated as actual sales.",
+    "review_counts": "ParseShelf and BasketPrice display attributed review totals in their snapshots, but these are not sales and are omitted from the score.",
+    "specifications": "ASIN-level listing title supports 1100W/5-in-1 claim only as a public title; manufacturer model mapping conflicts. Verify before publishing factual specs."
+  },
+  "audience_fit": "Home cooks with limited storage who want one corded handheld motor body for soup purees, emulsions, whisking, frothing and modest chopping rather than several separate countertop appliances.",
+  "buying_objections": [
+    "Manufacturer model and 1100W variant identity conflict across public records.",
+    "Independent testing found weak frozen-fruit performance despite the high wattage claim.",
+    "Variable-speed trigger can jump too quickly to higher speed, complicating delicate emulsions.",
+    "Small blending head can struggle with dense mixtures and clogging.",
+    "Trigger and secondary attachments may feel less durable than premium alternatives.",
+    "Corded operation limits mobility."
+  ],
+  "weighted_score": {
+    "demand": {
+      "weight": 0.25,
+      "score": 4.2
+    },
+    "audience_fit": {
+      "weight": 0.25,
+      "score": 4.3
+    },
+    "purchase_intent": {
+      "weight": 0.2,
+      "score": 4.2
+    },
+    "content_gap": {
+      "weight": 0.15,
+      "score": null,
+      "status": "unknown; Google organic top-ten audit not run"
+    },
+    "affiliate_editorial_suitability": {
+      "weight": 0.15,
+      "score": 3.7
+    },
+    "known_weighted_contribution": 3.52,
+    "maximum_possible_score": 4.27,
+    "evidence_coverage_percent": 85,
+    "confidence": "Medium"
+  },
+  "pinterest": {
+    "title": "Turelar 5-in-1 Immersion Blender Review: Soup, Mayo & Smoothies",
+    "description": "Considering a 5-in-1 immersion blender? The Turelar set combines a blending shaft with whisk, frother and chopper attachments. Independent testing found useful soup and mayonnaise performance but important limits with frozen fruit and trigger control. Check the exact model before buying. #ad As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "https://kitchenfindsfavorites.com/picks/turelar-1100w-5-in-1-immersion-blender/",
+    "destination_status": "pending_matching_site_page",
+    "board": "Small Kitchen Appliances Worth the Counter Space",
+    "image_brief": "Original KFF vertical photograph of the verified exact unit and its attachments, paired with KFF-shot soup puree and mayonnaise texture tests. Do not use competitor images; use only owned or licensed assets."
+  },
+  "video_angle": {
+    "title": "Turelar 5-in-1 Immersion Blender: What Does It Actually Handle Well?",
+    "duration_seconds": 180,
+    "beats": [
+      "0:00-0:20: Show the one-tool-versus-multiple-appliances problem.",
+      "0:20-0:50: Identify the verified unit, model label and attachments; do not assume the model until label is checked.",
+      "0:50-1:30: Test soup puree and inspect texture/splatter.",
+      "1:30-2:05: Test mayonnaise with gradual speed control.",
+      "2:05-2:35: Test frozen fruit and compare the result against the editorial findings.",
+      "2:35-3:00: Honest verdict on who benefits, who should skip it, cleaning and attachment durability."
+    ],
+    "production_gate": "Hands-on footage and performance claims require an exact verified sample; this is a production brief only."
+  },
+  "workflow": {
+    "repository_deduplication": "Exact ASIN absent from main site/products.json, main site/imports/sitestripe.json, PR #62 competitor-candidates branch, PR #63 Pinterest batch-50 branch, and open PR exact-ASIN search.",
+    "closest_microsite": "blenders-and-mixers / countertop blending category; no canonical live URL asserted.",
+    "tools_run": [
+      "Public web search for rank snapshots, manufacturer information and editorial tests",
+      "GitHub main product catalog and SiteStripe file reads",
+      "GitHub PR #62 and PR #63 historical branch file reads",
+      "GitHub open PR exact-ASIN search",
+      "93-skill registry semantic search"
+    ],
+    "blocked": [
+      "Hostinger Sites get_site operation requires interactive authorization in this run; no Site origin or fresh token obtained",
+      "Google organic top-ten content-gap audit not run",
+      "Amazon authorized listing/variant/offer verification unavailable"
+    ],
+    "next_action": "Existing reviewer/publication owner to check manufacturer model label and authorized Amazon variation, complete organic content-gap audit, then decide whether to clear for downstream import."
+  }
+}
