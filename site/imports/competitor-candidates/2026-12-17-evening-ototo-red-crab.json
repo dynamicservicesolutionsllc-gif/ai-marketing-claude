@@ -1,0 +1,78 @@
+{
+  "batch_date": "2026-12-17",
+  "access_date": "2026-12-17",
+  "status": "research_candidate_needs_amazon_verification",
+  "candidates": [
+    {
+      "name": "OTOTO Red the Crab Silicone Spoon Rest for Stove Top, Kitchen Spoon Holder | 2-in-1 Utensil Rest & Pot Lid Steam Releaser",
+      "asin": "B07VLBVQBP",
+      "variant": "Red the Crab; manufacturer SKU OT905; UPC 7290015169059. Manufacturer source supports Red variant and product dimensions/material; Amazon offer and ASIN-to-SKU association not directly confirmed through an authorized Amazon source. needs_amazon_verification.",
+      "category": "gadgets",
+      "source_pages": [
+        {
+          "url": "https://parseshelf.com/best-sellers/brand/ototo/",
+          "updated": "2026-12-17",
+          "accessed": "2026-12-17",
+          "evidence": "ParseShelf current brand snapshot lists ASIN B07VLBVQBP at #6 among OTOTO products, category Dining & Entertaining, with 13,944 reviews and an Amazon public past-month badge of 9,000+. The badge is a floor indicator, not exact unit sales; review counts and rank are not sales."
+        },
+        {
+          "url": "https://top50kitchen.com/item/ototo-red-the-crab-silicone-spoon-rest/",
+          "updated": "2026-12-13",
+          "accessed": "2026-12-17",
+          "evidence": "Top 50 Kitchen snapshot dated Dec 13 lists #37 overall and #22 in Amazon Kitchen Utensils & Gadgets; 13,937 reviews at snapshot. Category position is a rank, not units."
+        },
+        {
+          "url": "https://ototodesign.com/products/red",
+          "updated": "2026-12-14 (page observed Dec 17)",
+          "accessed": "2026-12-17",
+          "evidence": "Manufacturer identifies Red as a silicone spoon holder and steam releaser; dimensions 2.94 x 1.65 x 3.91 in; BPA-free, food-safe and dishwasher-safe. Manufacturer page reports 1,680 reviews overall and separately displays 167 verified reviews; counts differ in page modules and are not used as Amazon review counts."
+        },
+        {
+          "url": "https://www.everythingkitchens.com/ototo-red-the-crab-spoon-holder-and-steam-releaser.html",
+          "updated": "not stated (accessed 2026-12-17)",
+          "accessed": "2026-12-17",
+          "evidence": "Retailer corroborates Red variant, SKU OT905, silicone construction, approximately 4-inch size and dishwasher-safe claim."
+        }
+      ],
+      "purpose": "A compact silicone utensil rest that holds a spoon or ladle and can sit between a pot and lid to vent steam.",
+      "audience_fit": "Home cooks who frequently stir sauces, soups or stovetop meals; gift shoppers looking for a small functional novelty kitchen tool.",
+      "objections": "Will it grip the specific pot rim and lid securely? Does it stay stable with heavier utensils? Is the small footprint adequate for messy tools? Does the playful shape justify buying another single-purpose accessory? Confirm cleaning and heat-use instructions before recommending.",
+      "weighted_score": {
+        "framework": "Demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%",
+        "component_scores": {
+          "demand": 4.5,
+          "audience_fit": 4.2,
+          "purchase_intent": 3.6,
+          "content_gap": null,
+          "affiliate_editorial_suitability": 3.5
+        },
+        "known_weighted_contribution": 3.42,
+        "maximum_if_unknown_content_gap_scores_5": 4.17,
+        "normalized_known_component_average": 4.02,
+        "note": "Content-gap component is unknown; range is not a final comparable total. No Google top-ten content-gap audit or direct Amazon verification was completed."
+      },
+      "confidence": "Medium-low",
+      "amazon_verification": "needs_amazon_verification",
+      "pin": {
+        "title": "OTOTO Red the Crab Spoon Rest: 2-in-1 Stove-Top Helper",
+        "description": "A spoon rest that also props a pot lid for steam release? See what OTOTO Red the Crab is designed to do, the size and care details, and what to check about pot-rim fit before adding another kitchen gadget. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/ototo-red-the-crab-spoon-rest/",
+        "destination_status": "pending_page_creation",
+        "board": "Small Kitchen Gadgets We Love",
+        "image_brief": "Create original vertical KFF photography: the red crab on a neutral stovetop holding a wooden spoon, plus a second original frame showing it positioned at the rim of a lidded pot. Photograph a real authorized sample; do not use manufacturer or competitor images. Clearly depict scale and pot-rim fit."
+      },
+      "video_angle": {
+        "title": "Does This Crab Gadget Actually Earn Its Place by the Stove?",
+        "duration_seconds": 180,
+        "beats": [
+          "0:00-0:20 — Hook: one small accessory claims two stovetop jobs.",
+          "0:20-0:55 — Show spoon-rest function with a real utensil; check stability and drips.",
+          "0:55-1:30 — Demonstrate lid-vent position on two pot/lid shapes; explain fit limits.",
+          "1:30-2:05 — Measure footprint, show cleanup/care, and discuss whether dishwasher-safe convenience matters.",
+          "2:05-2:40 — Compare with a conventional spoon rest and a lid prop; identify who would actually use both functions.",
+          "2:40-3:00 — Verdict by use case; do not claim performance until the exact ASIN-linked sample is physically tested."
+        ]
+      }
+    }
+  ]
+}
