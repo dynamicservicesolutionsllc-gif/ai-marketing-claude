@@ -1,0 +1,149 @@
+{
+  "batch_date": "2026-12-18",
+  "market": "US",
+  "candidates": [
+    {
+      "name": "nutribullet® Ultra Personal Blender, 1200W, Gunmetal Gray, NB50500",
+      "asin": "B0CBWD3PN7",
+      "amazon_url": "https://www.amazon.com/dp/B0CBWD3PN7",
+      "amazon_verification": "needs_amazon_verification",
+      "variant": "Gunmetal Gray; Standard Personal Blender; model NB50500; UPC 810097972803. Manufacturer's US page confirms the Gunmetal standard configuration and 1200W base with 32 oz, 24 oz and 24 oz handled cups plus two to-go lids; the secondary ASIN crosswalk maps B0CBWD3PN7 to NB50500. Exact Amazon variation remains unverified.",
+      "category": "appliances",
+      "subcategory": "blenders-and-mixers",
+      "purpose": "Personal-size blender for single-serve smoothies, frozen-fruit drinks, pesto and small-batch blending.",
+      "audience_fit": "Small-kitchen households, commuters and solo smoothie makers who want portable cup formats and a smaller batch workflow rather than a full-size pitcher.",
+      "buying_objections": [
+        "Personal cup capacity is not a substitute for a large family-size pitcher.",
+        "The base model is a meaningful comparison: Bon Appétit's 2026 test says the 700W base model matched the Ultra on smoothies and edged it on pesto, while the Ultra's additional controls and cup set help explain its higher-tier position.",
+        "The 1200W motor and manufacturer-described lower-frequency sound are specifications/claims, not a substitute for independent noise testing.",
+        "Buyers should confirm the exact color, cup bundle, model number and included lids before ordering.",
+        "The illuminated interface has two main modes rather than a broad manual speed dial."
+      ],
+      "sources": [
+        {
+          "url": "https://www.bonappetit.com/bon-appetit/story/top-sold-products-2026",
+          "publisher": "Bon Appétit",
+          "update_date": "2026-12-17",
+          "access_date": "2026-12-18",
+          "evidence_type": "publisher purchase signal",
+          "evidence": "Included in Bon Appétit's dated roundup of the kitchen products its readers bought most in 2026. This is the publisher's audience purchase signal, not Amazon unit sales or an individual unit count."
+        },
+        {
+          "url": "https://www.bonappetit.com/bon-appetit/story/best-personal-blenders",
+          "publisher": "Bon Appétit",
+          "update_date": "2026-11-23",
+          "access_date": "2026-12-18",
+          "evidence_type": "independent editorial testing",
+          "evidence": "Updated November 23, 2026; the editors tested 16 personal blenders and named the nutribullet Ultra best overall. The article also notes that the newer 700W base model matched the Ultra on smoothies and edged it on pesto, a useful value objection."
+        },
+        {
+          "url": "https://www.nutribullet.com/shop/blenders/nutribullet-ultra/?attribute_pa_color=gunmetal&attribute_pa_nutribullet-ultra=standard",
+          "publisher": "nutribullet",
+          "update_date": "not stated",
+          "access_date": "2026-12-18",
+          "evidence_type": "manufacturer product specifications",
+          "evidence": "Official US product page identifies the Gunmetal standard model, 1200W motor base, titanium-coated Rapid Extractor Blade, 32 oz cup, 24 oz cup, 24 oz handled cup and two to-go lids. Official SKU displayed as NB50500IN."
+        },
+        {
+          "url": "https://avahit.com/p/nutribullet-ultra-personal-blender-1200w-b0cbwd3pn7",
+          "publisher": "Avahit",
+          "update_date": "not stated; page shows an Amazon observation timestamp of 2026-12-09 for its listing snapshot",
+          "access_date": "2026-12-18",
+          "evidence_type": "third-party ASIN and category-rank crosswalk",
+          "evidence": "Maps ASIN B0CBWD3PN7 to the 1200W Gunmetal Gray NB50500 configuration and reports #800 in Kitchen Small Appliances. Rank observation date is not separately stated; do not treat it as a current Dec 18 rank."
+        },
+        {
+          "url": "https://www.basketprice.com/p/nutribullet-ultra-personal-blender-1200w-for-smoothies",
+          "publisher": "BasketPrice",
+          "update_date": "2026-12-17 18:48 ET",
+          "access_date": "2026-12-18",
+          "evidence_type": "secondary listing identity cross-check",
+          "evidence": "Dated secondary product record identifies ASIN B0CBWD3PN7, model NB50500, Gunmetal Gray and the three-cup bundle. This is not authorized Amazon page or offer verification."
+        }
+      ],
+      "demand_evidence": {
+        "publisher_purchase_signal": "Bon Appétit included the Ultra in its December 17, 2026 roundup of the kitchen products its readers bought most during 2026.",
+        "independent_rank": "Avahit reports #800 in Kitchen Small Appliances for the mapped ASIN; rank timestamp not separately stated and therefore lower-confidence/undated.",
+        "sales_estimates": "Not used.",
+        "actual_units": "Unknown; no verified unit count found.",
+        "amazon_current_rank": "Not independently confirmed for 2026-12-18."
+      },
+      "score": {
+        "framework": "Demand 25%; audience fit 25%; purchase intent 20%; content gap 15%; affiliate/editorial suitability 15%.",
+        "factors": {
+          "demand": {
+            "weight": 0.25,
+            "score": 4.4
+          },
+          "audience_fit": {
+            "weight": 0.25,
+            "score": 4.5
+          },
+          "purchase_intent": {
+            "weight": 0.2,
+            "score": 4.1
+          },
+          "content_gap": {
+            "weight": 0.15,
+            "score": null,
+            "status": "unknown; no organic top-ten SERP/content-gap audit performed"
+          },
+          "affiliate_editorial_suitability": {
+            "weight": 0.15,
+            "score": 3.8
+          }
+        },
+        "known_weighted_contribution": 3.615,
+        "total_score_interval": {
+          "minimum": 3.615,
+          "maximum": 4.365
+        },
+        "scale": "5-point scale; interval reflects the unknown content-gap component and is not a conversion forecast."
+      },
+      "confidence": "Medium",
+      "kff_microsite_match": {
+        "url": "https://kitchenfindsfavorites.com/guides/blenders-and-mixers/",
+        "status": "existing related microsite; page currently covers personal blenders, immersion blenders, hand mixers and mini choppers",
+        "destination_match": "related guide only; no product-specific page exists"
+      },
+      "pinterest_pin": {
+        "title": "nutribullet Ultra 1200W Review: Is This Personal Blender Worth It?",
+        "description": "Considering the nutribullet Ultra for smoothies and small-batch prep? See what the 1200W model includes, how it performed in independent personal-blender testing, and where a full-size pitcher may still make more sense. Check the exact color and cup bundle before buying. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/nutribullet-ultra-personal-blender/",
+        "destination_status": "pending_until_matching_site_page_exists",
+        "board": "Small Kitchen Appliances Worth the Counter Space",
+        "image_brief": "Create original KFF vertical photography of the verified Gunmetal Gray NB50500 unit with all three cups and lids arranged beside a real single-serve smoothie and a small pesto prep. Photograph the actual unit only after model/box verification. No competitor images, copied layouts or unlicensed product photography."
+      },
+      "three_minute_video_angle": {
+        "title": "nutribullet Ultra vs a Full-Size Blender: Who Actually Needs the 1200W Personal Model?",
+        "timeline": [
+          {
+            "time": "0:00-0:20",
+            "shot": "Open with a single-serve smoothie beside a full-size pitcher; frame the buyer question as batch size, not wattage alone."
+          },
+          {
+            "time": "0:20-0:50",
+            "shot": "Show the actual model label, Gunmetal finish and all included cup sizes/lids; verify package contents on camera."
+          },
+          {
+            "time": "0:50-1:25",
+            "shot": "Run a controlled frozen-fruit and leafy-green smoothie test; show texture, cycle behavior and any unblended pieces."
+          },
+          {
+            "time": "1:25-2:00",
+            "shot": "Make a small pesto batch and demonstrate the pulse/automatic controls; compare cleanup effort."
+          },
+          {
+            "time": "2:00-2:35",
+            "shot": "Show cup portability, storage footprint, blade/cup cleaning and the limitation of personal-size capacity."
+          },
+          {
+            "time": "2:35-3:00",
+            "shot": "Give a balanced verdict: best fit for single-serve routines; skip if you regularly blend family-size batches or want a full manual speed range."
+          }
+        ],
+        "production_hold": "Do not present first-person test results or noise/performance claims until KFF has tested the exact verified unit."
+      }
+    }
+  ]
+}
