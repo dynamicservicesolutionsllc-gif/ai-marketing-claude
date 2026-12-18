@@ -1,0 +1,150 @@
+{
+  "batch_date": "2026-12-18",
+  "batch": "afternoon",
+  "market": "US",
+  "candidates": [
+    {
+      "name": "Cuisinart Air Fryer Toaster Oven, 1800W, 8-in-1 with Air Fry, Convection, Broil & Warm, 0.6 Cubic Feet, 60-Minute Timer, TOA-70NAS, Stainless Steel",
+      "asin": "B09HSWBTN4",
+      "amazon_url": "https://www.amazon.com/dp/B09HSWBTN4",
+      "amazon_verification": "needs_amazon_verification",
+      "variant": "Stainless Steel; model TOA-70NAS; 0.6 cu. ft.; 8 functions; 1800W. Public secondary product record maps ASIN B09HSWBTN4 to TOA-70NAS. Amazon listing, selected variation, current seller and offer not directly verified through an authorized Amazon source.",
+      "category": "appliances",
+      "subcategory": "countertop-cooking",
+      "purpose": "Countertop convection toaster oven with air-fry, toast, bake, broil, warm and grill functions for replacing or supplementing several small countertop appliances.",
+      "audience_fit": "Households wanting one countertop unit for toast, reheating, small roasts, wings and everyday baking; especially shoppers comparing basket air fryers with toaster-oven-style models.",
+      "buying_objections": [
+        "Large countertop footprint and roughly 23-pound unit weight may not suit very small kitchens or frequent cabinet storage.",
+        "Accessories are not dishwasher-safe according to Good Housekeeping; cleanup after fatty foods or melted cheese may take more work than a removable basket air fryer.",
+        "The strong fan and extra heating element may overcook delicate foods; the timer dial is not especially precise.",
+        "Air-fry performance should be compared with a basket-style air fryer rather than assuming the combo replaces it for every use.",
+        "Confirm exact TOA-70 versus TOA-70NAS configuration and included reversible grill/griddle plate before ordering."
+      ],
+      "sources": [
+        {
+          "url": "https://www.basketprice.com/p/cuisinart-air-fryer-toaster-oven-1800w-8-in-1-with-air-fry-b09hswbtn4",
+          "publisher": "BasketPrice",
+          "update_date": "2026-12-18 12:41 ET",
+          "access_date": "2026-12-18",
+          "evidence_type": "secondary reported Amazon category rank and ASIN crosswalk",
+          "evidence": "Reports ASIN B09HSWBTN4 as Cuisinart TOA-70NAS Stainless Steel and Amazon Best Seller No. 2 in Air Fryer Ovens at 12:41 ET Dec 18. Third-party rank report, not direct authorized Amazon verification, unit sales or a sales estimate."
+        },
+        {
+          "url": "https://www.goodhousekeeping.com/what-to-buy/kitchen-products/g71615679/best-air-fryer-toaster-oven/",
+          "publisher": "Good Housekeeping",
+          "update_date": "2026-11-05",
+          "access_date": "2026-12-18",
+          "evidence_type": "independent editorial testing",
+          "evidence": "Nov 5, 2026 roundup named Cuisinart TOA-70 Best Overall after testing 24+ pounds of chicken wings and multiple air-fryer toaster ovens. Notes quick preheating and even cooking; accessories not dishwasher-safe and cooks faster than expected."
+        },
+        {
+          "url": "https://www.americastestkitchen.com/equipment-reviews/2075-air-fryer-toaster-ovens",
+          "publisher": "America's Test Kitchen",
+          "update_date": "2026-08-05",
+          "access_date": "2026-12-18",
+          "evidence_type": "independent editorial category testing",
+          "evidence": "Aug 5, 2026 category review named Breville Smart Oven Air Fryer Pro its winner. Category comparison context, not a positive TOA-70 endorsement; highlights capacity and cleaning trade-offs."
+        },
+        {
+          "url": "https://www.rtings.com/toaster-oven/reviews/cuisinart/air-fryer-toa-70",
+          "publisher": "RTINGS.com",
+          "update_date": "2026-05-14",
+          "access_date": "2026-12-18",
+          "evidence_type": "model-specific independent testing",
+          "evidence": "RTINGS updated its TOA-70 review May 14, 2026; describes decent mixed-use and good air-frying, but notes it cannot fit a 9 x 13-inch pan and is slow at toasting."
+        },
+        {
+          "url": "https://www.cuisinart.com/air-fryer-toaster-oven-with-grill/TOA-70NAS.html",
+          "publisher": "Cuisinart",
+          "update_date": "not stated",
+          "access_date": "2026-12-18",
+          "evidence_type": "manufacturer specifications",
+          "evidence": "Official page identifies TOA-70NAS Stainless Steel, 0.6 cu. ft., eight functions, 1800W, 60-minute timer, 3-pound air-fry capacity and included oven rack, baking pan, air-fryer basket and dual-sided grill/griddle plate."
+        }
+      ],
+      "demand_evidence": {
+        "reported_category_rank": "#2 in Air Fryer Ovens, BasketPrice snapshot 2026-12-18 12:41 ET",
+        "independent_editorial_signal": "Good Housekeeping named TOA-70 Best Overall Nov 5, 2026; RTINGS has separate model-specific testing updated May 14, 2026.",
+        "estimated_sales": "Not used.",
+        "actual_units": "Unknown; no verified actual unit count found.",
+        "trend": "No reliable ASIN-specific rising-rank history confirmed."
+      },
+      "score": {
+        "framework": "Demand 25%; audience fit 25%; purchase intent 20%; content gap 15%; affiliate/editorial suitability 15%.",
+        "factors": {
+          "demand": {
+            "weight": 0.25,
+            "score": 4.7
+          },
+          "audience_fit": {
+            "weight": 0.25,
+            "score": 4.5
+          },
+          "purchase_intent": {
+            "weight": 0.2,
+            "score": 4.5
+          },
+          "content_gap": {
+            "weight": 0.15,
+            "score": null,
+            "status": "unknown; no organic top-ten SERP/content-gap audit performed"
+          },
+          "affiliate_editorial_suitability": {
+            "weight": 0.15,
+            "score": 4.2
+          }
+        },
+        "known_weighted_contribution": 3.83,
+        "total_score_interval": {
+          "minimum": 3.83,
+          "maximum": 4.58
+        },
+        "scale": "5-point scale; interval preserves unknown content-gap component and is not a conversion forecast."
+      },
+      "confidence": "Medium",
+      "kff_microsite_match": {
+        "url": null,
+        "status": "No relevant exact air-fryer/toaster-oven microsite confirmed in fetched product catalog.",
+        "destination_match": "No existing matching microsite confirmed."
+      },
+      "pinterest_pin": {
+        "title": "Cuisinart TOA-70 Air Fryer Toaster Oven: What to Know Before Buying",
+        "description": "Comparing an air fryer toaster oven with a basket-style air fryer? See what the Cuisinart TOA-70NAS is designed to do, the included cooking accessories, countertop footprint and cleanup trade-offs before choosing a model. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/cuisinart-toa-70-air-fryer-toaster-oven/",
+        "destination_status": "pending_until_matching_site_page_exists",
+        "board": "Small Kitchen Appliances Worth the Counter Space",
+        "image_brief": "Original KFF vertical photography of the verified TOA-70NAS Stainless Steel unit, actual rack, air-fry basket, baking pan and reversible grill/griddle plate. Include counter footprint and food close-up. Photograph only a physically verified unit; otherwise use a commissioned/licensed generic scene marked illustrative. No competitor images."
+      },
+      "three_minute_video_angle": {
+        "title": "Basket Air Fryer or Cuisinart TOA-70? The Countertop Space and Cleanup Test",
+        "timeline": [
+          {
+            "time": "0:00–0:20",
+            "shot": "Frame the buyer decision: multifunction countertop oven or dedicated basket air fryer."
+          },
+          {
+            "time": "0:20–0:50",
+            "shot": "Show exact model label, dimensions, controls and included accessories."
+          },
+          {
+            "time": "0:50–1:25",
+            "shot": "Compare a measured batch of wings or fries against basket-air-fryer workflow; record time and browning without assuming a winner."
+          },
+          {
+            "time": "1:25–2:00",
+            "shot": "Demonstrate toast and a small bake/reheat task."
+          },
+          {
+            "time": "2:00–2:35",
+            "shot": "Show cleanup of basket, pan and grill plate; measure counter clearance and storage footprint."
+          },
+          {
+            "time": "2:35–3:00",
+            "shot": "Balanced verdict: choose it if several oven functions will be used; skip if easy cleanup or compact storage dominates."
+          }
+        ],
+        "production_hold": "No first-person performance, noise, cleaning or time claims until KFF tests the exact verified unit."
+      }
+    }
+  ]
+}
