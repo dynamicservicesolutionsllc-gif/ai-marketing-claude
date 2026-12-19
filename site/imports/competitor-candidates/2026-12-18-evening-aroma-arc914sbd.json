@@ -1,0 +1,159 @@
+{
+  "batch_date": "2026-12-18",
+  "batch": "evening",
+  "market": "US",
+  "candidates": [
+    {
+      "name": "AROMA Digital Rice Cooker, 4-Cup (Uncooked) / 8-Cup (Cooked), Steamer, Grain Cooker, Multicooker, 2 Qt, Stainless Steel Exterior, ARC-914SBD",
+      "asin": "B007WQ9YNO",
+      "amazon_url": "https://www.amazon.com/dp/B007WQ9YNO",
+      "amazon_verification": "needs_amazon_verification",
+      "variant": "Model ARC-914SBD; stainless-steel exterior; 4 supplied rice-cup uncooked / up to 8 cups cooked (2 Qt); Silver. Manufacturer model page/support article confirm the model and functions. Secondary public product records map ASIN B007WQ9YNO to ARC-914SBD; exact Amazon variation, seller and current offer not authorized/directly verified.",
+      "category": "appliances",
+      "subcategory": "countertop-cooking",
+      "purpose": "Compact digital rice and grain multicooker with white-rice, brown-rice, steam and Flash Rice programs, delay timer and automatic keep-warm; steam tray allows vegetables or protein to cook above the rice.",
+      "audience_fit": "Small households and meal-preppers who want a compact, inexpensive rice/grain cooker with basic automation and a steam-tray workflow, and who can accept batch-size and texture limitations.",
+      "buying_objections": [
+        "Bon Appétit’s 2026 testing explicitly did not recommend this model: small-batch long-grain white rice performed well, but larger batches became gummy/mushy and brown-rice cooking leaked starchy water.",
+        "America’s Test Kitchen also reported inconsistent texture at larger batch sizes and small starchy-water leaks during brown-rice cooking.",
+        "The 8-cup cooked capacity may be too small for larger families or bulk meal prep.",
+        "The exact inner-pot material/coating for the currently marketed model revision is not fully settled in the manufacturer’s current model-specific support release; do not repeat older nonstick or newer ceramic claims without matching the physical unit.",
+        "Aroma’s included rice measuring cup is not a standard US measuring cup; buyers need to follow the supplied cup and inner-pot markings."
+      ],
+      "sources": [
+        {
+          "url": "https://www.basketprice.com/sale/rice-cooker",
+          "publisher": "BasketPrice",
+          "update_date": "2026-12-18",
+          "access_date": "2026-12-18",
+          "evidence_type": "third-party reported Amazon category rank snapshot",
+          "evidence": "BasketPrice's Dec 18, 2026 rice-cooker bestseller page lists AROMA Digital Rice Cooker ARC-914SBD as No. 1 in Rice Cookers at 3:49 AM ET. This is a reported category rank, not actual unit sales or a sales estimate."
+        },
+        {
+          "url": "https://www.getfindsy.com/deals/aroma-digital-rice-cooker-4-cup-uncooked-8-cup-cooked-steamer-grain-b007wq9yno",
+          "publisher": "Getfindsy",
+          "update_date": "2026-12-09",
+          "access_date": "2026-12-18",
+          "evidence_type": "secondary ASIN/model identity crosswalk",
+          "evidence": "Identifies ASIN B007WQ9YNO with model ARC-914SBD and exact 4-cup uncooked/8-cup cooked title. This does not verify the Amazon page, current offer or selected variation."
+        },
+        {
+          "url": "https://www.bonappetit.com/story/best-rice-cookers",
+          "publisher": "Bon Appétit",
+          "update_date": "2026-09 (page indexed 2026-09; exact day not exposed in snippet)",
+          "access_date": "2026-12-18",
+          "evidence_type": "independent editorial testing",
+          "evidence": "Bon Appétit reports testing 41 rice cookers and specifically lists the Aroma ARC-914SBD among models it does not recommend, citing gummy/mushy large-batch rice and starchy-water leakage during brown-rice cooking."
+        },
+        {
+          "url": "https://www.americastestkitchen.com/equipment-reviews/2328-rice-cookers",
+          "publisher": "America's Test Kitchen",
+          "update_date": "2025-09 (page indexed 1.2 years ago; current update date not exposed)",
+          "access_date": "2026-12-18",
+          "evidence_type": "independent editorial testing",
+          "evidence": "ATK's model-specific ARC-914SBD test notes good small-batch long-grain rice but gummy/mushy results for larger batches, difficult-to-read measurement lines and small starchy-water leaks during brown-rice cooking."
+        },
+        {
+          "url": "https://aromaco.com/products/digital-rice-grain-multicooker-arc-914sbd",
+          "publisher": "Aroma Housewares",
+          "update_date": "not stated",
+          "access_date": "2026-12-18",
+          "evidence_type": "manufacturer specifications",
+          "evidence": "Official product page confirms model ARC-914SBD, 8-cup cooked/2 Qt capacity, digital controls, white/brown rice, steam and Flash Rice programs, delay timer, keep-warm, steam tray, rice cup and spatula. Current page describes a ceramic-coated pot; separate model-specific support article withholds material confirmation, so coating claim is not used."
+        },
+        {
+          "url": "https://aromahousewares.zendesk.com/hc/en-us/articles/56001685656219-ARC-914SBD-Specifications-And-Rice-Capacity",
+          "publisher": "Aroma Housewares Support",
+          "update_date": "2026-09-21",
+          "access_date": "2026-12-18",
+          "evidence_type": "manufacturer model-specific identity and capacity",
+          "evidence": "Support article updated September 21, 2026 confirms ARC-914SBD, stainless exterior, 4 supplied rice cups uncooked/8 cups cooked, 2 Qt, functions and one-year warranty; explicitly withholds inner-pot coating/material pending confirmation."
+        }
+      ],
+      "demand_evidence": {
+        "reported_category_rank": "#1 in Rice Cookers, BasketPrice snapshot Dec 18, 2026 at 3:49 AM ET.",
+        "independent_editorial_signal": "Bon Appétit tested 41 rice cookers and did not recommend this model; America's Test Kitchen independently documents batch-size and leakage limitations.",
+        "estimated_sales": "Not used.",
+        "actual_units": "Unknown; no verified actual unit count found.",
+        "ratings_reviews": "Secondary price-history page reports 65,541 reviews and 4.4/5, checked Dec 15, 2026; not used as sales evidence and not independently verified against Amazon.",
+        "rank_vs_sales": "Category rank is a list position, not units sold. No unit-sales estimate is used."
+      },
+      "score": {
+        "framework": "Demand 25%; audience fit 25%; purchase intent 20%; content gap 15%; affiliate/editorial suitability 15%.",
+        "factors": {
+          "demand": {
+            "weight": 0.25,
+            "score": 4.8
+          },
+          "audience_fit": {
+            "weight": 0.25,
+            "score": 4.2
+          },
+          "purchase_intent": {
+            "weight": 0.2,
+            "score": 3.7
+          },
+          "content_gap": {
+            "weight": 0.15,
+            "score": null,
+            "status": "unknown; no organic top-ten SERP/content-gap audit performed"
+          },
+          "affiliate_editorial_suitability": {
+            "weight": 0.15,
+            "score": 3.8
+          }
+        },
+        "known_weighted_contribution": 3.56,
+        "total_score_interval": {
+          "minimum": 3.56,
+          "maximum": 4.31
+        },
+        "scale": "5-point opportunity scale; interval preserves unknown content-gap component and is not a conversion forecast. Editorial suitability reflects an honest limitations-led comparison, not an endorsement."
+      },
+      "confidence": "Medium",
+      "kff_microsite_match": {
+        "url": null,
+        "status": "No relevant rice-cooker microsite confirmed in the current product catalog.",
+        "destination_match": "New product-specific /picks page required; no live page asserted."
+      },
+      "pinterest_pin": {
+        "title": "AROMA ARC-914SBD Rice Cooker: What 2026 Testing Revealed",
+        "description": "Considering the AROMA ARC-914SBD rice cooker? Compare its compact 8-cup cooked capacity and built-in steam tray with independent test findings on batch size, rice texture and cleanup before deciding if it fits your kitchen. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/aroma-arc-914sbd-rice-cooker/",
+        "destination_status": "pending_until_matching_site_page_exists",
+        "board": "Small Kitchen Appliances Worth the Counter Space",
+        "image_brief": "Original KFF vertical photograph of the exact ARC-914SBD unit and its included steam tray, measuring cup and spatula; pair with clearly labeled small-batch and larger-batch cooked-rice comparison made using the verified unit. Do not use competitor images or imply the test was performed unless KFF physically tests it."
+      },
+      "three_minute_video_angle": {
+        "title": "AROMA 8-Cup Rice Cooker: A Bestseller With a Big-Batch Catch",
+        "timeline": [
+          {
+            "time": "0:00–0:20",
+            "shot": "Open with the question: does a highly ranked budget rice cooker perform consistently at every batch size?"
+          },
+          {
+            "time": "0:20–0:50",
+            "shot": "Identify exact ARC-914SBD model, 2 Qt/8-cup cooked capacity, included steam tray and controls."
+          },
+          {
+            "time": "0:50–1:25",
+            "shot": "Show controlled small-batch versus larger-batch white-rice tests using the supplied cup and manual ratios; record texture without generalizing beyond tested batches."
+          },
+          {
+            "time": "1:25–2:00",
+            "shot": "Test brown rice and document any condensation or starchy-water leakage; clean-up shown honestly."
+          },
+          {
+            "time": "2:00–2:35",
+            "shot": "Demonstrate delay timer, keep-warm and simultaneous steaming workflow; measure counter footprint."
+          },
+          {
+            "time": "2:35–3:00",
+            "shot": "Balanced verdict: identify the batch sizes and use cases that fit, and who should choose a better-performing alternative."
+          }
+        ],
+        "production_hold": "No first-person test claims until KFF physically tests the exact verified model. Clearly attribute prior editorial test results."
+      }
+    }
+  ]
+}
