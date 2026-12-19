@@ -1,0 +1,92 @@
+{
+  "batch": "2026-12-19-afternoon",
+  "access_date": "2026-12-19",
+  "candidate": {
+    "exact_product_name": "GreenPan Valencia Pro 2 Piece (10\" & 12\") Ceramic Nonstick Skillet Set",
+    "asin": "B074CVYF4N",
+    "variant": "Gray; 10-inch and 12-inch two-piece frypan set; manufacturer SKU CC000673-001. Public secondary product records associate this ASIN with that model and set. Amazon offer/variation not directly confirmed; needs_amazon_verification.",
+    "category": "cookware / ceramic nonstick skillets",
+    "sources": [
+      {
+        "url": "https://www.bonappetit.com/story/top-sold-products-2026",
+        "updated": "2026-12-17",
+        "evidence": "Bon Appétit identifies GreenPan Valencia Pro 2 Piece (10-inch and 12-inch) ceramic nonstick skillet set as its top-selling product of 2026 among BA readers. Publisher-specific sales signal; not Amazon units."
+      },
+      {
+        "url": "https://www.outletpicks.com/deals/greenpan-valencia-pro-2-piece-10-12-ceramic-nonstick-skillet-set-b074cvyf4n",
+        "updated": "2026-12-01",
+        "evidence": "Secondary product tracker associates ASIN B074CVYF4N with exact 10-inch/12-inch GreenPan Valencia Pro set and reports #36 in Skillets on Amazon, last seen Dec 1, 2026. This is third-party rank evidence, not live rank or sales."
+      },
+      {
+        "url": "https://www.bonappetit.com/story/best-nonstick-pans",
+        "updated": "2026-10 (page indexed as updated 2 months before access)",
+        "evidence": "Bon Appétit reports years of testing and names GreenPan Valencia Pro its best overall nonstick pan; notes comfortable handle, induction compatibility, oven rating and good conductivity, while warning ceramic nonstick wears over time."
+      },
+      {
+        "url": "https://www.greenpan.us/products/valencia-pro-ceramic-non-stick-2-piece-open-frypan-set-10-and-12-inch",
+        "updated": "not stated on retrieved page; accessed 2026-12-19",
+        "evidence": "Manufacturer page confirms 10-inch and 12-inch set, hard-anodized aluminum body, ceramic nonstick, induction base, oven safety to 600°F, hand-washing recommendation and SKU CC000673-001."
+      },
+      {
+        "url": "https://pricehistory.app/p/greenpan-valencia-pro-hard-anodized-healthy-ceramic-R1TXSE2h",
+        "updated": "not stated; page accessed 2026-12-19",
+        "evidence": "Secondary product identity cross-reference records Amazon store product code B074CVYF4N, GreenPan, Valencia Pro Hard Anodized, gray, model CC000673-001 and 10-inch/12-inch set."
+      }
+    ],
+    "evidence": {
+      "demand": "Bon Appétit's Dec 17, 2026 year-end roundup identifies the 10-inch/12-inch Valencia Pro set as its top-selling product of 2026 among its readers. OutletPicks' Dec 1, 2026 Amazon-linked snapshot reports #36 in Skillets for ASIN B074CVYF4N. The publisher sales signal and secondary category rank are distinct imperfect indicators; neither is an audited unit-sales figure.",
+      "sales_estimates": "Not used. Actual Amazon units sold unknown.",
+      "verified_specs": "GreenPan manufacturer confirms the 10-inch and 12-inch set and SKU CC000673-001. A secondary Amazon product record associates the ASIN with that SKU and gray variant. Amazon product page, live offer and exact child variation remain needs_amazon_verification.",
+      "audience_fit": "Home cooks replacing two frequently used skillets; buyers wanting an induction-compatible ceramic nonstick option; households needing a smaller pan for eggs and a larger pan for family portions.",
+      "objections": "Ceramic nonstick performance degrades with time; BA cautions against metal utensils and dishwasher use despite some manufacturer compatibility claims. Buyers should compare 1-year editorial warranty reporting against current manufacturer warranty terms, verify the actual 10/12-inch set, and understand that coated pans are not lifetime cookware.",
+      "weighted_score": {
+        "demand": {
+          "weight": 0.25,
+          "score": 4.6
+        },
+        "audience_fit": {
+          "weight": 0.25,
+          "score": 4.5
+        },
+        "purchase_intent": {
+          "weight": 0.2,
+          "score": 4.3
+        },
+        "content_gap": {
+          "weight": 0.15,
+          "score": null,
+          "reason": "Organic top-ten SERP/content-gap audit not completed."
+        },
+        "affiliate_editorial_suitability": {
+          "weight": 0.15,
+          "score": 4.2
+        },
+        "known_weighted_contribution": 3.765,
+        "maximum_if_unknown_component_scores_5": 4.515
+      },
+      "confidence": "Medium",
+      "amazon_verification": "needs_amazon_verification"
+    },
+    "pinterest": {
+      "title": "GreenPan Valencia Pro 10” & 12” Skillet Set: What to Know",
+      "description": "Considering the GreenPan Valencia Pro skillet set? Compare the 10-inch and 12-inch pans, induction compatibility, oven-use guidance and the long-term trade-offs of ceramic nonstick before choosing cookware for everyday meals. #ad As an Amazon Associate I earn from qualifying purchases.",
+      "destination": "https://kitchenfindsfavorites.com/picks/greenpan-valencia-pro-10-12-skillet-set/",
+      "destination_status": "pending_matching_site_page",
+      "board": "Cookware & Kitchen Essentials",
+      "image_brief": "Create original KFF vertical photography of the verified gray 10-inch and 12-inch pans side by side, with a simple size comparison and everyday cooking setup. Use a KFF-owned physical sample or separately licensed image; no competitor images."
+    },
+    "three_minute_video": {
+      "title": "GreenPan Valencia Pro Review: How Long Does Ceramic Nonstick Stay Nonstick?",
+      "beats": [
+        "0:00–0:20 — Introduce the 10-inch/12-inch two-pan buying decision and why buyers choose ceramic nonstick.",
+        "0:20–0:50 — Confirm the exact CC000673-001 model, gray finish and both pan diameters.",
+        "0:50–1:25 — Demonstrate eggs in the 10-inch pan and a larger sauté in the 12-inch pan using controlled, manufacturer-recommended heat.",
+        "1:25–2:00 — Show induction compatibility, handle feel and oven-use limits without exceeding safe guidance.",
+        "2:00–2:35 — Explain care: avoid metal utensils, prefer hand washing, and discuss coating wear honestly.",
+        "2:35–3:00 — Recommend who benefits from the pair and who should choose uncoated stainless, carbon steel or cast iron instead."
+      ],
+      "production_hold": "No first-person performance, durability or safety claims until KFF tests the exact set. Do not imply ceramic coating lasts indefinitely."
+    }
+  },
+  "disposition": "provisional_research_handoff_only"
+}
