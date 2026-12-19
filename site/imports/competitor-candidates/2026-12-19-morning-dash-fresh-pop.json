@@ -56,8 +56,8 @@
           "weight": 0.15,
           "score": 3.9
         },
-        "known_weighted_contribution": 3.405,
-        "maximum_if_unknown_component_scores_5": 4.155
+        "known_weighted_contribution": 3.635,
+        "maximum_if_unknown_component_scores_5": 4.385
       },
       "confidence": "Medium",
       "amazon_verification": "needs_amazon_verification"
