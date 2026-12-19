@@ -1,0 +1,87 @@
+{
+  "batch": "2026-12-19-morning",
+  "access_date": "2026-12-19",
+  "candidate": {
+    "exact_product_name": "bella Fits-Anywhere 2-Slice Slim Toaster, Oatmilk",
+    "asin": "B0CYJBB2JQ",
+    "variant": "Oatmilk finish; single-slot, two-slice Fits-anywhere slim toaster. Public retailer/deal URL exposes this ASIN and color; exact Amazon offer and variant remain needs_amazon_verification.",
+    "category": "small kitchen appliances / toasters",
+    "sources": [
+      {
+        "url": "https://top50kitchen.com/category/small-appliances/",
+        "updated": "2026-12-17",
+        "evidence": "Top 50 Kitchen reports bella Fits-Anywhere 2-Slice Slim Toaster at #1 in its small-appliance selection and #2 on Amazon's Small Appliances best-seller list, with 24,503 reviews observed Dec 17. This is product-family rank evidence, not proof of the Oatmilk ASIN's separate rank."
+      },
+      {
+        "url": "https://www.rtings.com/toaster/reviews/bella/2-slice-slim",
+        "updated": "2026-08-10 (review initially published 2026-05-11)",
+        "evidence": "RTINGS tested the bella 2-Slice Slim and reported mediocre everyday-use performance; simple shade control and cancel button, but no frozen or bagel-specific modes."
+      },
+      {
+        "url": "https://bellakitchenware.com/shop/products/2-slice-slim-toaster/",
+        "updated": "not stated on retrieved page; accessed 2026-12-19",
+        "evidence": "Manufacturer confirms Oatmilk color, one long slot accommodating two slices side by side, six shade settings, high-lift lever, removable crumb catcher, cord storage and 3.5-inch slim profile."
+      },
+      {
+        "url": "https://slickdeals.net/f/20311773-bella-fits-anywhere-2-slice-slim-toaster-long-slot-extra-wide-oatmilk-18-74",
+        "updated": "2026-11-15",
+        "evidence": "Public Amazon product link in a deal post exposes ASIN B0CYJBB2JQ and Oatmilk variant. Not used as sales evidence."
+      }
+    ],
+    "evidence": {
+      "demand": "Top 50 Kitchen's Dec 17 snapshot reports the bella Fits-Anywhere 2-Slice Slim Toaster #2 on Amazon's Small Appliances list and 24,503 reviews for the product family. The review count and rank are imperfect secondary signals, not units sold or verified for this individual color ASIN.",
+      "sales_estimates": "Not used; actual units sold unknown.",
+      "verified_specs": "Manufacturer confirms Oatmilk product family and features; public retailer link associates Oatmilk with ASIN B0CYJBB2JQ. Exact Amazon listing/offer remains needs_amazon_verification.",
+      "audience_fit": "Small-kitchen owners, apartment residents, and people who regularly toast long sourdough or bakery slices and need a narrow countertop footprint.",
+      "objections": "RTINGS found mediocre everyday-use performance; no frozen or bagel mode; single long slot may brown ends unevenly; check slot length and width for thick bread; limited feature set compared with conventional two-slot toasters.",
+      "weighted_score": {
+        "demand": {
+          "weight": 0.25,
+          "score": 4.4
+        },
+        "audience_fit": {
+          "weight": 0.25,
+          "score": 4.6
+        },
+        "purchase_intent": {
+          "weight": 0.2,
+          "score": 4
+        },
+        "content_gap": {
+          "weight": 0.15,
+          "score": null,
+          "reason": "Organic top-ten SERP audit not completed"
+        },
+        "affiliate_editorial_suitability": {
+          "weight": 0.15,
+          "score": 3.9
+        },
+        "known_weighted_contribution": 3.635,
+        "maximum_if_unknown_component_scores_5": 4.385
+      },
+      "confidence": "Medium",
+      "amazon_verification": "needs_amazon_verification"
+    },
+    "pinterest": {
+      "title": "bella Fits-Anywhere Slim Toaster Review: Does It Save Counter Space?",
+      "description": "Need a toaster for a narrow kitchen counter? The bella Fits-Anywhere slim toaster uses one long slot for two slices side by side. See the space-saving dimensions, independent test findings and the missing bagel and frozen settings before choosing it. #ad As an Amazon Associate I earn from qualifying purchases.",
+      "destination": "https://kitchenfindsfavorites.com/picks/bella-fits-anywhere-slim-toaster-oatmilk/",
+      "destination_status": "pending_matching_site_page",
+      "board": "Small Kitchen Appliances Worth the Counter Space",
+      "image_brief": "Original vertical KFF photography of the verified Oatmilk toaster beside a measuring tape and two slices of long bakery bread. Show the narrow profile and one-slot layout; no competitor imagery."
+    },
+    "three_minute_video": {
+      "title": "A Slim Toaster for Small Kitchens — What Does bella Give Up to Save Space?",
+      "beats": [
+        "0:00–0:20 — Show the counter-space problem and introduce the single-long-slot design.",
+        "0:20–0:50 — Verify Oatmilk finish, dimensions and slot layout.",
+        "0:50–1:25 — Test two standard slices side by side and a long bakery slice.",
+        "1:25–2:00 — Compare browning across the slot and test shade controls.",
+        "2:00–2:35 — Demonstrate high-lift lever, crumb tray and cord storage.",
+        "2:35–3:00 — Explain who should buy it and who needs bagel/frozen settings or more consistent everyday performance."
+      ],
+      "production_hold": "No first-person test claims until KFF tests the exact Oatmilk unit."
+    }
+  },
+  "disposition": "provisional_research_handoff_only"
+}
