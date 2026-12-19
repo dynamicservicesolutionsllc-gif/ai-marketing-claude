@@ -1,0 +1,107 @@
+{
+  "batch": "2026-12-19-morning",
+  "accessed": "2026-12-19",
+  "candidates": [
+    {
+      "name": "Dash Fresh Pop Popcorn Maker, 16-Cup Hot Air Popper, Lavender",
+      "asin": "B0F184STPM",
+      "variant": "Lavender, 16-cup hot-air popper; manufacturer family/model DAPP150V2. Amazon ASIN-to-variant association supported by public third-party listing, not verified through authorized Amazon access.",
+      "category": "small kitchen appliances / popcorn poppers",
+      "sources": [
+        {
+          "url": "https://avahit.com/p/dash-fresh-pop-popcorn-maker-16-cup-hot-air-b0f184stpm",
+          "updated": "2026-12-10",
+          "evidence": "Public product page exposes ASIN B0F184STPM, names Lavender variant, and reports #1 in Popcorn Poppers. Rank is a third-party snapshot, not unit sales."
+        },
+        {
+          "url": "https://www.foodnetwork.com/how-to/packages/shopping/product-reviews/best-popcorn-machines",
+          "updated": "2026-02-05",
+          "evidence": "Food Network tested popcorn machines and named Dash Fresh Pop Best Overall; observed kernel spillage when adding kernels, while finding strong popping performance."
+        },
+        {
+          "url": "https://bydash.com/products/fresh-pop-popcorn-maker",
+          "updated": "date not stated on retrieved page",
+          "evidence": "Manufacturer confirms 16-cup capacity, hot-air/no-oil operation, one-touch control, measuring cup/butter-melting tray, 1400W, dimensions and DAPP150V2 family SKU."
+        },
+        {
+          "url": "https://petervonpanda.com/2026/12/08/dash-fresh-pop-popcorn-maker-worth-it/",
+          "updated": "2026-12-08",
+          "evidence": "Recent secondary review summarizes 16-cup capacity and reports common objections including unpopped kernels and durability complaints; it is not treated as unit-sales evidence."
+        }
+      ],
+      "evidence": {
+        "demand": "Third-party Avahit listing accessed 2026-12-19 reports #1 in Popcorn Poppers on its product page and last Amazon offer observation Dec 10, 2026. This is category-rank evidence, not sales volume. No actual unit sales independently verified.",
+        "sales_estimates": "Not used.",
+        "verified_specs": "Manufacturer confirms DAPP150V2 family specifications; exact Amazon ASIN/variant mapping remains needs_amazon_verification.",
+        "audience_fit": "Apartment and dorm residents, small households, movie-night snack makers and buyers wanting a compact hot-air popper without stovetop oil handling.",
+        "objections": "Food Network observed kernel spillage while loading; hot-air popcorn may need seasoning added afterward; check unpopped-kernel rate, serving-size expectations, chute/bowl alignment, cleaning and long-term durability.",
+        "score": {
+          "demand": {
+            "weight": 0.25,
+            "score": 4.5
+          },
+          "audience_fit": {
+            "weight": 0.25,
+            "score": 4.3
+          },
+          "purchase_intent": {
+            "weight": 0.2,
+            "score": 4.2
+          },
+          "content_gap": {
+            "weight": 0.15,
+            "score": null,
+            "reason": "Organic top-ten SERP audit not completed"
+          },
+          "affiliate_editorial_suitability": {
+            "weight": 0.15,
+            "score": 4
+          },
+          "known_weighted_contribution": 3.64,
+          "maximum_if_unknown_component_scores_5": 4.39
+        },
+        "confidence": "Medium",
+        "amazon_verification": "needs_amazon_verification"
+      },
+      "pinterest": {
+        "title": "Dash Fresh Pop Popcorn Maker Review: 16-Cup Hot-Air Popper",
+        "description": "Thinking about a compact popcorn maker for movie night? See what the Dash Fresh Pop's 16-cup hot-air design includes, plus independent testing notes on loading spills and what to check about unpopped kernels before choosing one. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/dash-fresh-pop-popcorn-maker-16-cup/",
+        "destination_status": "pending_matching_site_page",
+        "board": "Small Kitchen Gadgets We Love",
+        "image_brief": "Original vertical KFF photography of the verified Lavender unit, kernels being measured, the popper in operation and finished popcorn in a bowl. Show actual product only after exact unit verification; no competitor images."
+      },
+      "video_angle": {
+        "title": "Dash Fresh Pop: Does a 16-Cup Popper Make Movie Night Easier?",
+        "duration_seconds": 180,
+        "beats": [
+          {
+            "time": "0:00-0:20",
+            "scene": "Hook: compare the convenience promise of hot-air popping with stovetop cleanup."
+          },
+          {
+            "time": "0:20-0:50",
+            "scene": "Show verified model, cup, top butter tray and bowl placement."
+          },
+          {
+            "time": "0:50-1:25",
+            "scene": "Run a measured batch and capture loading, popping and chute behavior."
+          },
+          {
+            "time": "1:25-2:00",
+            "scene": "Count unpopped kernels and assess seasoning/butter workflow."
+          },
+          {
+            "time": "2:00-2:35",
+            "scene": "Show cleanup, counter footprint and realistic batch serving."
+          },
+          {
+            "time": "2:35-3:00",
+            "scene": "Verdict: best fit, limitations and who should choose another popcorn method."
+          }
+        ],
+        "production_hold": "No first-person performance claims until KFF tests the exact verified Lavender unit."
+      }
+    }
+  ]
+}
