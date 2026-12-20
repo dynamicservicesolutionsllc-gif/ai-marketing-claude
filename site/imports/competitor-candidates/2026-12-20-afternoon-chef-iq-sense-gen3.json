@@ -1,0 +1,109 @@
+{
+  "batch": "2026-12-20-afternoon",
+  "market": "US",
+  "accessDate": "2026-12-20",
+  "candidates": [
+    {
+      "name": "CHEF iQ Sense Smart Wireless Meat Thermometer (2025 Gen 3, 1 Probe, Dark Smoke)",
+      "asin": "B0DZF2ZM19",
+      "variant": "One-probe Gen 3 package, Dark Smoke; manufacturer hardware model CQ60-1C-Z1-E. Manufacturer page confirms one-probe and Dark Smoke options; secondary ASIN crosswalk associates B0DZF2ZM19 with that model. Amazon offer, seller and selected variation are not authorized/directly verified; needs_amazon_verification.",
+      "category": "kitchen gadgets / wireless meat thermometers",
+      "purpose": "Wireless leave-in cooking probe with charging/relay hub and companion app for monitoring internal and ambient temperatures, cook progress, alerts and resting without staying beside the grill or oven.",
+      "audienceFit": "Home cooks and grillers making larger cuts, smoking or roasting who value remote monitoring and guided app workflows; less suitable for quick spot-checks or shoppers who dislike charging hardware and companion apps.",
+      "objections": [
+        "One probe only; buyers cooking multiple cuts or zones may need a multi-probe package.",
+        "Requires a charged probe/hub and companion app; the probe remains broadcasting when out of its hub, so storage/charging habits matter.",
+        "Wireless range and connection depend on the hub, home Wi-Fi and phone/app workflow; do not assume unlimited range without testing the user's setup.",
+        "High ambient-heat rating is not the same as allowable internal food temperature; follow the manual and cooking guidance.",
+        "No independent Gen 3 accuracy or durability test was located; earlier-generation tests cannot establish Gen 3 performance."
+      ],
+      "demandEvidence": "ParseShelf's US Amazon Kitchen Utensils & Gadgets snapshot updated 2026-12-20 records this ASIN at category rank #12 and shows 2,390 reviews / 4.2 rating on its snapshot. These are third-party observed rank and attributed listing engagement signals, not unit sales. Actual units sold are unknown; no sales estimate used.",
+      "sources": [
+        {
+          "url": "https://parseshelf.com/best-sellers/kitchen/289754-kitchen-utensils-and-gadgets/",
+          "updateDate": "2026-12-20",
+          "accessDate": "2026-12-20",
+          "evidence": "ParseShelf recorded B0DZF2ZM19 at #12 in the US Amazon Kitchen Utensils & Gadgets Top 100; snapshot shows 2,390 reviews and 4.2 rating. Rank/review snapshot, not units sold."
+        },
+        {
+          "url": "https://chefiq.com/products/iq-sense?variant=42094941405259",
+          "updateDate": "not stated",
+          "accessDate": "2026-12-20",
+          "evidence": "Manufacturer page confirms iQ Sense model CQ60-1C-Z1-E, one-probe configuration and Dark Smoke color, plus five sensors (four internal and one ambient), Wi-Fi/Bluetooth hub, USB-C charging, probe dimensions and operating specifications."
+        },
+        {
+          "url": "https://pricehistory.app/p/chef-iq-sense-smart-wireless-meat-thermometer-xHqjTIyp",
+          "updateDate": "page observed 2026-12-17 (search crawl 3 days before 2026-12-20)",
+          "accessDate": "2026-12-20",
+          "evidence": "Secondary public product record cross-references Amazon ASIN B0DZF2ZM19 to CHEF iQ Sense Gen 3, model CQ60-1C-Z1-E, black/Dark Smoke. Used for ASIN/model identity only, not rank or unit sales."
+        },
+        {
+          "url": "https://arepeat.com/reviews/chef-iq-sense-smart-wireless-meat-thermometer/",
+          "updateDate": "2026-11-13",
+          "accessDate": "2026-12-20",
+          "evidence": "Dated editorial review of the one-probe 2025 Gen 3 package. It explicitly notes that the earlier-generation Tom's Guide test cannot establish Gen 3 accuracy/durability and that representative exact-Gen3 owner evidence was limited; no independent Gen 3 accuracy test found."
+        },
+        {
+          "url": "https://chefiq.com/pages/new-iq-sense-faq",
+          "updateDate": "not stated",
+          "accessDate": "2026-12-20",
+          "evidence": "Manufacturer FAQ confirms included probe, Smart Hub and USB-C cable; charging brick excluded; probe has no off switch and broadcasts when outside the hub; Gen 3 ambient sensor max is 1,000°F."
+        }
+      ],
+      "score": {
+        "scale": "0-5",
+        "weightedKnownContribution": 3.61,
+        "unknownContentGapMaximum": 0.75,
+        "possibleRange": [
+          3.61,
+          4.36
+        ],
+        "factors": {
+          "demand": {
+            "weight": 0.25,
+            "score": 4.5
+          },
+          "audienceFit": {
+            "weight": 0.25,
+            "score": 4.2
+          },
+          "purchaseIntent": {
+            "weight": 0.2,
+            "score": 4.1
+          },
+          "contentGap": {
+            "weight": 0.15,
+            "score": "unknown"
+          },
+          "affiliateEditorialSuitability": {
+            "weight": 0.15,
+            "score": 4.1
+          }
+        }
+      },
+      "confidence": "Medium",
+      "status": "needs_amazon_verification",
+      "pin": {
+        "title": "CHEF iQ Sense Gen 3 Review: Is the One-Probe Thermometer Worth It?",
+        "description": "The CHEF iQ Sense Gen 3 is a one-probe wireless cooking thermometer with a charging hub and app monitoring. See what the Dark Smoke package includes, how remote temperature tracking works, and what to check about charging, Wi-Fi and probe count before choosing it. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/chef-iq-sense-gen-3-one-probe/",
+        "destinationStatus": "pending until matching KFF page exists",
+        "board": "Small Kitchen Gadgets We Love",
+        "imageBrief": "Original KFF vertical photo of the exact one-probe Dark Smoke kit with probe beside its charging hub and phone showing a generic, non-branded cooking-temperature layout; use KFF-owned sample photography or separately licensed assets, never competitor imagery."
+      },
+      "videoAngle": {
+        "title": "CHEF iQ Sense Gen 3: What Does a One-Probe Wireless Thermometer Actually Do?",
+        "duration": "3:00",
+        "beats": [
+          "0:00-0:20: Frame the buyer question: leave-in wireless probe versus instant-read thermometer.",
+          "0:20-0:50: Verify the one-probe Dark Smoke package and hardware code CQ60-1C-Z1-E.",
+          "0:50-1:25: Show correct probe placement in a thick roast or steak and distinguish internal from ambient sensing.",
+          "1:25-2:00: Demonstrate hub-to-phone monitoring, alerts and app workflow; do not claim range without a real test.",
+          "2:00-2:35: Cover charging, always-broadcasting probe behavior, cleaning and the one-probe limitation.",
+          "2:35-3:00: Give an honest fit verdict and identify who should choose a multi-probe or simpler instant-read alternative."
+        ],
+        "productionCondition": "Use an owned exact Gen 3 one-probe sample and verify all first-person performance claims before recording."
+      }
+    }
+  ]
+}
