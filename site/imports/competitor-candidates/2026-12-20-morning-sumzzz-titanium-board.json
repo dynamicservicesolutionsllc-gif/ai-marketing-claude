@@ -1,0 +1,92 @@
+{
+  "batch": "2026-12-20-morning",
+  "market": "US",
+  "accessDate": "2026-12-20",
+  "candidates": [
+    {
+      "asin": "B0DQG2VHKJ",
+      "name": "Titanium Cutting Board for Kitchen, Double Sided Cutting Board Sets 16”×11”",
+      "variant": "Sumzzz Titanium-01, silver, 16 x 11 inch; secondary listing evidence only; needs_amazon_verification",
+      "category": "kitchen gadgets / cutting boards",
+      "purpose": "Double-sided prep board; secondary listing snapshot describes one titanium surface and one food-grade polypropylene surface, with juice groove and garlic/ginger grinding area on the PP side.",
+      "audienceFit": "Home cooks curious about metal prep surfaces, cooks seeking a separate raw-meat and produce workflow, and shoppers attracted to a rinse-clean board with integrated prep features.",
+      "objections": [
+        "Independent material testing found titanium boards dulled knives faster than other tested materials.",
+        "Independent testing found metal boards loud and potentially slippery or unstable.",
+        "The listing describes only one side as titanium; it is not a fully titanium board.",
+        "Scratch resistance, edge safety, food-contact composition and dishwasher suitability need careful verification.",
+        "No exact-model hands-on test or official manufacturer documentation was located."
+      ],
+      "demandEvidence": "Top 50 Kitchen's December 17, 2026 public ranking lists this item at #28 on Amazon's Kitchen Utensils & Gadgets bestseller list. A secondary public listing snapshot associates ASIN B0DQG2VHKJ with Sumzzz Titanium-01, silver, 16 x 11 inches. These are rank/listing observations, not units sold. Actual unit sales are unknown; no sales estimate used.",
+      "sourceRecords": [
+        {
+          "url": "https://top50kitchen.com/",
+          "updateDate": "2026-12-17",
+          "role": "independent published category-rank snapshot; reports #28 in Kitchen Utensils & Gadgets"
+        },
+        {
+          "url": "https://saneprice.com/product/72204/titanium-cutting-board-for-kitchen-double-sided-cutting-board-sets-16-11-food-gr",
+          "updateDate": "2026-12-17 (page surfaced in current public search; exact page update date not independently stated)",
+          "role": "secondary listing snapshot for ASIN/model/size/color; not manufacturer confirmation"
+        },
+        {
+          "url": "https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/",
+          "updateDate": "2026-09-29",
+          "role": "independent comparative testing of titanium/stainless/wood/plastic boards; not this exact model"
+        }
+      ],
+      "score": {
+        "demand": {
+          "score": 4.4,
+          "weight": 0.25
+        },
+        "audienceFit": {
+          "score": 4.2,
+          "weight": 0.25
+        },
+        "purchaseIntent": {
+          "score": 4.2,
+          "weight": 0.2
+        },
+        "contentGap": {
+          "score": null,
+          "weight": 0.15
+        },
+        "affiliateEditorialSuitability": {
+          "score": 4.7,
+          "weight": 0.15
+        },
+        "knownWeightedContribution": 3.695,
+        "possibleRange": [
+          3.695,
+          4.445
+        ],
+        "confidence": "Low"
+      },
+      "verificationStatus": "needs_amazon_verification",
+      "amazonUrl": "https://www.amazon.com/dp/B0DQG2VHKJ",
+      "pinterestPin": {
+        "title": "Titanium Cutting Board Review: What Knife-Wear Tests Actually Show",
+        "description": "Thinking about a titanium cutting board? Compare its two-sided design with independent testing on knife wear, noise, stability and cleanup before choosing a prep surface. The 16 x 11 listing describes a titanium side and a polypropylene side, not an all-titanium board. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/sumzzz-titanium-cutting-board-16x11/",
+        "destinationStatus": "pending_matching_site_page",
+        "board": "Small Kitchen Gadgets We Love",
+        "imageBrief": "Create original KFF photography of a neutral silver two-sided prep board with both surfaces visible, alongside a chef knife and a wooden board for scale. Photograph an owned, exact sample only after variant verification; otherwise use a clearly labeled original illustration. Do not use competitor images."
+      },
+      "videoAngle": {
+        "title": "Titanium Cutting Boards: Better for Hygiene, Worse for Your Knives?",
+        "duration": "3 minutes",
+        "outline": [
+          "0:00–0:25 — Explain the two-sided board concept and the buying question.",
+          "0:25–0:55 — Identify the exact model, dimensions and which side is titanium versus PP (only after verification).",
+          "0:55–1:35 — Show controlled knife-use, sound and stability tests against a wood board; do not overstate results.",
+          "1:35–2:10 — Examine juice groove, garlic-grating zone and cleanup.",
+          "2:10–2:40 — Explain independent material-test findings on knife dulling, noise and slipperiness.",
+          "2:40–3:00 — Give a buyer-fit verdict and recommend a wood or plastic alternative for knife-friendly everyday prep where appropriate."
+        ],
+        "productionGate": "Exact-model physical test required before any product-specific performance claims."
+      }
+    }
+  ],
+  "batchDisposition": "One provisional candidate. No product page or offer verification; no live publishing."
+}
