@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "batch": "2026-12-19-evening",
+  "market": "US",
+  "candidates": [
+    {
+      "name": "KitchenAid 5-Speed Ultra Power Hand Mixer, KHM512, Pistachio",
+      "asin": "B0CFYVBHLP",
+      "variant": "Pistachio; manufacturer model KHM512PT; UPC 883049546193",
+      "category": "small kitchen appliances / hand mixers",
+      "amazonUrl": "https://www.amazon.com/dp/B0CFYVBHLP",
+      "sources": [
+        {
+          "url": "https://top50kitchen.com/item/kitchenaid-5-speed-ultra-power-hand-mixer-khm512/",
+          "updated": "2026-12-17",
+          "accessed": "2026-12-19",
+          "evidence": "Top 50 Kitchen reports #8 on Amazon Small Appliances best-seller list and 29,211 reviews checked Dec 17; its own curated rank was #5 overall and #4 in its small-appliance top ten. These are third-party reported ranks and attributed review-count snapshots, not unit sales."
+        },
+        {
+          "url": "https://snipbucks.com/deal/92D9074D",
+          "updated": "2026-12-08 (added date; rank snapshot date not specified)",
+          "accessed": "2026-12-19",
+          "evidence": "Public record maps ASIN B0CFYVBHLP to KHM512 Pistachio and UPC 883049546193; reports sales rank #28 and 29,125 reviews. Rank category/measurement basis not specified; treat as a separate secondary observation, not actual units."
+        },
+        {
+          "url": "https://www.kitchenaid.com/countertop-appliances/hand-mixers/hand-mixer-products/p.5-speed-ultra-power-hand-mixer.KHM512PT.html",
+          "updated": "not stated",
+          "accessed": "2026-12-19",
+          "evidence": "Manufacturer page confirms Pistachio finish, model KHM512PT, five speeds and two stainless-steel Turbo Beater accessories."
+        },
+        {
+          "url": "https://www.consumerreports.org/appliances/mixers/kitchenaid-ultra-power-5-speed-khm512/m250250/",
+          "updated": "not stated",
+          "accessed": "2026-12-19",
+          "evidence": "Consumer Reports has model-specific expert lab testing for the KHM512, including egg whites, whipped cream, crepe batter, convenience and noise; detailed scores are membership-gated. It identifies no power boost and no cord storage."
+        }
+      ],
+      "evidence": "Recent third-party demand evidence: Top 50 Kitchen's Dec 17 snapshot reports the KHM512 product family at #8 on Amazon's Small Appliances best-seller list, with 29,211 reviews; the curated ranking places it #5 overall and #4 among small appliances. A separate Dec 8 SnipBucks record maps the Pistachio ASIN to KHM512PT/UPC 883049546193 and reports sales rank #28 with 29,125 reviews, but does not specify the rank category. These are rank/review-count observations, not unit-sales evidence. Actual units and sales estimates are unknown and unused. Manufacturer confirms the exact KHM512PT Pistachio model and two-beater configuration. No authorized Amazon page, variation, seller or current offer verification was available: needs_amazon_verification.",
+      "audience_fit_and_objections": "Likely audience: home bakers who make cookie dough, cake batter, mashed potatoes or whipped cream and want a compact handheld mixer rather than a stand mixer. Buying objections: only five speeds; no power-boost control or cord storage per Consumer Reports; no dough hooks in the standard two-beater configuration; possible limitations with dense dough; buyer may need a whisk or stand mixer for broader tasks. Exact included attachments should be checked before purchase.",
+      "score": {
+        "framework": "demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%",
+        "demand": 4.6,
+        "audience_fit": 4.4,
+        "purchase_intent": 4.1,
+        "content_gap": "unknown",
+        "affiliate_editorial_suitability": 4.3,
+        "known_weighted_contribution": 3.715,
+        "possible_range": "3.715–4.465 / 5",
+        "confidence": "Medium"
+      },
+      "amazon_verification": "needs_amazon_verification",
+      "pinterest": {
+        "title": "KitchenAid KHM512 Hand Mixer: What Five Speeds Actually Cover",
+        "description": "Considering the KitchenAid KHM512 hand mixer? See what its five speeds and two Turbo Beaters are designed for, plus the storage and attachment limitations to check before choosing a handheld mixer for everyday baking. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/kitchenaid-khm512-pistachio-hand-mixer/",
+        "destination_status": "pending_until_matching_site_page_exists",
+        "board": "Baking Tools & Small Kitchen Appliances",
+        "image_brief": "Original KFF vertical photography of the verified Pistachio KHM512 with its two included beaters; show a bowl of cookie batter and a separate whipped-cream setup. Use an owned physical sample or properly licensed product imagery; no competitor images."
+      },
+      "strongest_video_angle": {
+        "title": "Can a 5-Speed Hand Mixer Handle Everyday Baking?",
+        "duration_seconds": 180,
+        "beats": [
+          "0:00–0:20 — Frame the handheld-versus-stand-mixer decision.",
+          "0:20–0:50 — Confirm KHM512PT Pistachio model and included two Turbo Beaters.",
+          "0:50–1:25 — Demonstrate low-speed incorporation of chunky ingredients and cookie batter.",
+          "1:25–2:00 — Test egg whites or whipped cream across the speed range.",
+          "2:00–2:35 — Inspect cord positioning, storage, beater release and cleanup.",
+          "2:35–3:00 — Explain who should buy it and who needs dough hooks, a whisk attachment or a stand mixer."
+        ],
+        "production_hold": "Do not make first-person performance claims until the exact Pistachio unit is physically tested."
+      }
+    }
+  ],
+  "handoff_status": "research-only; no publication or SiteStripe approval"
+}
