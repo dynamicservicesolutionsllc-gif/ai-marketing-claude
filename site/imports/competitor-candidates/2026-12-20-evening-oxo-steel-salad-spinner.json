@@ -1,0 +1,92 @@
+{
+  "batch": "2026-12-20 evening",
+  "access_date": "2026-12-20",
+  "candidates": [
+    {
+      "name": "OXO Good Grips Stainless Steel Salad Spinner, 6.34 Qt.",
+      "asin": "B000ND5C9I",
+      "variant": "Stainless-steel outer bowl; model 1071497; 6.34-qt bowl and 4.95-qt basket. Manufacturer dimensions 10.5 x 10.5 x 8 in.",
+      "category": "gadgets",
+      "sources": [
+        {
+          "url": "https://avahit.com/p/oxo-good-grips-stainless-steel-salad-spinner-b000nd5c9i",
+          "updated": "2026-12-11",
+          "evidence": "Third-party listing snapshot dated Dec 11 reports #6 in Amazon Salad Spinners; it explicitly says it does not lab-test products. This is a dated category-rank observation, not a sales figure or current Amazon verification."
+        },
+        {
+          "url": "https://www.oxo.com/shop/kitchenware/tools-gadgets/salad-tools/steel-salad-spinner.html",
+          "updated": "not stated; accessed 2026-12-20",
+          "evidence": "Manufacturer SKU 1071497; 6.34-qt bowl, 4.95-qt basket, 10.5 x 10.5 x 8 in; stainless steel and plastic; pump, brake and removable basket."
+        },
+        {
+          "url": "https://www.americastestkitchen.com/equipment-reviews/1916-salad-spinners",
+          "updated": "2025; exact page revision date not shown",
+          "evidence": "Independent comparative testing identifies model 1071497 and reports simple one-handed plunger, quick brake, steady base and disassemblable lid; noted somewhat lower water removal than its preferred model."
+        },
+        {
+          "url": "https://www.foodnetwork.com/how-to/packages/shopping/product-reviews/oxo-salad-spinner-review",
+          "updated": "2026-08-20",
+          "evidence": "Food Network tester describes comparison of stainless and plastic OXO versions; stainless is heavier and opaque, with serving-bowl benefit. Testing winner was the plastic version; stainless-specific notes are comparative."
+        },
+        {
+          "url": "https://www.asinsight.com/market-analysis/US/oxo-salad-spinner",
+          "updated": "page indexed approximately 2026-07; precise snapshot date not stated",
+          "evidence": "Third-party estimator labels approximately 2K monthly units for the ASIN and a 100% month-over-month increase. This is a modeled estimate, not actual unit-sales evidence; kept separate from rank."
+        }
+      ],
+      "research_evidence": "A third-party Dec 11 snapshot reports #6 in the Amazon Salad Spinners subcategory. A separate analytics page reports an estimated 2K units/month but has no clearly stated underlying observation date; this is not actual sales. Manufacturer SKU 1071497 supports the stainless-steel model identity and dimensions. America's Test Kitchen comparative testing includes model 1071497; Food Network's Aug 20, 2026 update discusses the steel version's trade-offs. Amazon page, exact current variant/offer and seller were not directly confirmed through an authorized Amazon source; needs_amazon_verification.",
+      "audience_fit": "Home cooks who regularly wash leafy greens, herbs or berries and want a large-capacity prep tool whose stainless outer bowl can also serve salad. Particularly relevant to batch meal-preppers and cooks who value a one-handed pump and brake.",
+      "objections": "Heavier than the plastic model; opaque bowl prevents watching greens while spinning; 10.5 x 10.5 x 8-inch footprint needs cabinet clearance; the basket capacity is 4.95 qt, not the full 6.34-qt bowl capacity; ATK noted slightly less water removal than its top-tested model. Check whether the stainless serving-bowl role justifies the extra weight and space.",
+      "weighted_score": {
+        "demand": {
+          "weight": 0.25,
+          "score": 4.3
+        },
+        "audience_fit": {
+          "weight": 0.25,
+          "score": 4.5
+        },
+        "purchase_intent": {
+          "weight": 0.2,
+          "score": 4
+        },
+        "content_gap": {
+          "weight": 0.15,
+          "score": null
+        },
+        "affiliate_editorial_suitability": {
+          "weight": 0.15,
+          "score": 4.6
+        },
+        "known_contribution": 3.69,
+        "possible_range": [
+          3.69,
+          4.44
+        ]
+      },
+      "confidence": "Medium",
+      "amazon_verification": "needs_amazon_verification",
+      "pinterest": {
+        "title": "OXO Stainless Steel Salad Spinner: Size, Weight & Trade-Offs",
+        "description": "Considering the OXO stainless steel salad spinner? Compare its 6.34-quart bowl, 4.95-quart basket, one-handed pump and quick-stop brake, plus the trade-offs in weight, storage and visibility before choosing a salad spinner. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "/picks/oxo-steel-salad-spinner-1071497/",
+        "destination_status": "pending until matching site page exists",
+        "board": "Small Kitchen Gadgets We Love",
+        "image_brief": "Create original KFF photography or a licensed product-neutral illustration showing a stainless bowl, removable basket and leafy greens. Do not use competitor images or imply an exact product photo unless an owned/authorized sample is used."
+      },
+      "video_angle": {
+        "title": "OXO Steel Salad Spinner: Is the Stainless Bowl Worth the Extra Weight?",
+        "duration_seconds": 180,
+        "beats": [
+          "0:00–0:20: establish the wet-greens problem and steel-versus-plastic decision",
+          "0:20–0:50: identify model 1071497 and distinguish bowl capacity from basket capacity",
+          "0:50–1:25: demonstrate pump, brake and basket/colander workflow using an owned exact model",
+          "1:25–2:00: show cleaning/disassembly and storage footprint",
+          "2:00–2:35: explain editorial trade-offs: weight, opaque bowl and drying comparison",
+          "2:35–3:00: who benefits from the stainless serving bowl and who should choose a lighter alternative"
+        ],
+        "note": "Do not imply KFF physically tested the product unless an owned sample is tested."
+      }
+    }
+  ]
+}
