@@ -1,0 +1,99 @@
+{
+  "batch": "2026-12-21 morning",
+  "access_date": "2026-12-21",
+  "candidates": [
+    {
+      "name": "CAROTE 26pcs Pots and Pans Set Non Stick Cookware Sets",
+      "asin": "B0F9WBM8H3",
+      "variant": "Brown, 26-piece set; secondary product records identify model A12863. Manufacturer's official site lists a corresponding 26-piece Brown Granite Nonstick Cookware Set, but does not expose this model/ASIN crosswalk. Exact Amazon selection and current offer remain needs_amazon_verification.",
+      "category": "cookware",
+      "primary_keyword": "CAROTE 26-piece cookware set review",
+      "sources": [
+        {
+          "url": "https://avahit.com/p/carote-26pcs-pots-and-pans-set-non-stick-b0f9wbm8h3",
+          "updated": "2026-12-19",
+          "evidence": "Third-party US listing snapshot dated Dec 19 reports #2 in Amazon Kitchen Cookware Sets and names model A12863, Brown, 26 Piece. This is a category rank observation, not units sold or a verified current offer."
+        },
+        {
+          "url": "https://parseshelf.com/best-sellers/asin/B0F9WBM8H3/",
+          "updated": "2026-12-12",
+          "evidence": "ParseShelf's dated Amazon US Cookware rank history records #9 on Dec 12 and presence in all 8 of its last 8 recorded product dates. Rank positions are not sales volumes; any sales estimates on the page were not used."
+        },
+        {
+          "url": "https://pricehistory.app/p/carote-26pcs-pots-pans-set-non-stick-CorB4GIm",
+          "updated": "not stated; accessed 2026-12-21",
+          "evidence": "Secondary product identity record maps ASIN B0F9WBM8H3 to CAROTE model A12863, Brown, 26 Piece. This is not authorized Amazon verification."
+        },
+        {
+          "url": "https://carotecookware.com/",
+          "updated": "not stated; accessed 2026-12-21",
+          "evidence": "CAROTE's brand website lists a 26-piece Brown Granite Nonstick Cookware Set and describes the product family and induction/gas/electric compatibility. The page does not confirm model A12863 or ASIN B0F9WBM8H3."
+        },
+        {
+          "url": "https://thereviewco.com/carote-26-piece-nonstick-cookware-set-induction-ready-review-a-big-set-at-a-small-price-with-coating-questions-to-ask/",
+          "updated": "2026-12-11",
+          "evidence": "Editorial review identifies the same ASIN and model A12863, but explicitly reports no independent lab test of this exact set, inability to access Amazon reviews, and unresolved coating composition, oven-safe temperature, dishwasher suitability and long-term wear."
+        },
+        {
+          "url": "https://www.thekitchn.com/carote-cookware-review-23766362",
+          "updated": "2026-12-09",
+          "evidence": "The Kitchn's hands-on Carote review was updated Dec 9, 2026, but tested a different 15-piece detachable-handle set. It is brand-family context only and is not treated as testing evidence for this fixed-handle 26-piece model."
+        }
+      ],
+      "research_evidence": "Recent third-party demand evidence: Avahit dated Dec 19 reports #2 in Amazon Kitchen Cookware Sets; ParseShelf's Dec 12 history reports #9 in broader Cookware and 8/8 recent observed dates. These are ranks, not unit sales. No sales estimate or review/rating count was used. Secondary identity sources map the ASIN to model A12863, Brown, 26 Piece. CAROTE's brand site lists a corresponding 26-piece Brown Granite set but does not confirm the model/ASIN mapping. The Dec 11 editorial review identifies the ASIN/model and documents unresolved specification questions; it states there is no independent lab test of this exact set. Amazon listing, selected variation, current seller and offer are not authorizedly verified.",
+      "audience_fit": "Likely fit: first-apartment households, families furnishing a kitchen, or cooks replacing several mismatched pans at once who want a broad cookware assortment and induction-compatible options. Confirm the actual pan sizes and included components against the buyer's cooking habits before recommending.",
+      "objections": "The 26-piece count includes lids and utensils, not 26 separate pans. The exact included-piece list differs across secondary pages and needs direct verification. Coating chemistry is not established by a PFOA-free statement alone; the independent editorial review says PTFE/PFAS status is unresolved. Oven-safe temperature, dishwasher suitability and long-term coating durability are also unresolved for this exact model. Large-set storage footprint and weight may be poor fits for small kitchens. No exact-model independent lab test was located.",
+      "weighted_score": {
+        "demand": {
+          "weight": 0.25,
+          "score": 4.5
+        },
+        "audience_fit": {
+          "weight": 0.25,
+          "score": 4.1
+        },
+        "purchase_intent": {
+          "weight": 0.2,
+          "score": 4.2
+        },
+        "content_gap": {
+          "weight": 0.15,
+          "score": null
+        },
+        "affiliate_editorial_suitability": {
+          "weight": 0.15,
+          "score": 2.8
+        },
+        "known_contribution": 3.41,
+        "possible_range": [
+          3.41,
+          4.16
+        ]
+      },
+      "confidence": "Low",
+      "research_status": "HOLD — do not advance to production or Workflow Desk. Exact Amazon identity/offer is unverified; exact-model independent testing is absent; Google US organic top-10 gap review is incomplete.",
+      "amazon_verification": "needs_amazon_verification",
+      "pinterest": {
+        "title": "CAROTE 26-Piece Cookware Set: What to Check Before Buying",
+        "description": "Looking at the CAROTE 26-piece cookware set? Check what the piece count includes, which pan sizes you actually get, cooktop compatibility, coating-care limits and the unanswered questions about coating composition before deciding whether a large set fits your kitchen. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "/picks/carote-a12863-26-piece-brown-cookware-set/",
+        "destination_status": "pending until matching site page exists",
+        "board": "Cookware & Kitchen Essentials",
+        "image_brief": "Create original KFF photography of an owned, exact A12863 sample showing every included pan, lid and utensil arranged separately, with a second frame showing the nested storage footprint. If no owned sample is available, use an original neutral cookware-set illustration; do not use manufacturer or competitor product imagery without the appropriate rights."
+      },
+      "video_angle": {
+        "title": "CAROTE 26-Piece Cookware Set: What the Count Includes—and What Still Needs Checking",
+        "duration_seconds": 180,
+        "beats": [
+          "0:00–0:25: Hook — a 26-piece label does not mean 26 pans",
+          "0:25–1:00: Inventory the exact owned set and separate pans, lids, utensils and protectors",
+          "1:00–1:35: Compare pan diameters/capacities and explain cooktop compatibility only from verified model documentation",
+          "1:35–2:15: Explain what PFOA-free does and does not establish; show the unresolved coating-composition questions",
+          "2:15–2:45: Verify care, oven limits, storage footprint and warranty against the exact manual",
+          "2:45–3:00: Clear buyer fit/skip verdict, conditional on exact-model checks"
+        ],
+        "note": "No first-person performance or durability claims without hands-on testing of the exact model. Do not present brand-family testing of a different Carote set as testing of A12863."
+      }
+    }
+  ]
+}
