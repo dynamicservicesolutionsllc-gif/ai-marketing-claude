@@ -1,0 +1,99 @@
+{
+  "batch": "2026-12-22-midday",
+  "access_date": "2026-12-22",
+  "status": "provisional_research_only",
+  "verification_status": "needs_amazon_verification",
+  "product": {
+    "name": "Astercook 21 Pcs Pots and Pans Set Non Stick, Ceramic Cookware Set Detachable Handle, RV Kitchen Cooking Set, Black",
+    "asin": "B0F2937DQQ",
+    "variant": "Black, 21-piece set; manufacturer model A60.CS21203A-B",
+    "category": "cookware",
+    "purpose": "A nestable cookware set with removable handles intended to reduce storage footprint in compact kitchens and RV galleys.",
+    "sources": [
+      {
+        "url": "https://parseshelf.com/best-sellers/kitchen/289814-cookware/",
+        "updated": "2026-12-22",
+        "evidence": "US Amazon Cookware snapshot lists this Astercook 21-piece set at category position #2. This is a category rank, not units sold."
+      },
+      {
+        "url": "https://www.astercook.com/products/21-pc-stackable-black-cookware-set",
+        "updated": "accessed 2026-12-22",
+        "evidence": "Manufacturer page identifies the black 21-piece set and model-family features, including removable handles, nesting, cookware components and hand-wash care guidance."
+      },
+      {
+        "url": "https://rollcallreviews.com/2026/12/20/astercook-rv-cookware-review/",
+        "updated": "2026-12-20",
+        "evidence": "Dated editorial review identifies ASIN B0F2937DQQ and model A60.CS21203A-B. It explicitly says it is based on manufacturer details and the Amazon listing, not hands-on testing; its reported rating/recent-purchase badge are not treated as sales evidence."
+      },
+      {
+        "url": "https://www.eyeontheprice.com/p/B0F2937DQQ",
+        "updated": "2026-12-22",
+        "evidence": "Public product record cross-references ASIN, black color, 21-piece size and model A60.CS21203A-B. Secondary identity evidence only; not authorized Amazon verification."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=oN6NGDgwkeM",
+        "updated": "2025-12-08",
+        "evidence": "Earlier creator demonstration of the 21-piece product family, disclosed as a manufacturer-provided sample; the shown set is white, so it is not treated as testing of this black variant."
+      }
+    ],
+    "demand_evidence": "ParseShelf's 2026-12-22 US Cookware snapshot places the Astercook 21-piece set at #2. A separate dated 2026-12-20 review reports the Amazon listing's 4.5-star/10,406-rating snapshot and 20K+ bought-in-past-month badge; those are reported listing observations, not independent unit-sales data, and are excluded from the score's sales assumptions. No actual units or third-party sales estimate used.",
+    "audience_fit": "Likely audience: RV owners, apartment dwellers, small-kitchen households and people seeking nested cookware with removable handles.",
+    "buying_objections": "A 21-piece count includes lids, handles and accessories rather than 21 cooking vessels; detachable-handle locking confidence and hot-pan handling need real-world testing; ceramic nonstick durability is uncertain; hand-wash care reduces convenience; measure cabinet openings and verify exact stove/oven compatibility before purchase.",
+    "score": {
+      "demand": {
+        "weight": 0.25,
+        "score": 4.5
+      },
+      "audience_fit": {
+        "weight": 0.25,
+        "score": 4.5
+      },
+      "purchase_intent": {
+        "weight": 0.2,
+        "score": 4.5
+      },
+      "content_gap": {
+        "weight": 0.15,
+        "score": null,
+        "reason": "No complete current Google US organic top-10 content-gap review."
+      },
+      "affiliate_editorial_suitability": {
+        "weight": 0.15,
+        "score": 3
+      },
+      "known_weighted_contribution": 3.6,
+      "possible_range": [
+        3.6,
+        4.35
+      ],
+      "confidence": "Low"
+    },
+    "verification_note": "The ASIN/model/variant association is supported by public secondary product records and the manufacturer product family page, but the Amazon product page, selected variation, seller and offer were not directly confirmed through an authorized accessible source. Do not describe the Amazon page or offer as verified."
+  },
+  "pinterest": {
+    "title": "Astercook 21-Piece Cookware Set: What to Check Before Buying",
+    "description": "Considering the Astercook 21-piece detachable-handle cookware set? Check the actual pots and pans included, how the handles attach, storage dimensions, cooktop compatibility and ceramic-coating care before deciding whether this nesting set fits your kitchen. #ad As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "/picks/astercook-21-piece-black-detachable-cookware-set/",
+    "destination_status": "pending_until_matching_site_page_exists",
+    "board": "Cookware & Kitchen Essentials",
+    "image_brief": "Create an original KFF overhead product-layout photograph using an owned black A60.CS21203A-B sample: separate the five cooking vessels, lids, removable handles and accessories; include a compact cabinet measurement reference. Do not use competitor imagery or manufacturer/competitor images."
+  },
+  "video_angle": {
+    "title": "Astercook 21-Piece Cookware Set: Does the Removable-Handle Design Actually Save Space?",
+    "duration_seconds": 180,
+    "outline": [
+      "0:00–0:25 — Show the cabinet-storage problem and explain what the 21-piece count includes.",
+      "0:25–0:55 — Inventory the five cooking vessels, lids, handles and accessories.",
+      "0:55–1:30 — Demonstrate handle attachment, removal and locking checks on an owned sample.",
+      "1:30–2:00 — Measure the nested stack and compare the storage footprint with handles attached.",
+      "2:00–2:35 — Cover hand-wash care, ceramic-coating wear questions and cooktop compatibility.",
+      "2:35–3:00 — Give a practical buy/skip verdict for RVs and small kitchens."
+    ],
+    "production_gate": "Do not make hands-on performance or safety claims until an exact black A60.CS21203A-B sample has been independently handled and tested."
+  },
+  "workflow": {
+    "desk_write": "blocked",
+    "blocker": "No Sites get_site action is exposed in the current connected tool set; therefore current_live_url and a fresh siwc_bypass_bearer_token cannot be obtained. No GET or POST /api/research was attempted, and no substitute credentials were used.",
+    "research_job_execution": "No execution receipt for the existing Keyword Product Scout or Network Product Picks jobs was exposed. Router dry-run returned hold_unknown_trigger for product_research; the package tests passed, but that is not an execution receipt."
+  }
+}
