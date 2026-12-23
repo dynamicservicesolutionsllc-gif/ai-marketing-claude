@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "batch": "2026-12-22-evening",
+  "accessed": "2026-12-22",
+  "candidates": [
+    {
+      "asin": "B013FDOXJC",
+      "name": "Lodge Essential Enamel Cast Iron Dutch Oven, 6 Quart, Lagoon",
+      "variant": "6 qt, Lagoon; manufacturer model EC6D38. ASIN-to-variant mapping remains needs_amazon_verification.",
+      "category": "cookware",
+      "amazonUrl": "https://www.amazon.com/dp/B013FDOXJC",
+      "status": "needs_amazon_verification",
+      "sources": [
+        {
+          "url": "https://parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "updated": "2026-12-22",
+          "accessed": "2026-12-22",
+          "evidence": "ParseShelf recorded this Amazon.com US Cookware listing at category rank #4 on 2026-12-22; the same snapshot displays 4.7/5 and 49,873 reviews. These are third-party observed rank and review-count signals, not unit sales."
+        },
+        {
+          "url": "https://www.lodgecastiron.com/collections/dutch-ovens-casseroles/products/6-quart-enamel-dutch-oven?variant=55074382741876",
+          "updated": "Not stated; accessed 2026-12-22",
+          "accessed": "2026-12-22",
+          "evidence": "Lodge manufacturer page identifies model EC6D38, Lagoon, 6 QT; publishes induction compatibility, oven limit 500°F, dimensions and care guidance. This confirms the manufacturer model/variant, not its mapping to the Amazon ASIN."
+        },
+        {
+          "url": "https://www.consumerreports.org/home-garden/cookware/lodge-dutch-oven/m396580",
+          "updated": "Current page accessed 2026-12-22; original test date not stated in accessible summary",
+          "accessed": "2026-12-22",
+          "evidence": "Consumer Reports has expert lab testing for the Lodge Essential Enamel Cast Iron 6-quart family; accessible summary notes weight around 13 lb, induction compatibility and 500°F oven use. Exact color is Midnight Chrome, not Lagoon, so treat performance evidence as family-level, not exact finish/ASIN testing."
+        }
+      ],
+      "evidence": "Public third-party category rank #4 in US Amazon Cookware on 2026-12-22; snapshot also reports 4.7/5 and 49,873 reviews. Rank and review count are not units sold. No unit-sales figure or sales estimate used.",
+      "audience_fit": "Home cooks making soups, braises, stews and bread who want a 6-quart enameled cast-iron pot for stovetop-to-oven cooking; suitable for households cooking multi-serving meals.",
+      "objections": "Heavy at roughly 13.5 lb before food; bulky storage; hand-wash recommended by Lodge; enamel can be damaged by prolonged high heat or metal utensils; exact Amazon color/model mapping and current offer not confirmed.",
+      "score": {
+        "demand": 4.6,
+        "audience_fit": 4.5,
+        "purchase_intent": 4.1,
+        "content_gap": "unknown",
+        "affiliate_editorial_suitability": 4.5,
+        "known_weighted_contribution": 3.77,
+        "possible_range": "3.77–4.52/5"
+      },
+      "confidence": "Medium",
+      "pin": {
+        "title": "Lodge 6-Quart Enameled Dutch Oven: Size, Weight & Care Checks",
+        "description": "Considering a 6-quart enameled Dutch oven? Check the Lagoon Lodge model's capacity, induction compatibility, oven limit, weight and care requirements before choosing a pot for soups, braises and bread. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "/picks/lodge-essential-enamel-dutch-oven-6qt-lagoon/",
+        "destination_status": "pending",
+        "board": "Cookware & Kitchen Essentials",
+        "image_brief": "Original KFF photograph of an owned Lodge EC6D38 Lagoon pot with lid, shown beside a ruler and a filled serving bowl to communicate scale. If no owned sample is available, use a properly licensed manufacturer-approved product image; no competitor images."
+      },
+      "video_angle": {
+        "title": "Lodge 6-Quart Enameled Dutch Oven: Is the Size and Weight Right?",
+        "duration_seconds": 180,
+        "beats": [
+          "0:00–0:25 — Who needs a 6-quart pot and what meals fit the format.",
+          "0:25–0:55 — Show the pot, lid, dimensions and capacity; distinguish vessel size from usable food volume.",
+          "0:55–1:30 — Explain stovetop and induction compatibility and the published 500°F oven limit.",
+          "1:30–2:05 — Demonstrate realistic lifting and handling with an empty pot, then explain the weight trade-off.",
+          "2:05–2:35 — Cover enamel care, hand-washing recommendation and avoiding prolonged high heat/metal utensils.",
+          "2:35–3:00 — Identify who benefits and who should choose a lighter or smaller pot."
+        ],
+        "production_gate": "Use an owned exact-model Lagoon sample for first-person demonstrations; do not imply CR tested the Lagoon finish or this exact ASIN."
+      }
+    }
+  ]
+}
