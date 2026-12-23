@@ -1,0 +1,82 @@
+{
+  "batch": "2026-12-23 morning",
+  "access_date": "2026-12-23",
+  "candidates": [
+    {
+      "name": "Cuisinart Chef's Classic 11-Piece Stainless Steel Cookware Set, 77-11G",
+      "asin": "B005H05SXM",
+      "variant": "77-11G, stainless steel, 11-piece set; exact Amazon variation/offer not directly authorized-confirmed (needs_amazon_verification)",
+      "category": "cookware",
+      "source_pages": [
+        {
+          "url": "https://parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "updated": "2026-12-23",
+          "evidence": "US Amazon Cookware snapshot: rank #43 on Dec 23; rank #88 on Dec 16; observed on 8 of 8 recorded product dates. Third-party observed review count 10,075 on Dec 23. Rank is category position, review count is not sales."
+        },
+        {
+          "url": "https://www.cuisinart.com/chefs-classic-stainless-11-piece-set/77-11G.html",
+          "updated": "accessed 2026-12-23",
+          "evidence": "Manufacturer confirms model 77-11G, stainless finish, 11-piece contents, induction-ready encapsulated aluminum base, dishwasher-safe construction and lifetime limited warranty."
+        },
+        {
+          "url": "https://www.consumerreports.org/home-garden/cookware/cuisinart-chef-s-classic-stainless-77-11g/m397334/",
+          "updated": "accessed 2026-12-23",
+          "evidence": "Consumer Reports identifies exact 77-11G model and describes expert laboratory testing across cooking evenness, food release, cleaning, heating, simmering and handle factors; detailed ratings membership-gated."
+        }
+      ],
+      "accessed": "2026-12-23",
+      "purpose": "Everyday stainless cookware assortment for searing, simmering, boiling, sautéing and steaming.",
+      "audience_fit": "Households replacing mismatched pans, cooks wanting an induction-ready stainless set, and buyers seeking a broad starter assortment with stockpot and steamer insert.",
+      "objections": "25 lb total set weight; stainless steel needs appropriate preheating and fat to reduce sticking; set consumes cabinet space; glass-lid oven limit differs from pot limit; 11-piece count includes lids and steamer insert, not 11 cooking vessels.",
+      "score": {
+        "demand": {
+          "weight": 0.25,
+          "score": 4.6
+        },
+        "audience_fit": {
+          "weight": 0.25,
+          "score": 4.3
+        },
+        "purchase_intent": {
+          "weight": 0.2,
+          "score": 4.2
+        },
+        "content_gap": {
+          "weight": 0.15,
+          "score": null
+        },
+        "affiliate_editorial_suitability": {
+          "weight": 0.15,
+          "score": 4.5
+        },
+        "known_weighted_contribution": 3.74,
+        "possible_range": [
+          3.74,
+          4.49
+        ]
+      },
+      "confidence": "Medium",
+      "amazon_status": "needs_amazon_verification",
+      "pinterest": {
+        "title": "Cuisinart 77-11G 11-Piece Stainless Cookware Set: What’s Included?",
+        "description": "Considering the Cuisinart 77-11G stainless cookware set? Check the actual 11-piece lineup, induction compatibility, oven limits, cleaning guidance and the trade-offs of a 25-pound set before choosing cookware for everyday meals. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "/picks/cuisinart-77-11g-11-piece-stainless-cookware-set/",
+        "destination_status": "pending",
+        "board": "Cookware & Kitchen Essentials",
+        "image_brief": "Original KFF overhead photography of an owned 77-11G set with each pan, lid and steamer insert arranged separately. If no owned sample is available, use a properly licensed manufacturer image with exact model identification; no competitor imagery."
+      },
+      "video": {
+        "title": "Cuisinart 77-11G: What Do You Actually Get in an 11-Piece Stainless Set?",
+        "beats": [
+          "0:00–0:25 — The mismatch-pan problem and set overview",
+          "0:25–0:55 — Inventory all vessels, lids and steamer insert",
+          "0:55–1:30 — Explain encapsulated base and induction compatibility",
+          "1:30–2:00 — Demonstrate preheating and cooking with stainless steel using an owned sample",
+          "2:00–2:35 — Cover total weight, storage, dishwasher and oven limits",
+          "2:35–3:00 — Who should consider it and who should buy fewer individual pieces"
+        ],
+        "restrictions": "No first-person testing or performance claims without an owned exact-model sample; do not imply CR's membership-gated score is known."
+      }
+    }
+  ]
+}
