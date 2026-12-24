@@ -1,0 +1,96 @@
+{
+  "research_date": "2026-12-24",
+  "access_date": "2026-12-24",
+  "candidates": [
+    {
+      "name": "WVM Microwave Splatter Cover Vented for Food with Hook Hole, Splatter Guard & Colander Kitchen Gadget, Grey, Medium 11-inch, 1-Pack",
+      "asin": "B0CXPZHTYH",
+      "variant": "Grey, medium 11-inch x 3.26-inch, 1-pack; supported by public product identity records, not Amazon-authorized verification",
+      "category": "Microwave accessories",
+      "source_pages": [
+        {
+          "url": "https://parseshelf.com/best-sellers/kitchen/289814-cookware/",
+          "updated": "2026-12-24",
+          "evidence": "US Amazon Cookware snapshot: exact ASIN listed at #21 on Dec 24; 30-day movement #81 to #21. Rank position, not unit sales."
+        },
+        {
+          "url": "https://www.bayetlab.com/product/wvm-microwave-splatter-cover-vented-for-food-with-hook-hole?ctgItemCd=249805247",
+          "updated": "2026-10-22",
+          "evidence": "Public product identity record associates ASIN with WVM grey medium variant, 11-inch diameter and collapsible vented cover/colander form."
+        },
+        {
+          "url": "https://www.merchantwords.com/asin/us/B0CXPZHTYH",
+          "updated": "2026-12-24",
+          "evidence": "US keyword discovery snapshot for exact ASIN; microwave splatter cover query remains a substantial search-intent cluster. Search-volume estimates are not sales."
+        },
+        {
+          "url": "https://www.foodandwine.com/tovolo-splatter-guard-amazon-12201281",
+          "updated": "2026-11-2026",
+          "evidence": "Independent editorial coverage of the microwave splatter-cover problem and competing Tovolo product; category context only, not a test of WVM."
+        },
+        {
+          "url": "https://www.foodandwine.com/best-splatter-screens-7091803",
+          "updated": "2022-2025",
+          "evidence": "Editorial home testing of splatter screens, including microwave-use category alternatives; not exact WVM model testing."
+        }
+      ],
+      "purpose": "Vented collapsible microwave food cover intended to reduce splatter, fold for storage and serve as a perforated produce-rinsing colander.",
+      "audience_fit": "Small-kitchen households, apartment and dorm residents, meal-prep users who frequently reheat covered plates and want compact storage.",
+      "objections": [
+        "11-inch diameter may not cover oversized dishes or tall bowls adequately.",
+        "Plastic/silicone construction requires clear microwave heat and care limits.",
+        "Perforations may make colander use less useful for very small produce.",
+        "No hands-on independent test of this exact WVM model was located.",
+        "Amazon selected variation and offer remain unverified."
+      ],
+      "weighted_score": {
+        "demand": {
+          "weight": 0.25,
+          "score": 4.5
+        },
+        "audience_fit": {
+          "weight": 0.25,
+          "score": 4.2
+        },
+        "purchase_intent": {
+          "weight": 0.2,
+          "score": 4.1
+        },
+        "content_gap": {
+          "weight": 0.15,
+          "score": null
+        },
+        "affiliate_editorial_suitability": {
+          "weight": 0.15,
+          "score": 3
+        },
+        "known_contribution": 3.3,
+        "maximum_if_unknown_scores_5": 4.05
+      },
+      "confidence": "Low",
+      "amazon_status": "needs_amazon_verification",
+      "pinterest": {
+        "title": "WVM Microwave Splatter Cover: Size, Storage & Colander Checks",
+        "description": "Considering a collapsible microwave splatter cover? Check the 11-inch fit, vented design, fold-flat storage and whether the perforated colander function suits the produce you rinse. Compare microwave-safe care instructions before choosing. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "/picks/wvm-11-inch-grey-microwave-splatter-cover-colander/",
+        "destination_status": "pending",
+        "board": "Small Kitchen Gadgets We Love",
+        "image_brief": "Original KFF photograph of an owned exact grey WVM cover shown expanded over a plate, collapsed beside it, and separately used to rinse large produce. Do not use competitor imagery."
+      },
+      "video_angle": {
+        "title": "Does a 2-in-1 Microwave Cover Actually Earn Its Drawer Space?",
+        "duration_seconds": 180,
+        "beats": [
+          "0:00–0:25 show a common microwave splatter problem",
+          "0:25–0:55 demonstrate exact cover diameter and height clearance",
+          "0:55–1:30 show steam venting and reheating with a real plate",
+          "1:30–2:00 fold-flat storage and hanging",
+          "2:00–2:35 test colander use with larger produce and identify limitations",
+          "2:35–3:00 buyer fit and who should choose a simpler rigid cover"
+        ],
+        "condition": "Use an owned exact sample; do not claim measured performance without testing."
+      }
+    }
+  ],
+  "disposition": "Provisional research only; not approved for publication, SiteStripe or live channels."
+}
