@@ -1,0 +1,90 @@
+{
+  "batch_date": "2026-12-24",
+  "accessed_at": "2026-12-24",
+  "market": "US",
+  "status": "provisional_research_only",
+  "candidates": [
+    {
+      "name": "DASH Rapid Egg Cooker, 7-Egg, Black",
+      "asin": "B0D3W6XGLR",
+      "variant": "Black, seven-egg capacity; manufacturer model DEC007BK; UPC 810137393742 / 810137392769. Public third-party ASIN-to-model mapping; Amazon listing and offer not authorized-verified.",
+      "category": "small kitchen appliances",
+      "public_sources": [
+        {
+          "url": "https://parseshelf.com/best-sellers/kitchen/",
+          "updated": "2026-12-24",
+          "accessed": "2026-12-24",
+          "evidence": "US Amazon Kitchen & Dining snapshot: #23 on 2026-12-24; 30-day comparison #82 to #23 (+59 category positions). Rank is not units sold."
+        },
+        {
+          "url": "https://bydash.com/products/rapid-egg-cooker",
+          "updated": "not stated; accessed 2026-12-24",
+          "accessed": "2026-12-24",
+          "evidence": "Manufacturer identifies DEC007 family, black SKU DEC007BK in product variant data, seven boiled eggs/two poached eggs/one omelette, 360W and included trays."
+        },
+        {
+          "url": "https://www.goodhousekeeping.com/what-to-buy/g64131233/best-egg-cooker/",
+          "updated": "2025 (page publication date shown in search result)",
+          "accessed": "2026-12-24",
+          "evidence": "Good Housekeeping Institute testing of eight egg cookers; Dash Rapid Egg Cooker described as a seven-egg smaller model. Family/model correspondence is not sufficient to claim this exact Amazon ASIN was the tested sample."
+        },
+        {
+          "url": "https://device.report/dash/b0d3w6xglr",
+          "updated": "not stated; crawled within last month",
+          "accessed": "2026-12-24",
+          "evidence": "Public third-party identity record associates ASIN B0D3W6XGLR with DASH model DEC007BK, black, seven-egg capacity. Not an authorized Amazon source."
+        }
+      ],
+      "demand_evidence": "Third-party dated category rank #23 on 2026-12-24 and 30-day movement #82 to #23. No verified unit sales or sales estimates used. Demand is a category-rank signal, not proof of sales volume.",
+      "audience_fit": "Meal-prep households, small kitchens, dorms and RV users who regularly prepare boiled eggs or quick breakfasts and want a compact multi-style egg cooker.",
+      "buying_objections": "Seven-egg capacity may be too small for large households; water measurement and egg piercing require attention; poached whites can be underdone in testing; omelette results vary; appliance base must stay dry; check counter/storage dimensions.",
+      "score": {
+        "demand": {
+          "weight": 0.25,
+          "score": 4.6
+        },
+        "audience_fit": {
+          "weight": 0.25,
+          "score": 4.4
+        },
+        "purchase_intent": {
+          "weight": 0.2,
+          "score": 4.3
+        },
+        "content_gap": {
+          "weight": 0.15,
+          "score": null
+        },
+        "affiliate_editorial_suitability": {
+          "weight": 0.15,
+          "score": 4
+        },
+        "known_weighted_contribution": 3.35,
+        "possible_maximum_if_content_gap_scores_5": 4.1,
+        "confidence": "Low"
+      },
+      "confidence": "Low",
+      "amazon_status": "needs_amazon_verification",
+      "pin": {
+        "title": "DASH 7-Egg Rapid Egg Cooker: Capacity, Trays & Testing Notes",
+        "description": "Considering the DASH 7-egg Rapid Egg Cooker? Compare its boiled-egg capacity, poaching tray, omelette bowl, cleanup and storage before choosing a breakfast helper. Independent testing found trade-offs worth checking. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/dash-7-egg-rapid-egg-cooker-black/",
+        "destination_status": "pending until matching KFF page exists",
+        "board": "Small Kitchen Appliances Worth the Counter Space",
+        "image_brief": "Original KFF overhead photograph of an owned DEC007BK with the seven-egg tray, poaching tray, omelette bowl and measuring cup arranged separately; show a real prepared egg result. No competitor images; use an owned sample or cleared licensed assets."
+      },
+      "three_minute_video": {
+        "title": "DASH 7-Egg Rapid Egg Cooker: What It Does Well—and Where It Falls Short",
+        "timeline": [
+          "0:00–0:25 — Show the compact appliance and breakfast-prep problem.",
+          "0:25–0:55 — Inventory the seven-egg tray, poaching tray, omelette bowl and measuring cup.",
+          "0:55–1:30 — Demonstrate a boiled-egg batch with measured water and pierced eggs.",
+          "1:30–2:00 — Test poached eggs and omelette texture separately; show results without guaranteeing outcomes.",
+          "2:00–2:35 — Cover cleanup, storage, counter footprint and electrical-base care.",
+          "2:35–3:00 — Identify who benefits and who should use a larger cooker or saucepan."
+        ],
+        "production_gate": "Owned exact DEC007BK sample required before first-person performance claims; disclose any differences between the sample and Amazon variation."
+      }
+    }
+  ]
+}
