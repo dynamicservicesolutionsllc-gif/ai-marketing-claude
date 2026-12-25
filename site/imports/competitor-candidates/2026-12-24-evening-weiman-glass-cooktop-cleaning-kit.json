@@ -47,8 +47,8 @@
         "purchase_intent": 4.4,
         "content_gap": "unknown",
         "affiliate_editorial_suitability": 4.2,
-        "known_weighted_contribution": 3.77,
-        "maximum_if_unknown_content_gap_scores_5": 4.52
+        "known_weighted_contribution": 3.81,
+        "maximum_if_unknown_content_gap_scores_5": 4.56
       },
       "confidence": "Medium",
       "pin": {
