@@ -1,0 +1,225 @@
+{
+  "batch_date": "2026-12-25",
+  "batch_window": "morning",
+  "access_date": "2026-12-25",
+  "candidates": [
+    {
+      "name": "Inomata Plastic Japanese Rice Washing Bowl with Strainer, 2 quart",
+      "asin": "B00N2WERLG",
+      "variant": "Clear, 2-quart, one bowl; model 80305; UPC/EAN 4905596080305. Crosswalk supported by multiple public retailer/product records; Amazon variation not verified.",
+      "category": "Kitchen tools / food preparation",
+      "public_product_url": "https://www.amazon.com/dp/B00N2WERLG",
+      "amazon_status": "needs_amazon_verification",
+      "source_records": [
+        {
+          "url": "https://www.foodandwine.com/readers-top-10-amazon-products-2026-12404114",
+          "updated": "published 2026-12-22",
+          "type": "independent editorial reader-purchase roundup; named its best-selling Amazon product among readers for 2026"
+        },
+        {
+          "url": "https://www.xydc.com/opendata/search-term-analysis/US/rice%20washer",
+          "updated": "snapshot 2026-12-22; compared with 2026-12-21",
+          "type": "lawfully published US keyword/organic-traffic snapshot; ASIN listed in first traffic tier; not Amazon BSR or unit sales"
+        },
+        {
+          "url": "https://www.faire.com/product/p_z9mk8zcwhh",
+          "updated": "accessed 2026-12-25; page update date not stated",
+          "type": "wholesale product record; SKU 80305, EAN 4905596080305, Made in Japan"
+        },
+        {
+          "url": "https://www.foodandwine.com/chef-recommended-kitchen-rice-strainer-bowl-amazon-12019974",
+          "updated": "published approximately 2026-10; exact day not exposed in search snapshot",
+          "type": "independent chef-recommendation editorial coverage of Inomata 2-quart bowl"
+        }
+      ],
+      "evidence": {
+        "demand": "Food & Wine's 2026 reader-purchase roundup, published 2026-12-22, names the Inomata Japanese rice-washing bowl as the best-selling Amazon product among its readers for the year. A US rice-washer keyword/organic-traffic snapshot dated 2026-12-22 lists ASIN B00N2WERLG in its first traffic tier. The latter is a search visibility signal, not Amazon sales rank or units.",
+        "rank": "No fresh, independently captured Amazon BSR for this exact ASIN was confirmed. Rank unknown.",
+        "sales": "No measured units. No current estimated units accepted.",
+        "specifications": "Public product records identify a clear 2-quart bowl, model 80305, EAN 4905596080305, with a solid base and side drain. Faire lists the SKU/EAN and Made-in-Japan origin. Exact Amazon variation and current offer remain unverified.",
+        "editorial": "Food & Wine's 2026 reader-purchase list names this bowl among its top kitchen products. Separate Food & Wine chef-recommendation coverage from approximately October 2026 discusses the 2-quart bowl. Neither is represented as controlled laboratory testing."
+      },
+      "audience_fit": "Home cooks who rinse rice regularly, prepare Japanese or other rice-centered meals, and want to drain rinsed grains without transferring them to a separate colander. Secondary use cases include rinsing berries, legumes and other small produce.",
+      "objections": "The 2-quart capacity may be small for large family batches; rice still requires hand agitation and repeated rinsing; buyers may prefer a standard colander; the plastic construction may not appeal to shoppers seeking stainless steel; exact Amazon pack and variation need checking.",
+      "score": {
+        "framework": "Demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%; each known factor rated 0–5.",
+        "demand": 4.6,
+        "audience_fit": 4.7,
+        "purchase_intent": 4.5,
+        "content_gap": "unknown — dated US organic top-ten audit not completed",
+        "affiliate_editorial_suitability": 4,
+        "known_weighted_contribution": 3.825,
+        "maximum_if_unknown_content_gap_scores_5": 4.575,
+        "status": "provisional; not a comparable final opportunity score"
+      },
+      "confidence": "Medium",
+      "pin": {
+        "title": "Inomata 2-Quart Rice Washing Bowl: Size, Drain & Use Checks",
+        "description": "Rinse rice without moving it between a bowl and colander. See how the Inomata 2-quart washing bowl’s solid base and side drain work, what its capacity means for meal prep, and when a regular strainer may be enough. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/inomata-2-quart-rice-washing-bowl/",
+        "destination_status": "pending until matching KFF page exists",
+        "board": "Small Kitchen Gadgets We Love",
+        "image_brief": "Original KFF overhead photo of an owned clear Inomata 2-quart bowl with dry rice, rinsing water and a sink-side drain demonstration. Show the actual product only; no competitor imagery or unlicensed retailer photos."
+      },
+      "video_angle": {
+        "title": "Does a Dedicated Rice-Washing Bowl Make Prep Easier?",
+        "runtime": "3:00",
+        "scenes": [
+          "0:00–0:20 — Show the common problem of rice escaping through a standard colander.",
+          "0:20–0:50 — Identify the exact 2-quart bowl, model and visible drain design.",
+          "0:50–1:30 — Demonstrate measuring, covering, hand-swishing and draining a small rice batch.",
+          "1:30–2:05 — Repeat the rinse and show what the side drain retains; avoid food-safety or health claims.",
+          "2:05–2:35 — Discuss capacity, cleaning and secondary produce-rinsing use.",
+          "2:35–3:00 — Explain who benefits, who can use an ordinary bowl/strainer, and the plastic-capacity trade-offs."
+        ],
+        "production_gate": "Use an owned, exact 80305 sample. No first-person performance claims before hands-on testing."
+      },
+      "dedupe": {
+        "products_json": "ASIN absent from current main site/products.json",
+        "sitestripe_json": "ASIN absent from current main site/imports/sitestripe.json",
+        "competitor_candidates_json": "requested root file absent from current main; open PR and ASIN search found no match",
+        "pinterest_research_batch_50_json": "requested root file absent from current main; open PR and ASIN search found no match",
+        "open_product_prs": "GitHub search for open PRs containing B00N2WERLG returned 0"
+      },
+      "workflow_desk": "not written; Hostinger Sites get_site operation could not run in non-interactive mode",
+      "publication": "research hold only; do not publish, enqueue duplicate content, or approve to SiteStripe"
+    },
+    {
+      "name": "OXO Good Grips 2-Piece Silicone Egg Poaching Set",
+      "asin": "B01MZBAV0Y",
+      "variant": "Yellow, set of 2; model 11207000; UPC/EAN 00719812682259. Product/model crosswalk supported by public retailer and manufacturer records; Amazon variation not verified.",
+      "category": "Kitchen tools / egg preparation",
+      "public_product_url": "https://www.amazon.com/dp/B01MZBAV0Y",
+      "amazon_status": "needs_amazon_verification",
+      "source_records": [
+        {
+          "url": "https://www.foodandwine.com/readers-top-10-amazon-products-2026-12404114",
+          "updated": "published 2026-12-22",
+          "type": "independent editorial reader-purchase roundup; includes OXO silicone egg poaching set in 2026 top products"
+        },
+        {
+          "url": "https://www.oxo.com/shop/kitchenware/tools-gadgets/egg-tools/silicone-egg-poacher-set-of-2.html",
+          "updated": "accessed 2026-12-25; page update date not stated",
+          "type": "manufacturer specifications; SKU 11207000"
+        },
+        {
+          "url": "https://www.everythingkitchens.com/oxo-egg-poacher-set-of-2.html",
+          "updated": "accessed 2026-12-25; page update date not stated",
+          "type": "retailer model/UPC cross-reference for set of two"
+        },
+        {
+          "url": "https://www.desertcart.in/products/48731496-oxo-good-grips-2-piece-silicone-egg-poacher-set",
+          "updated": "accessed 2026-12-25; underlying rank capture date not stated",
+          "type": "secondary product identity and historical category-rank record; reported #11 Egg Poachers, not treated as current"
+        }
+      ],
+      "evidence": {
+        "demand": "Food & Wine's 2026 reader-purchase roundup published 2026-12-22 includes the OXO 2-piece silicone egg poaching set among the year's top kitchen products. This is an editorial reader-purchase signal, not measured units.",
+        "rank": "A secondary listing reports #11 in Egg Poachers, but its capture date is not disclosed and it was crawled about three months before this access date. Not accepted as recent rank evidence; current rank unknown.",
+        "sales": "No measured units or current unit estimate accepted.",
+        "specifications": "OXO identifies its Silicone Egg Poacher set of 2 as SKU 11207000, silicone construction, fill marks, funnel form, water-flow holes, heat-resistant body and dishwasher-safe care. Public retailer records associate the model with yellow two-piece configuration and ASIN B01MZBAV0Y. Amazon variation and offer not verified.",
+        "editorial": "Food & Wine's December 22, 2026 reader-purchase roundup includes the set. It does not establish a controlled independent lab test of this exact ASIN."
+      },
+      "audience_fit": "Home cooks who want to make one or two poached eggs in a saucepan without mastering the free-form water-bath technique; occasional brunch cooks and small households.",
+      "objections": "Results depend on egg freshness, water movement, pan size and timing; two poachers may crowd a small saucepan; silicone pods require careful removal from hot water; some cooks prefer traditional vortex poaching or a dedicated appliance.",
+      "score": {
+        "framework": "Demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%; each known factor rated 0–5.",
+        "demand": 4.1,
+        "audience_fit": 4.1,
+        "purchase_intent": 4,
+        "content_gap": "unknown — dated US organic top-ten audit not completed",
+        "affiliate_editorial_suitability": 3.9,
+        "known_weighted_contribution": 3.435,
+        "maximum_if_unknown_content_gap_scores_5": 4.185,
+        "status": "provisional; not a comparable final opportunity score"
+      },
+      "confidence": "Low",
+      "pin": {
+        "title": "OXO Silicone Egg Poachers: Two-Piece Set & Fit Checks",
+        "description": "Want poached eggs without the traditional swirl-and-vortex method? Check how OXO’s two-piece silicone poachers sit in a saucepan, how the fill marks work, and what to know about timing and hot-water handling. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/oxo-two-piece-silicone-egg-poachers/",
+        "destination_status": "pending until matching KFF page exists",
+        "board": "Small Kitchen Gadgets We Love",
+        "image_brief": "Original KFF photo of an owned yellow two-piece OXO set beside a saucepan and finished poached egg. Do not use OXO or competitor product imagery without rights."
+      },
+      "dedupe": {
+        "products_json": "ASIN absent from current main site/products.json",
+        "sitestripe_json": "ASIN absent from current main site/imports/sitestripe.json",
+        "competitor_candidates_json": "requested root file absent from current main; open PR and ASIN search found no match",
+        "pinterest_research_batch_50_json": "requested root file absent from current main; open PR and ASIN search found no match",
+        "open_product_prs": "GitHub search for open PRs containing B01MZBAV0Y returned 0"
+      },
+      "workflow_desk": "not written; Hostinger Sites get_site operation could not run in non-interactive mode",
+      "publication": "research hold only; do not publish, enqueue duplicate content, or approve to SiteStripe"
+    },
+    {
+      "name": "Lodge Cast Iron Pan Scrapers, 2 Pack",
+      "asin": "B0039UU9UO",
+      "variant": "Red and black, 2-pack; manufacturer model SCRAPERPK. ASIN link and model association are supported by public editorial/retailer records; Amazon variation and material generation remain unverified.",
+      "category": "Kitchen cleaning / cookware care",
+      "public_product_url": "https://www.amazon.com/dp/B0039UU9UO",
+      "amazon_status": "needs_amazon_verification",
+      "source_records": [
+        {
+          "url": "https://www.foodandwine.com/readers-top-10-amazon-products-2026-12404114",
+          "updated": "published 2026-12-22",
+          "type": "independent editorial reader-purchase roundup; includes Lodge pan scrapers among 2026 top kitchen products"
+        },
+        {
+          "url": "https://www.lodgecastiron.com/products/pan-scrapers",
+          "updated": "accessed 2026-12-25; page update date not stated",
+          "type": "manufacturer specifications; model SCRAPERPK"
+        },
+        {
+          "url": "https://www.everythingkitchens.com/set-of-2-pan-scrapers.html",
+          "updated": "accessed 2026-12-25; page update date not stated",
+          "type": "retailer model, color, pack-count and UPC cross-reference"
+        },
+        {
+          "url": "https://www.asinsight.com/report/US/lodge-carbon-steel",
+          "updated": "report labelled August 2026; crawled 2026-12-20",
+          "type": "third-party category sales estimate; reports about 2K monthly units for B0039UU9UO in August 2026, not current or verified sales"
+        }
+      ],
+      "evidence": {
+        "demand": "Food & Wine's 2026 reader-purchase roundup published 2026-12-22 includes Lodge pan scrapers among its popular kitchen products. ASINsight's August 2026 report estimated about 2K monthly units for ASIN B0039UU9UO; this is a third-party estimate, not Amazon-reported or measured sales, and is stale relative to this batch.",
+        "rank": "No current exact-ASIN Amazon category rank confirmed. Rank unknown.",
+        "sales": "Only an August 2026 third-party estimate of approximately 2K monthly units is available. It is not actual units, and no December estimate is asserted.",
+        "specifications": "Lodge's current manufacturer page identifies model SCRAPERPK as a pan-scraper set. A retailer record associates SCRAPERPK with a red/black two-piece set and UPC 00075536050300. Manufacturer and retailer records differ on material terminology, so material is not asserted. Exact Amazon variation remains unverified.",
+        "editorial": "Food & Wine's 2026 reader-purchase roundup includes the pan scrapers; no exact-model independent controlled test was located."
+      },
+      "audience_fit": "Owners of cast-iron, carbon-steel and other cookware who want a compact tool for lifting stuck-on food before washing; campers and cooks who prefer a dry scrape before a sponge.",
+      "objections": "The scrapers do not replace all washing or seasoning care; they may be redundant for owners who already use a chainmail scrubber; exact material wording conflicts across current manufacturer and retailer pages; dimensions and edge profile should be checked before buying.",
+      "score": {
+        "framework": "Demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%; each known factor rated 0–5.",
+        "demand": 4,
+        "audience_fit": 4,
+        "purchase_intent": 3.8,
+        "content_gap": "unknown — dated US organic top-ten audit not completed",
+        "affiliate_editorial_suitability": 3.8,
+        "known_weighted_contribution": 3.33,
+        "maximum_if_unknown_content_gap_scores_5": 4.08,
+        "status": "provisional; not a comparable final opportunity score"
+      },
+      "confidence": "Low",
+      "pin": {
+        "title": "Lodge Pan Scrapers: 2-Piece Cookware Cleanup Guide",
+        "description": "Cast-iron cleanup starts before the sponge. See what to check on Lodge’s two-piece pan scraper set, how a scraper differs from a scrub brush, and when cookware-specific care instructions still matter. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/lodge-two-piece-pan-scrapers/",
+        "destination_status": "pending until matching KFF page exists",
+        "board": "Kitchen Cleaning & Organization",
+        "image_brief": "Original KFF photo of an owned red-and-black Lodge scraper set beside a cool, empty cast-iron pan, showing both scraper profiles. No competitor or retailer imagery."
+      },
+      "dedupe": {
+        "products_json": "ASIN absent from current main site/products.json",
+        "sitestripe_json": "ASIN absent from current main site/imports/sitestripe.json",
+        "competitor_candidates_json": "requested root file absent from current main; open PR and ASIN search found no match",
+        "pinterest_research_batch_50_json": "requested root file absent from current main; open PR and ASIN search found no match",
+        "open_product_prs": "GitHub search for open PRs containing B0039UU9UO returned 0"
+      },
+      "workflow_desk": "not written; Hostinger Sites get_site operation could not run in non-interactive mode",
+      "publication": "research hold only; do not publish, enqueue duplicate content, or approve to SiteStripe"
+    }
+  ],
+  "batch_disposition": "All three are provisional research holds. The 2026-12-22 Food & Wine roundup supplies recent independent reader-purchase evidence, but current exact-ASIN Amazon BSR, authorized Amazon offer/variation verification, and dated US Google organic top-ten gap audits remain incomplete. No candidate is cleared for publication."
+}
