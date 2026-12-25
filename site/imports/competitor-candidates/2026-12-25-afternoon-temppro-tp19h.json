@@ -41,15 +41,21 @@
         "url": "https://thebarbecuelab.com/budget-instant-read-thermometer/",
         "updated": "accessed 2026-12-25",
         "type": "independent comparative timing test"
+      },
+      {
+        "url": "https://www.kwstrends.com/keywords/us/instant-read-thermometer",
+        "updated": "2026-10-29",
+        "type": "lawfully published US search-trend snapshot"
       }
     ],
     "evidence": {
       "rank": "ParseShelf records #1 in US Grills & Outdoor Cooking on 2026-12-25; top-100 presence on 8 of 8 observed daily dates from 2026-12-18 through 2026-12-25.",
       "public_purchase_badge": "ParseShelf reports Amazon's public '70K+ bought in past month' badge as observed on the product snapshot; this is a rounded badge, not exact units or audited sales.",
       "estimated_sales": "Not used; no third-party monthly sales estimate is treated as actual sales.",
-      "specs": "Manufacturer lists TP19H, 2–3 second response time under its stated test condition, ±0.9°F accuracy claim, IP65 water resistance, 180-degree auto-rotating backlit display, calibration and temperature lock. Consumer Reports has a model-specific lab-test page; detailed ratings require membership.",
+      "specs": "Manufacturer lists TP19H, 2–3 second response time under its stated test condition, ±0.9°F accuracy claim, IP65 water resistance, 180-degree auto-rotating backlit display, calibration and temperature lock. Consumer Reports has a model-specific lab-test page; detailed ratings require membership. Important conflict: the ASIN-indexed ParseShelf title uses '1 Sec', while TempPro's current official TP19H page states 2–3 seconds under its defined test condition. Do not repeat the 1-second claim without direct variant/offer verification.",
       "editorial_caveat": "Good Housekeeping labels TP19H as an instant-read pick but notes it was not lab-tested by its own Lab. Prudent Reviews and The Barbecue Lab provide independent comparative checks; their test conditions differ from manufacturer response-time definitions.",
-      "identity_caveat": "The public rank record exposes ASIN B07XXSYLL8 and names TP19H. Manufacturer source confirms TP19H model family, but no authorized Amazon source confirmed the current page, selected variant, seller or offer."
+      "identity_caveat": "The public rank record exposes ASIN B07XXSYLL8 and names TP19H. Manufacturer source confirms TP19H model family, but no authorized Amazon source confirmed the current page, selected variant, seller or offer.",
+      "search_trend": "KWSTrends' US report updated 2026-10-29 reports 12-month interest and related commercial/transactional query demand for instant-read thermometers; it also lists organic results for the broad query. These are estimated search signals, not product sales. Its report identifies ThermoPro-branded queries among the rising terms; it does not establish demand for ASIN B07XXSYLL8 specifically."
     },
     "audience_fit": "Home cooks, grill users, air-fryer owners and meal-prep households who need internal-temperature checks without relying on cooking time alone.",
     "objections": "Actual response time may differ from headline wording; display is relatively compact; calibration and ice-bath checks matter; IP65 means water-resistant rather than submersible; battery access and cleaning need consideration.",
@@ -74,10 +80,10 @@
       },
       "affiliate_editorial_suitability": {
         "weight": 0.15,
-        "score": 4.4
+        "score": 3.8
       },
-      "known_weighted_contribution": 3.955,
-      "maximum_if_unknown_content_gap_scores_5": 4.705,
+      "known_weighted_contribution": 3.865,
+      "maximum_if_unknown_content_gap_scores_5": 4.615,
       "confidence": "Medium"
     }
   },
