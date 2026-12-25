@@ -1,0 +1,86 @@
+{
+  "batch_date": "2026-12-24",
+  "batch_window": "evening",
+  "access_date": "2026-12-24",
+  "candidates": [
+    {
+      "name": "Weiman Glass Cook Top Cleaning Kit",
+      "asin": "B07LFKF7H6",
+      "variant": "10 oz cleaner kit; model 608ZBP; UPC 041598006081 (model/UPC associated by public reseller record; Amazon variation not verified)",
+      "category": "Kitchen cleaning / cooktop care",
+      "public_product_url": "https://www.amazon.com/dp/B07LFKF7H6",
+      "amazon_status": "needs_amazon_verification",
+      "source_records": [
+        {
+          "url": "https://weiman.com/cooktop-cleaning-kit",
+          "updated": "accessed 2026-12-24; page update date not stated",
+          "type": "manufacturer specifications"
+        },
+        {
+          "url": "https://www.foodandwine.com/readers-top-10-amazon-products-2026-12404114",
+          "updated": "published 2026-12-22 (search snapshot says published two days before 2026-12-24)",
+          "type": "editorial reader-sales roundup"
+        },
+        {
+          "url": "https://www.consumerreports.org/appliances/cooktops/best-cooktop-cleaners-a5718945039",
+          "updated": "2026-11-09",
+          "type": "independent category testing"
+        },
+        {
+          "url": "https://www.sellersnooper.com/Weiman%20Brands/productsByRevenue",
+          "updated": "last updated 2026-12-20",
+          "type": "third-party seller/product snapshot; reports 20K+ Amazon bought-in-past-month badge for ASIN"
+        }
+      ],
+      "evidence": {
+        "demand": "Food & Wine's 2026 reader-sales roundup (published Dec 22, 2026) includes Weiman's glass cooktop cleaning kit among its top-selling kitchen products. SellerSnooper snapshot updated Dec 20, 2026 associates ASIN B07LFKF7H6 with a 20K+ bought-in-past-month Amazon badge. This badge is an Amazon-displayed threshold captured by a third party, not independently audited unit sales; no unit estimate is asserted.",
+        "rank": "No recent exact ASIN category bestseller rank was confirmed in an authorized source; rank is unknown.",
+        "editorial": "Consumer Reports updated its tested cooktop-cleaner comparison on Nov 9, 2026 and tested six products on baked-on pasta sauce, maple syrup and pasta water. Its published comparison provides category-level context; do not imply that its test sample was the exact Weiman kit or that Weiman was the overall winner.",
+        "specifications": "Weiman's manufacturer page identifies the kit contents as cooktop cream, cleaning tool and pad, and razor scraper; suitable for glass/ceramic/induction smooth-top ranges. Manufacturer says allow the surface to cool before cleaning. Public reseller record associates model 608ZBP and UPC 041598006081 with the ASIN; Amazon page and variation were not accessed."
+      },
+      "audience_fit": "Households with glass or ceramic smooth-top ranges, renters maintaining an electric cooktop, and owners who regularly cook sauces or foods prone to boilovers.",
+      "objections": "Buyers may worry about scratching glass, whether the razor is safe to use, residue or streaks, how much effort baked-on spills require, and whether the kit is suitable for their specific cooktop. Show manufacturer-safe instructions and surface compatibility; do not promise scratch-proof results or claim CR tested this exact kit.",
+      "score": {
+        "framework": "Demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%",
+        "demand": 4.5,
+        "audience_fit": 4.7,
+        "purchase_intent": 4.4,
+        "content_gap": "unknown",
+        "affiliate_editorial_suitability": 4.2,
+        "known_weighted_contribution": 3.81,
+        "maximum_if_unknown_content_gap_scores_5": 4.56
+      },
+      "confidence": "Medium",
+      "pin": {
+        "title": "Weiman Cooktop Cleaning Kit: What’s Included and How to Use It",
+        "description": "Have a glass or ceramic cooktop? See what the Weiman cleaning kit includes, which surfaces the manufacturer lists, and the safe-use steps to know before tackling baked-on spills. Always let the cooktop cool and follow its care guide. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/weiman-glass-cooktop-cleaning-kit/",
+        "destination_status": "pending until matching KFF page exists",
+        "board": "Kitchen Cleaning & Organization",
+        "image_brief": "Create an original KFF overhead product photograph of an owned Weiman kit with the cleaner, pad, cleaning tool and scraper laid out separately beside a clean, cool glass cooktop. Add a small safety callout: 'Cool surface first; follow cooktop manual.' Do not use manufacturer or competitor imagery without a license."
+      },
+      "video_angle": {
+        "title": "Weiman Cooktop Cleaning Kit: What It Includes and What to Check Before You Scrub",
+        "runtime": "3:00",
+        "scenes": [
+          "0:00–0:20 — Show the baked-on spill problem on a cool glass cooktop; identify the surface type.",
+          "0:20–0:50 — Unpack and identify the kit components; compare the box contents with the manufacturer page.",
+          "0:50–1:25 — Demonstrate manufacturer-directed cream and pad use on an owned, cool test surface.",
+          "1:25–1:55 — Explain when the scraper is intended for stubborn residue and demonstrate safe handling only as directed.",
+          "1:55–2:25 — Wipe, buff and inspect under angled light; report the actual result without guaranteeing a scratch-free outcome.",
+          "2:25–3:00 — Explain who needs a dedicated cooktop kit, who should check a different surface-specific cleaner, and the care-manual caveat."
+        ],
+        "production_gate": "Use an owned exact kit and compatible cooktop. No first-person performance claims until physically tested."
+      },
+      "dedupe": {
+        "products_json": "not present (checked current main file)",
+        "sitestripe_json": "path not found on current main",
+        "competitor_candidates_json": "path not found on current main",
+        "pinterest_research_batch_50_json": "path not found on current main",
+        "open_product_prs": "GitHub search for open PRs returned no results; historical PR-ledger paths remain unverified"
+      },
+      "workflow_desk": "not written; Hostinger Sites get_site lookup blocked by non-interactive input requirement",
+      "publication": "research handoff only; do not publish, enqueue duplicate content, or approve to SiteStripe"
+    }
+  ]
+}
