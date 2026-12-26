@@ -1,0 +1,112 @@
+{
+  "batch": "2026-12-26-afternoon",
+  "accessed": "2026-12-26",
+  "status": "research_only",
+  "candidates": [
+    {
+      "name": "CIRCLE JOY Gravity Electric Salt and Pepper Grinder Set Automatic Salt and Pepper Grinder Set with LED Light, Battery Operated, Adjustable Coarseness, Large Capacity, for Home Kitchen BBQ, Black",
+      "asin": "B0DFY5TNFX",
+      "variant": "Black battery-operated two-grinder set; model cross-reference DGS-KYMQ-50B appears in indexed user manual; exact current Amazon variation not verified",
+      "category": "Kitchen gadgets / electric salt and pepper mills",
+      "public_sources": [
+        {
+          "url": "https://parseshelf.com/best-sellers/kitchen/289754-kitchen-utensils-and-gadgets/?pro=offer",
+          "updated": "2026-12-26",
+          "evidence": "US Kitchen Utensils & Gadgets snapshot records CIRCLE JOY grinder set at #22 on Dec 26; 30-day comparison shows #93 on Nov 26 to #22 on Dec 26 (+71 positions). Rank position, not units."
+        },
+        {
+          "url": "https://manuals.plus/asin/B0DFY5TNFX.pdf",
+          "updated": "2025 (document copyright)",
+          "evidence": "Indexed manual cross-references ASIN B0DFY5TNFX to model DGS-KYMQ-50B; battery operation, gravity activation, ceramic grinding core, LED and 135 ml container."
+        },
+        {
+          "url": "https://www.walmart.com/ip/17653670306",
+          "updated": "2026-12-26 access",
+          "evidence": "Independent retail identity/specification cross-check for CIRCLE JOY gravity-operated two-piece set; Walmart page itself warns supplier information may not be independently verified."
+        },
+        {
+          "url": "https://paisaspizza.com/best-electric-salt-and-pepper-grinder-set/",
+          "updated": "2026-10 (indexed approx.)",
+          "evidence": "Independent comparison context lists a battery-operated gravity set, ceramic core, adjustable coarseness and 135 ml capacity; exact Amazon ASIN mapping is not established by this article."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=puNPR4b1iUo",
+          "updated": "2026-05-20",
+          "evidence": "Independent creator unboxing/review identifies this ASIN and KYMQ family; low view count means weak corroboration, not robust lab testing."
+        }
+      ],
+      "audience_fit": "Home cooks who want one-handed seasoning while cooking, people with limited grip strength, and cooks who prefer a gravity-triggered mill over manual twisting.",
+      "objections": "Battery replacement frequency and eight-AAA total requirement; grind consistency across coarse/fine settings; hopper capacity and refill mess; cleaning limits (container washable by hand, motor housing not immersed); possible accidental dispensing if tilted; durability and long-term motor reliability.",
+      "score": {
+        "demand": {
+          "weight": 0.25,
+          "score": 4.8
+        },
+        "audience_fit": {
+          "weight": 0.25,
+          "score": 4.4
+        },
+        "purchase_intent": {
+          "weight": 0.2,
+          "score": 4.1
+        },
+        "content_gap": {
+          "weight": 0.15,
+          "score": null
+        },
+        "affiliate_editorial_suitability": {
+          "weight": 0.15,
+          "score": 3.4
+        },
+        "known_weighted_contribution": 3.71,
+        "maximum_if_unknown_content_gap_scores_5": 4.46
+      },
+      "confidence": "Medium",
+      "amazon_status": "needs_amazon_verification",
+      "amazon_url": "https://www.amazon.com/dp/B0DFY5TNFX",
+      "pinterest": {
+        "title": "CIRCLE JOY Electric Salt and Pepper Grinders: What to Check",
+        "description": "Want one-handed seasoning while cooking? Compare gravity activation, grind adjustment, battery needs, hopper capacity and cleaning limits before choosing an electric salt and pepper grinder set. See the practical checks that matter for everyday kitchen use. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "/picks/circle-joy-gravity-electric-salt-pepper-grinder-set/",
+        "destination_status": "pending_until_matching_site_page_exists",
+        "board": "Small Kitchen Gadgets We Love",
+        "image_brief": "Original KFF photograph of an owned, exact battery-operated black two-grinder set: one grinder tilted above a pan, the second upright with visible fill window. Show grind adjustment and battery compartment in separate detail frames. Do not use competitor imagery."
+      },
+      "three_minute_video": {
+        "title": "Electric Gravity Salt and Pepper Grinders: Useful Upgrade or Battery Hassle?",
+        "beats": [
+          "0:00–0:25: Show one-handed seasoning in a real cooking workflow.",
+          "0:25–0:55: Confirm exact model, set contents and battery requirements.",
+          "0:55–1:30: Compare coarse and fine output using the same peppercorns.",
+          "1:30–2:00: Demonstrate tilt activation, LED and accidental-dispense check.",
+          "2:00–2:30: Refill and clean the removable container; explain motor-body limits.",
+          "2:30–3:00: Summarize who benefits and who should choose a manual mill."
+        ],
+        "production_condition": "Requires owned exact model and actual tests; do not imply hands-on results before filming."
+      }
+    }
+  ],
+  "exclusions": [
+    {
+      "asin": "B0C2CLQW34",
+      "reason": "Astercook Kitchen Scissors already present in site/products.json."
+    },
+    {
+      "asin": "B0000645YM",
+      "reason": "Cuisinart Mini Prep DLC-2ABC already present in site/products.json."
+    },
+    {
+      "asin": "B0D8R9QRWL",
+      "reason": "Zulay COMFY manual can opener already covered by open PR #99."
+    }
+  ],
+  "workflow": {
+    "site_products_json": "checked; exact candidate ASIN absent",
+    "sitestripe_json": "checked; exact candidate ASIN absent",
+    "competitor_candidates_pr62_head": "checked; ASIN and CIRCLE JOY family absent",
+    "pinterest_batch50_pr63_head": "checked; ASIN and CIRCLE JOY family absent",
+    "open_product_prs": "exact-ASIN search found no matching open PR",
+    "workflow_desk": "not written; Sites get_site blocked by non-interactive user-input requirement",
+    "publication": "not authorized; no Pin/site/ledger publication"
+  }
+}
