@@ -1,0 +1,80 @@
+{
+  "batch": "2026-12-26 morning",
+  "accessed": "2026-12-26",
+  "status": "research_candidate_needs_amazon_verification",
+  "candidate": {
+    "asin": "B0FD7G48D4",
+    "name": "Prime Wooden Utensil Set, 7-Piece Dark Bamboo Cooking Utensils, Wooden Spoons for Cooking with Long Handles for Stirring, Flipping and Serving",
+    "variant": "Original 7 Pcs; dark bamboo; manufacturer part number WL-CS-BM-BL-ST7-N2; EAN 5060916155725. Supported by OutletPicks product identity record and matching Woodlands USA merchant/product metadata; Amazon variation itself not directly verified.",
+    "category": "Kitchen utensils / wooden cooking utensil sets",
+    "purpose": "Seven-piece bamboo cooking utensil set for stirring, flipping, mixing and serving; intended for everyday cookware use.",
+    "sources": [
+      {
+        "url": "https://parseshelf.com/best-sellers/kitchen/289754-kitchen-utensils-and-gadgets/",
+        "updated": "2026-12-26",
+        "evidence": "US Amazon Kitchen Utensils & Gadgets tracked bestseller snapshots: product moved from #65 on 2026-11-26 to #19 on 2026-12-26 (+46 positions). Rank evidence is category position, not unit sales."
+      },
+      {
+        "url": "https://www.xydc.com/opendata/search-term-analysis/US/wood%20utensils",
+        "updated": "2026-12-24",
+        "evidence": "US wood-utensils keyword snapshot identifies this ASIN in first-tier organic competitor results. Separately reports estimated 10,000+ orders in the past 30 days for the ASIN and keyword/search exposure metrics. These are third-party estimates, not audited units; impressions/traffic share are not sales."
+      },
+      {
+        "url": "https://www.outletpicks.com/deals/prime-wooden-utensil-set-7-piece-dark-bamboo-cooking-utensils-wo-b0fd7g48d4",
+        "updated": "2026-12-25",
+        "evidence": "Exact product identity record: ASIN B0FD7G48D4, model Original 7 Pcs, part WL-CS-BM-BL-ST7-N2, EAN 5060916155725, seven-piece dark bamboo set. Amazon offer/variant not independently confirmed by authorized Amazon access."
+      },
+      {
+        "url": "https://www.shopabunda.com/products/prime-carbonized-bamboo-wooden-spoons-for-cooking-set-of-7-pcs-wooden-cooking-utensils-with-long-handle-includes-flat-wood-spoon-bamboo-spatula-and-slotted-spoon-for-kitchen-utensils-set",
+        "updated": "unknown",
+        "evidence": "Cross-check of WOODLANDS USA manufacturer part number, Original 7 Pcs model, seven-piece bamboo material record. Not an official manufacturer-hosted source."
+      }
+    ],
+    "audienceFit": "Home cooks with nonstick or coated cookware who want a basic set of everyday stirring, flipping and serving tools; particularly buyers replacing mixed or mismatched utensils.",
+    "objections": [
+      "Exact seven-piece contents and shapes need confirmation from the current listing.",
+      "Bamboo care, hand-washing and drying requirements may be less convenient than dishwasher-safe silicone or nylon.",
+      "Wood can stain, absorb odors or develop roughness over time if poorly maintained.",
+      "Set dimensions and handle length may not suit deep pots or compact drawers.",
+      "A low-cost set may have inconsistent finish quality; inspect for splinters, cracks and smooth edges."
+    ],
+    "score": {
+      "demand": {
+        "weight": 0.25,
+        "score": 4.5
+      },
+      "audienceFit": {
+        "weight": 0.25,
+        "score": 4.3
+      },
+      "purchaseIntent": {
+        "weight": 0.2,
+        "score": 4.2
+      },
+      "contentGap": {
+        "weight": 0.15,
+        "score": null
+      },
+      "affiliateEditorialSuitability": {
+        "weight": 0.15,
+        "score": 3.4
+      },
+      "knownWeightedContribution": 3.55,
+      "maximumIfUnknownContentGapScores5": 4.3,
+      "confidence": "Medium"
+    },
+    "amazonUrl": "https://www.amazon.com/dp/B0FD7G48D4",
+    "amazonVerification": "needs_amazon_verification",
+    "videoAngle": "Three-minute practical comparison: show all seven tools laid out and identify their individual jobs; demonstrate stirring a sauce, flipping vegetables and serving from a pan; inspect edges and handle comfort; compare drawer footprint with a basic utensil set; finish with honest care/maintenance limitations and identify who should skip a full set.",
+    "pinterest": {
+      "title": "7-Piece Bamboo Cooking Utensil Set: What to Check Before Buying",
+      "description": "Considering a bamboo cooking utensil set? See what to check before choosing a 7-piece set: useful tool shapes, handle length, cookware compatibility, finish quality, storage space and care requirements. #ad As an Amazon Associate I earn from qualifying purchases.",
+      "destination": "https://kitchenfindsfavorites.com/picks/prime-7-piece-bamboo-cooking-utensil-set/",
+      "destinationStatus": "pending_until_matching_site_page_exists",
+      "board": "Small Kitchen Gadgets We Love",
+      "imageBrief": "Create an original KFF overhead photograph of a verified owned seven-piece set arranged on a neutral kitchen counter beside a nonstick skillet and a compact utensil drawer. Photograph the actual included pieces and finish; no competitor images, copied listing graphics or unlicensed assets."
+    },
+    "threeMinuteVideoProductionAngle": "0:00–0:20 problem and intended user; 0:20–0:55 identify all seven actual tools; 0:55–1:40 demonstrate stirring, flipping and serving with safe cookware; 1:40–2:15 inspect edges, handle length and finish; 2:15–2:40 compare storage footprint and care trade-offs; 2:40–3:00 buying verdict and who should skip. Requires an owned, exact-variant sample; no fabricated hands-on claims.",
+    "evidenceAccessed": "2026-12-26"
+  }
+}
