@@ -1,0 +1,114 @@
+{
+  "batch_date": "2026-12-27",
+  "market": "US",
+  "status": "research_shortlist_hold",
+  "asin": "B001C2F5NW",
+  "name": "Cuisinart Deluxe Electric Automatic Can Opener",
+  "model": "CCO-50BKN",
+  "variant": "Black; exact manufacturer model confirmed, Amazon ASIN association needs authorized Amazon verification",
+  "category": "small kitchen appliances / electric can openers",
+  "public_sources": [
+    {
+      "url": "https://parseshelf.com/best-sellers/kitchen/289754-kitchen-utensils-and-gadgets/",
+      "updated": "2026-12-27",
+      "accessed": "2026-12-27",
+      "evidence": "Third-party daily capture lists ASIN B001C2F5NW at #21 in US Kitchen Utensils & Gadgets; category rank only, not unit sales."
+    },
+    {
+      "url": "https://www.consumerreports.org/appliances/best-electric-can-openers-a1404867832",
+      "updated": "2026-09 (published approximately 3 months before access; exact page update date not exposed)",
+      "accessed": "2026-12-27",
+      "evidence": "Consumer Reports says it evaluated 10 can openers, including exact model CCO-50BKN, on efficacy, ease of use, hand strength and other criteria."
+    },
+    {
+      "url": "https://www.cuisinart.com/deluxe-can-opener/CCO-50BKN.html",
+      "updated": "not stated",
+      "accessed": "2026-12-27",
+      "evidence": "Manufacturer confirms CCO-50BKN black model, single-touch operation, Power Cut blade, removable activation lever, dimensions, and limitations for aluminum lids and some can types."
+    },
+    {
+      "url": "https://www.target.com/p/-/A-51230185",
+      "updated": "not stated",
+      "accessed": "2026-12-27",
+      "evidence": "Independent retailer listing identifies CCO-50BKN black electric freestanding can opener and current product details; retailer identity is not Amazon verification."
+    }
+  ],
+  "demand_evidence": {
+    "category_rank": "#21 in Amazon Kitchen Utensils & Gadgets on 2026-12-27, recorded by ParseShelf",
+    "rank_change": "#27 to #21 over the seven-day comparison shown in the Dec 27 snapshot (six positions upward)",
+    "ratings": "Third-party captured 4.5/5 and 65,461 Amazon reviews on Dec 27; review count is not sales",
+    "estimated_sales": "Unknown; no verified units sold",
+    "search_interest": "Unknown; no lawful Google Trends snapshot captured"
+  },
+  "audience_fit": "Home cooks who open cans often, people who dislike manual cranking, and users who value one-touch operation. The countertop footprint and outlet requirement make it less suitable for very small kitchens.",
+  "buying_objections": [
+    "Counter space and storage footprint",
+    "Magnet only holds steel lids, not aluminum lids",
+    "Removable lever must be cleaned carefully; blade is sharp",
+    "Some pull-tab, peel-off, rimless or angled-corner cans do not need or suit this opener",
+    "Durability of plastic lever and handling of large cans"
+  ],
+  "weighted_score": {
+    "demand": {
+      "weight": 0.25,
+      "rating": 4.8,
+      "evidence": "Current category bestseller position plus seven-day movement"
+    },
+    "audience_fit": {
+      "weight": 0.25,
+      "rating": 4.2,
+      "evidence": "Clear use case for frequent can opening and users avoiding manual grip/cranking"
+    },
+    "purchase_intent": {
+      "weight": 0.2,
+      "rating": 4.5,
+      "evidence": "Exact-model review query and category-specific bestseller rank"
+    },
+    "content_gap": {
+      "weight": 0.15,
+      "rating": null,
+      "status": "unknown",
+      "evidence": "Google US organic top-10 SERP not verified; do not score"
+    },
+    "affiliate_editorial_suitability": {
+      "weight": 0.15,
+      "rating": 4,
+      "evidence": "Manufacturer specs, manual and Consumer Reports exact-model test support balanced editorial treatment"
+    },
+    "known_weighted_contribution": 3.75,
+    "evidence_coverage": "85%",
+    "overall_score": "Deferred: content-gap factor unknown; known weighted contribution is not a normalized final score"
+  },
+  "confidence": "Medium",
+  "amazon_verification": "needs_amazon_verification",
+  "primary_keyword": "Cuisinart CCO-50BKN electric can opener review",
+  "related_keywords": [
+    "best electric can opener",
+    "electric can opener for weak hands",
+    "Cuisinart Deluxe can opener cleaning",
+    "CCO-50BKN vs Hamilton Beach Smooth Touch"
+  ],
+  "pinterest": {
+    "title": "Cuisinart CCO-50BKN Review: Cleaning, Lid Magnet & Fit",
+    "description": "Considering the Cuisinart CCO-50BKN electric can opener? Compare one-touch operation, lid-magnet limits, removable-lever cleaning and counter space before choosing a countertop model. #ad As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "https://kitchenfindsfavorites.com/picks/cuisinart-cco-50bkn-electric-can-opener/",
+    "destination_status": "pending_matching_site_page",
+    "board": "Small Kitchen Appliances Worth the Counter Space",
+    "image_brief": "Original KFF photography of an owned CCO-50BKN opening a standard steel can, followed by close-ups of the removable lever, blade area and counter footprint. Show the cleaning steps and a clearly labeled aluminum-lid limitation. No competitor imagery."
+  },
+  "video_angle": {
+    "title": "Cuisinart CCO-50BKN: Does One-Touch Opening Justify the Counter Space?",
+    "runtime_seconds": 180,
+    "scenes": [
+      "0:00-0:25 identify exact model and show counter footprint",
+      "0:25-0:55 demonstrate one-touch opening of a standard steel can",
+      "0:55-1:20 show magnetic lid retention and explain aluminum-lid limitation",
+      "1:20-1:55 unplug, remove and clean the lever safely",
+      "1:55-2:25 discuss can types it should not be used on and handling large cans",
+      "2:25-3:00 summarize who benefits and who should choose a manual or compact alternative"
+    ],
+    "sample_required": true,
+    "hands_on_claims": "Do not make until tested on an owned exact-model sample"
+  },
+  "next_action": "Verify Amazon ASIN/model/offer through authorized access; complete dated US organic top-10 content-gap review; then hand to publication owner."
+}
