@@ -1,0 +1,64 @@
+{
+  "batch": "2026-12-26-evening",
+  "accessed": "2026-12-26",
+  "status": "needs_amazon_verification",
+  "candidates": [
+    {
+      "asin": "B0H4WB5B3G",
+      "name": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd",
+      "variant": "40 oz; Freshly Pick'd color; ceramic-lined interior; exact Amazon variation not independently authenticated",
+      "category": "Drinkware and tumblers",
+      "keyword": "HydroJug Traveler 40oz review",
+      "amazonUrl": "https://www.amazon.com/dp/B0H4WB5B3G",
+      "sources": [
+        "https://parseshelf.com/best-sellers/kitchen/13162311-dining-and-entertaining/",
+        "https://www.countryliving.com/shopping/a63935186/hydrojug-traveler-review/",
+        "https://www.thehydrojug.com/pages/help-product-info",
+        "https://thelowprice.com/p/hydrojug-traveler-40oz-insulated-water-bottle-with-handle-freshly-pick-d-ceramic-lined-triple-wall-insulated-flip-straw"
+      ],
+      "sourceDates": {
+        "https://parseshelf.com/best-sellers/kitchen/13162311-dining-and-entertaining/": "Updated 2026-12-26",
+        "https://www.countryliving.com/shopping/a63935186/hydrojug-traveler-review/": "Published 2025-03-04",
+        "https://www.thehydrojug.com/pages/help-product-info": "Accessed 2026-12-26; undated product information",
+        "https://thelowprice.com/p/hydrojug-traveler-40oz-insulated-water-bottle-with-handle-freshly-pick-d-ceramic-lined-triple-wall-insulated-flip-straw": "Accessed 2026-12-26; page publication date not stated"
+      },
+      "evidence": "ParseShelf's US Amazon Dining & Entertaining snapshot dated 2026-12-26 records this exact ASIN at #1; its Glassware & Drinkware snapshot also records it at #1, with 23,184 reviews and 4.6/5 as third-party captured listing fields. These are rank and review snapshots, not unit sales. Country Living published a hands-on HydroJug Traveler test on 2025-03-04, including leak/drop and ice-retention observations. The manufacturer confirms Traveler family construction, size range and lid design, but its retrieved pages do not authenticate the Freshly Pick'd Amazon variation. A third-party exact-ASIN identity page associates B0H4WB5B3G with Freshly Pick'd and a ceramic-lined 40oz configuration. Amazon page/offer and exact variation remain needs_amazon_verification.",
+      "audienceNotes": "Likely audience: commuters, gym users and home cooks who want a large handled cold-drink tumbler that fits a car cup holder. Buying objections: bulk and filled weight, lid/straw cleaning, actual leak behavior when straw is closed versus open, dent resistance, cup-holder fit and whether ceramic lining applies to this exact ASIN.",
+      "score": {
+        "demand": {
+          "weight": 0.25,
+          "score": 5
+        },
+        "audienceFit": {
+          "weight": 0.25,
+          "score": 4.5
+        },
+        "purchaseIntent": {
+          "weight": 0.2,
+          "score": 4.4
+        },
+        "contentGap": {
+          "weight": 0.15,
+          "score": null
+        },
+        "affiliateEditorialSuitability": {
+          "weight": 0.15,
+          "score": 3.8
+        },
+        "knownWeightedContribution": 3.83,
+        "maximumIfUnknownContentGapScoresFive": 4.58
+      },
+      "confidence": "Medium",
+      "amazonVerification": "needs_amazon_verification",
+      "pin": {
+        "title": "HydroJug Traveler 40oz Review: Leak Test, Cleaning & Fit",
+        "description": "Considering the HydroJug Traveler 40oz? Compare its flip-straw lid, carrying handle, cup-holder fit, cleaning routine and real-world leak limitations before choosing a large insulated tumbler. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/hydrojug-traveler-40oz-freshly-pickd/",
+        "destinationStatus": "pending until matching KFF page exists",
+        "board": "Drinkware & Tumblers We Love",
+        "imageBrief": "Create an original KFF photograph of the exact owned Freshly Pick'd Traveler beside a car cup-holder and cleaning brush; show the closed flip straw and lid disassembled. Do not use competitor images or manufacturer images without license confirmation."
+      },
+      "videoAngle": "Three-minute practical review: 0:00–0:25 identify exact 40oz variant; 0:25–0:55 demonstrate handle, base and cup-holder fit; 0:55–1:35 test closed-straw leak behavior over a sink (clearly distinguish open-straw spill); 1:35–2:10 inspect lid, straw and cleaning; 2:10–2:40 assess weight and carry comfort; 2:40–3:00 identify who should buy and who should choose a smaller tumbler. Requires owned exact variant; do not claim results before filming."
+    }
+  ]
+}
