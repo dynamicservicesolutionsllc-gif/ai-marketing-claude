@@ -1,0 +1,120 @@
+{
+  "batch": "2026-12-27-morning",
+  "accessed": "2026-12-27",
+  "status": "research_only",
+  "candidates": [
+    {
+      "name": "Pyrex 7201-PC (4-Cup) Blue Food Storage Lid (4-Pack)",
+      "asin": "B07V25NQZX",
+      "variant": "Blue, 4-pack replacement lids for Pyrex 7201 4-cup round glass bowl; ASIN-specific third-party title identifies this pack. Pyrex confirms model 7201 compatibility, but the manufacturer page located is for a single replacement lid, not this exact 4-pack.",
+      "category": "Food storage / replacement container lids",
+      "public_sources": [
+        {
+          "url": "https://parseshelf.com/best-sellers/kitchen/289814-cookware/weekly/",
+          "updated": "2026-12-27",
+          "evidence": "US Cookware seven-day rank comparison records this ASIN-linked Pyrex 7201-PC 4-pack moving #86 to #48, up 38 positions, Dec 20–27. Rank is category position, not sales."
+        },
+        {
+          "url": "https://app.parseshelf.com/best-sellers/asin/B07V25NQZX/",
+          "updated": "2026-11-11 (last visible ASIN-specific rank record)",
+          "evidence": "ASIN-specific page identifies 4-cup blue 4-pack and reported #23 in Cookware on Nov 11; observed 14/14 tracked dates at that time. Older rank evidence, not treated as current."
+        },
+        {
+          "url": "https://pyrexhome.com/products/pyrex-4-cup-round-plastic-lid-dark-blue",
+          "updated": "Accessed 2026-12-27; page update date not stated",
+          "evidence": "Manufacturer identifies the dark-blue replacement lid for Pyrex Simply Store 4-cup round container model 7201; BPA-free plastic, top-rack dishwasher/freezer/microwave safe. This page confirms compatibility family, not the Amazon 4-pack variation."
+        },
+        {
+          "url": "https://www.heltontoolandhome.com/pyrex-7201-pc-4-cup-blue-replacement-lid/",
+          "updated": "Accessed 2026-12-27; page update date not stated",
+          "evidence": "Authorized Pyrex distributor identifies model 7201-PC blue 4-cup replacement lid and warns buyers to match the number on the bowl bottom. Its product page is a single lid, not proof of Amazon 4-pack offer."
+        },
+        {
+          "url": "https://www.asinsight.com/report/US/pyrex-4-cup",
+          "updated": "Report published approximately August 2026; accessed 2026-12-27",
+          "evidence": "Third-party historical estimate lists the ASIN with approximately 2K estimated monthly sales in August 2026. Stale estimate, not actual units and not used as current sales."
+        }
+      ],
+      "audience_fit": "Owners of Pyrex 7201 four-cup round glass bowls who lost, cracked or warped the original lid and want to keep using the existing container rather than replace the whole bowl.",
+      "objections": "Most important objection is fit: 7201 is not interchangeable with other Pyrex bowl sizes or unrelated brands. Buyers may own a different bowl generation, need a single lid rather than a four-pack, or expect the glass bowl to be included. Plastic lids can warp or become brittle; Pyrex says top-rack dishwasher safe, but heat and age may affect longevity.",
+      "score": {
+        "demand": {
+          "weight": 0.25,
+          "score": 4.4
+        },
+        "audience_fit": {
+          "weight": 0.25,
+          "score": 3.8
+        },
+        "purchase_intent": {
+          "weight": 0.2,
+          "score": 4.1
+        },
+        "content_gap": {
+          "weight": 0.15,
+          "score": null
+        },
+        "affiliate_editorial_suitability": {
+          "weight": 0.15,
+          "score": 3.2
+        },
+        "known_weighted_contribution": 3.35,
+        "maximum_if_unknown_content_gap_scores_5": 4.1
+      },
+      "confidence": "Medium",
+      "amazon_status": "needs_amazon_verification",
+      "amazon_url": "https://www.amazon.com/dp/B07V25NQZX",
+      "pinterest": {
+        "title": "Pyrex 7201 Replacement Lids: Check the 4-Cup Fit First",
+        "description": "Need replacement lids for a Pyrex 4-cup bowl? Check the number stamped on the bottom before ordering, then compare the 7201-PC fit, pack quantity, color and care instructions. The glass bowl is not included. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "/picks/pyrex-7201-pc-4-cup-blue-replacement-lids/",
+        "destination_status": "pending_until_matching_site_page_exists",
+        "board": "Kitchen Storage & Meal Prep",
+        "image_brief": "Original KFF photo of an owned Pyrex 7201 four-cup round bowl beside its matching blue replacement lid. Show the model number on the bowl bottom and the lid separately. Do not use competitor imagery; clearly indicate bowl sold separately."
+      },
+      "three_minute_video": {
+        "title": "How to Find the Right Pyrex Replacement Lid (7201-PC Fit Check)",
+        "beats": [
+          "0:00–0:30: Show the common problem of a missing or cracked storage lid.",
+          "0:30–1:00: Locate and read the model number on the bowl bottom.",
+          "1:00–1:35: Compare 7201 round 4-cup compatibility against other Pyrex sizes; do not assume interchangeability.",
+          "1:35–2:05: Demonstrate seating the correct lid on an owned 7201 bowl.",
+          "2:05–2:35: Explain top-rack dishwasher, freezer and microwave care using manufacturer instructions.",
+          "2:35–3:00: Explain when a 4-pack makes sense and remind viewers that the glass bowl is separate."
+        ],
+        "production_condition": "Requires owned Pyrex 7201 bowl and exact lid pack. Demonstrate fit only with the matching model; no invented durability test."
+      }
+    }
+  ],
+  "exclusions": [
+    {
+      "asin": "B00G2XGC88",
+      "reason": "Lodge 12-inch skillet already present in main site/products.json."
+    },
+    {
+      "asin": "B09SS34H3K",
+      "reason": "Caraway 10.5-inch ceramic pan already covered by open PR #144; exact ASIN duplicate."
+    },
+    {
+      "asin": "B0CWH57Q9F",
+      "reason": "Veken 22oz coffee canister already present in main site/products.json."
+    },
+    {
+      "asin": "B0C545KQQM",
+      "reason": "Mueller DuraCast 6-quart Dutch oven already covered by open PR #132."
+    },
+    {
+      "asin": "B0CXPZHTYH",
+      "reason": "WVM splatter cover rank evidence last observed Dec 1, not sufficiently recent for this batch; variant/identity ambiguity across WVM ASINs."
+    }
+  ],
+  "workflow": {
+    "site_products_json": "checked; exact candidate ASIN absent",
+    "sitestripe_json": "checked; exact candidate ASIN absent",
+    "competitor_candidates_root": "not found at requested main path; historical PR #62 branch not checked because PR retrieval unavailable in this run",
+    "pinterest_batch50_root": "not found at requested main path; historical PR #63 branch not checked because PR retrieval unavailable in this run",
+    "open_product_prs": "100 most recent open PRs searched; no exact candidate ASIN match",
+    "workflow_desk": "not written; Hostinger Sites get_site search failed with user-input-required error in non-interactive runtime",
+    "publication": "not authorized; no Pin/site/ledger publication"
+  }
+}
