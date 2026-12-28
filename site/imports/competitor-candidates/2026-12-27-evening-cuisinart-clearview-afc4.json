@@ -1,0 +1,113 @@
+{
+  "batch": "2026-12-27-evening",
+  "accessDate": "2026-12-27",
+  "status": "research_hold",
+  "verificationStatus": "needs_amazon_verification",
+  "product": {
+    "name": "Cuisinart Air Fryer, Glass Basket & ClearView Window, 5 Functions, 4 Qt",
+    "asin": "B0GVPBSXXF",
+    "variant": "Black, 4-quart, model AFC-4",
+    "category": "Small kitchen appliances / countertop air fryers",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVPBSXXF",
+    "manufacturerIdentity": "Cuisinart official AFC-4 product page identifies the 4-quart model as Black; public product records associate UPC 086279268044 with ASIN B0GVPBSXXF. Amazon detail page/offer not directly verified through an authorized source."
+  },
+  "sources": [
+    {
+      "url": "https://www.saneprice.com/product/130199/cuisinart-air-fryer-glass-basket-clearview-window-5-functions-4-qt-basket-style-",
+      "updated": "2026-12-27",
+      "evidence": "Third-party snapshot reports Amazon Air Fryers rank #30 on December 27, 2026. Rank observation only; not unit sales."
+    },
+    {
+      "url": "https://www.cuisinart.com/clearview-4-quart-glass-basket-air-fryer/AFC-4.html",
+      "updated": "Accessed 2026-12-27",
+      "evidence": "Manufacturer confirms AFC-4, Black, 4-quart glass basket, five modes, 1600W, adjustable temperature to 450°F, two custom presets and three-year warranty."
+    },
+    {
+      "url": "https://www.rtings.com/air-fryer/reviews/cuisinart/clearview-4-quart-afc-4",
+      "updated": "2026-12-17",
+      "evidence": "RTINGS hands-on review dated December 17, 2026; reports even cooking for fries but slower cooking, limited fresh-fry batch area and dry fresh proteins."
+    },
+    {
+      "url": "https://www.goodhousekeeping.com/what-to-buy/kitchen-products/a71593976/best-air-fryers-review/",
+      "updated": "2026-11-06",
+      "evidence": "Good Housekeeping kitchen-lab testing includes the Cuisinart ClearView 4-quart glass-basket model and identifies small capacity as a limitation."
+    },
+    {
+      "url": "https://www.bonappetit.com/story/best-air-fryers-reviewed",
+      "updated": "2026-11-18",
+      "evidence": "Bon Appétit product review lists the ClearView glass basket as its best-glass-air-fryer pick and identifies large footprint and non-oven/microwave-safe glass basket as trade-offs."
+    },
+    {
+      "url": "https://slickdeals.net/f/20307231-cuisinart-clearview-4-qt-glass-basket-air-fryer-5-functions-99-95-with-free-shipping-at-amazon",
+      "updated": "2026-11-14",
+      "evidence": "Public deal snapshot included a contemporaneous 4.7-star / 614-rating listing observation and a 2,000+ bought-in-past-month badge. Historical listing snapshot only; ratings/reviews may be shared or changed and badge is not exact unit sales."
+    },
+    {
+      "url": "https://www.asinsight.com/report/US/glass-air-fryers",
+      "updated": "2026-07 (exact date not exposed in retrieved snapshot)",
+      "evidence": "Third-party modeled estimate reported approximately 5,000 units/month for B0GVPBSXXF. Stale estimate, not actual or current sales."
+    }
+  ],
+  "evidence": {
+    "demand": "As of 2026-12-27, SanePrice reported the exact AFC-4 listing at #30 in Amazon Air Fryers. Rank is a relative public-list observation, not units sold. A November 2026 deal snapshot recorded 2,000+ bought in past month at that time; historical third-party Amazon badge observation only, not current unit sales. Historical separate observation: a Nov 14, 2026 public deal snapshot showed a 2,000+ bought-in-past-month badge and 4.7 stars/614 ratings at that time; not exact unit sales or current review counts.",
+    "estimates": "A separate third-party July 2026 category estimate reported approximately 5,000 monthly units for this ASIN. Stale modeled estimate; not treated as actual sales or current demand.",
+    "verifiedSpecs": "Manufacturer AFC-4 page: Black, 4-quart glass basket, 1600W, five cooking modes, adjustable temperature up to 450°F, two custom presets, interior light, PFAS-free ceramic crisper plate and three-year warranty.",
+    "audienceFit": "Small households and cooks who want to watch browning without opening the drawer; buyers interested in glass cooking/serving/storage and a mid-capacity appliance.",
+    "objections": "4-quart capacity can crowd fresh fries; RTINGS found slower cooking and dry fresh proteins in its tests. Unit is relatively heavy and occupies meaningful counter space. Glass basket is not oven- or microwave-safe. Confirm glass handling, cleaning and storage routine before purchase.",
+    "scores": {
+      "demand": {
+        "weight": 0.25,
+        "score": 4
+      },
+      "audienceFit": {
+        "weight": 0.25,
+        "score": 4.2
+      },
+      "purchaseIntent": {
+        "weight": 0.2,
+        "score": 4.4
+      },
+      "contentGap": {
+        "weight": 0.15,
+        "score": null,
+        "status": "unknown; US organic top-10 SERP audit not completed"
+      },
+      "affiliateEditorialSuitability": {
+        "weight": 0.15,
+        "score": 4.3
+      },
+      "knownWeightedContribution": 3.575,
+      "coverage": 0.85,
+      "finalNormalizedScore": null
+    },
+    "confidence": "Medium",
+    "amazonVerification": "needs_amazon_verification"
+  },
+  "pinterest": {
+    "title": "Cuisinart ClearView AFC-4 Review: Glass Basket, Capacity & Results",
+    "description": "Considering the Cuisinart ClearView AFC-4? See what its glass basket, cooking visibility, 4-quart capacity and cleanup offer—and where batch size, counter space and cooking speed may be trade-offs. #ad As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "https://kitchenfindsfavorites.com/picks/cuisinart-clearview-afc-4-glass-basket-air-fryer/",
+    "destinationStatus": "pending_matching_site_page",
+    "board": "Small Kitchen Appliances Worth the Counter Space",
+    "imageBrief": "Original KFF photography of the actual AFC-4 Black unit: top viewing window illuminated, glass basket pulled out beside the base, and a measured single-layer portion of fries. Include counter footprint and basket capacity in frame. Do not use competitor imagery."
+  },
+  "video": {
+    "title": "Cuisinart ClearView AFC-4: Does the Glass Basket Make Air Frying Better?",
+    "runtimeSeconds": 180,
+    "scenes": [
+      "0:00–0:25 — Identify the exact AFC-4 Black model and show the glass basket/window concept.",
+      "0:25–0:55 — Show the 4-quart basket, crisper plate, lid and real counter footprint.",
+      "0:55–1:30 — Demonstrate visibility and a small single-layer frozen-fries batch; label this as KFF hands-on only after filmed.",
+      "1:30–2:05 — Compare crowding for fresh fries and explain the RTINGS findings without presenting them as KFF testing.",
+      "2:05–2:35 — Show basket cleanup/storage limits; explain that the glass basket is not oven- or microwave-safe.",
+      "2:35–3:00 — State who benefits from visibility and who should choose a larger/faster alternative."
+    ],
+    "productionHold": "Requires owned exact AFC-4 sample before hands-on performance claims or finished video."
+  },
+  "relevantExistingMicrosite": "countertop-cooking",
+  "nextActions": [
+    "Confirm exact Amazon ASIN, color, model and current offer through an authorized accessible source.",
+    "Complete the dated US organic top-10 SERP audit for 'Cuisinart ClearView AFC-4 review' and '4 quart glass basket air fryer' before advancing.",
+    "Confirm any live KFF destination before adding a micrositeUrl or publishing."
+  ]
+}
