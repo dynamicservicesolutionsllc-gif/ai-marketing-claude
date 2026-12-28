@@ -1,0 +1,87 @@
+{
+  "batch": "2026-12-28-afternoon",
+  "access_date": "2026-12-28",
+  "asin": "B00PCI71OS",
+  "name": "OXO Enhanced 12\" Frying Pan Skillet, PFAS-Free Ceramic Nonstick",
+  "variant": "12-inch, black listing; manufacturer SKU mapping unresolved (official OXO page SKU CC008281-002B; independent testing identifies CC008281-002). Do not assert Amazon variant/offer verified.",
+  "category": "Cookware / ceramic nonstick skillets",
+  "amazon_url": "https://www.amazon.com/dp/B00PCI71OS",
+  "verification_status": "needs_amazon_verification",
+  "sources": [
+    {
+      "url": "https://www.basketprice.com/p/oxo-enhanced-12-frying-pan-skillet-pfas-free-ceramic-nonstick-du-b00pci71os",
+      "updated": "2026-12-20",
+      "evidence": "Third-party Amazon offer observation identifies ASIN B00PCI71OS, seller Amazon.com, #20 in Skillets as of Dec 20, 2026. Rank, not units sold."
+    },
+    {
+      "url": "https://avahit.com/p/oxo-enhanced-12-frying-pan-skillet-pfas-free-ceramic-b00pci71os",
+      "updated": "2026-12-11",
+      "evidence": "Separate tracker identifies same ASIN at #15 in Skillets on Dec 11, 2026. Historical rank, not sales."
+    },
+    {
+      "url": "https://www.americastestkitchen.com/equipment-reviews/2699",
+      "updated": "2026-08 (page indexed as 4 months old)",
+      "evidence": "America's Test Kitchen evaluates OXO Non-Stick Enhanced Series 12 In Fry Pan, model CC008281-002; notes easy handling and nonstick performance during testing, but no induction compatibility and faster/hotter cooking than conventional nonstick."
+    },
+    {
+      "url": "https://www.oxo.com/enhanced-non-stick-12-inch-frypan.html?___store=oxo",
+      "updated": "not stated; accessed 2026-12-28",
+      "evidence": "Manufacturer page describes diamond-enhanced ceramic coating, hard-anodized body, stainless handle, 12-inch size, oven and dishwasher use. SKU shown as CC008281-002B."
+    },
+    {
+      "url": "https://www.foodandwine.com/oxo-non-toxic-nonstick-skillet-12393496",
+      "updated": "2026-12-28 (search result published today)",
+      "evidence": "Current editorial coverage discusses OXO Enhanced 12-inch frying pan, cooking and cleanup context, with a caveat that nonstick coatings may not last as long as stainless steel or cast iron."
+    }
+  ],
+  "demand_evidence": "Dec 20 third-party tracker recorded #20 in Amazon Skillets for ASIN B00PCI71OS; Dec 11 tracker recorded #15. These are category rank observations, not unit sales. Current Dec 28 OXO brand listing tracker includes Enhanced 12-inch models, but does not unambiguously map this exact ASIN to a Dec 28 rank. No estimated unit sales used.",
+  "audience_fit": "Likely for cooks wanting a broad everyday ceramic nonstick pan for eggs, pancakes, vegetables and quick cleanup; strongest fit is buyers with gas or electric non-induction cooktops.",
+  "objections": "Not induction-compatible per the tested model; ceramic nonstick can require temperature control and may wear sooner than stainless/cast iron; heavy/broad 12-inch footprint; confirm the exact model/SKU before purchase.",
+  "score": {
+    "demand": {
+      "weight": 0.25,
+      "score": 4.2
+    },
+    "audience_fit": {
+      "weight": 0.25,
+      "score": 4.5
+    },
+    "purchase_intent": {
+      "weight": 0.2,
+      "score": 4.4
+    },
+    "content_gap": {
+      "weight": 0.15,
+      "score": null
+    },
+    "affiliate_editorial_suitability": {
+      "weight": 0.15,
+      "score": 4.5
+    },
+    "known_weighted_contribution": 3.73,
+    "coverage": 0.85,
+    "maximum_if_unknown_content_gap_is_5": 4.48
+  },
+  "confidence": "Medium",
+  "pin": {
+    "title": "OXO Enhanced 12-Inch Ceramic Frying Pan: What to Check",
+    "description": "Considering the OXO Enhanced 12-inch ceramic frying pan? Compare its nonstick cooking surface, handling, cooktop compatibility and care requirements before choosing a skillet. #ad As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "/picks/oxo-enhanced-12-inch-ceramic-frying-pan/",
+    "destination_status": "pending_matching_site_page",
+    "board": "Cookware & Pans Worth Comparing",
+    "image_brief": "Original KFF photography of an owned exact pan showing its cooking surface, handle, base and a simple egg-release demonstration. Clearly disclose if a different but visually similar OXO model is used; no competitor imagery."
+  },
+  "video_angle": {
+    "title": "OXO Enhanced 12-Inch Ceramic Pan: Nonstick Results and Cooktop Fit",
+    "duration_seconds": 180,
+    "beats": [
+      "0:00–0:25 identify exact pan and SKU;",
+      "0:25–0:55 inspect base and cooktop compatibility;",
+      "0:55–1:30 demonstrate egg release using a controlled, documented heat setting;",
+      "1:30–2:00 show browning and temperature management;",
+      "2:00–2:30 discuss cleaning and coating-care limitations;",
+      "2:30–3:00 identify who should buy it and who needs induction compatibility."
+    ],
+    "production_hold": "Requires owned sample and exact model confirmation; no KFF hands-on claims before filming."
+  }
+}
