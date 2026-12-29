@@ -1,0 +1,78 @@
+{
+  "batch": "2026-12-28-evening",
+  "accessDate": "2026-12-28",
+  "status": "research_candidate_hold",
+  "verification": "needs_amazon_verification",
+  "product": {
+    "name": "Blue Diamond 8\" Diamond Infused Ceramic Nonstick Frying Pan Skillet, Blue",
+    "asin": "B08223PQFX",
+    "variant": "8-inch blue listing variant per public bestseller snapshot; exact Amazon-to-manufacturer SKU mapping not confirmed",
+    "category": "Cookware / ceramic nonstick frying pans",
+    "sources": [
+      {
+        "url": "https://parseshelf.com/best-sellers/kitchen/289814-cookware/",
+        "updated": "2026-12-28",
+        "evidence": "Amazon US Cookware category snapshot: #37 on 2026-12-28; recorded 4.3 rating and 15,778 reviews; snapshot identifies ASIN B08223PQFX. Category rank and review totals are not unit sales."
+      },
+      {
+        "url": "https://bluediamondshopping.com/products/blue-diamond-8-frypan",
+        "updated": "accessed 2026-12-28",
+        "evidence": "Manufacturer's Classic 8-inch Blue Diamond frypan page confirms an 8-inch ceramic nonstick pan, dimensions, heat-source limitations, and care guidance; no ASIN mapping is published on that page."
+      },
+      {
+        "url": "https://www.consumerreports.org/home-garden/cookware/blue-diamond-diamond-infused-ceramic-frypan-review-a1166686352",
+        "updated": "published approximately 2022; accessed 2026-12-28",
+        "evidence": "Independent Consumer Reports hands-on testing of the Blue Diamond diamond-infused ceramic frypan family. Testing notes good cooking evenness and food release, while documenting nonstick performance degradation under prolonged high heat. Not confirmed as the exact 8-inch ASIN variant."
+      }
+    ],
+    "evidence": "Dated demand evidence: category position #37 in Amazon US Cookware on 2026-12-28; 4.3/5 and 15,778 reviews were third-party snapshot fields. These are imperfect popularity/review signals, not sales units or a sales estimate. Independent exact-variant sales data unavailable.",
+    "audienceFit": "Likely useful for solo cooks, small households, and buyers who regularly cook eggs or small portions and want a compact ceramic pan. Objections to address: 8-inch cooking area is too small for multi-person meals; not all versions are induction-compatible; nonstick performance can decline with overheating; ceramic coating requires realistic care expectations.",
+    "score": {
+      "demand": {
+        "weight": 0.25,
+        "value": 4.5
+      },
+      "audienceFit": {
+        "weight": 0.25,
+        "value": 4.2
+      },
+      "purchaseIntent": {
+        "weight": 0.2,
+        "value": 4.1
+      },
+      "contentGap": {
+        "weight": 0.15,
+        "value": "unknown"
+      },
+      "affiliateEditorialSuitability": {
+        "weight": 0.15,
+        "value": 4.2
+      },
+      "knownWeightedContribution": 3.625,
+      "evidenceCoverage": 0.85,
+      "normalizedKnownScore": 4.26,
+      "confidence": "Medium-Low"
+    },
+    "pin": {
+      "title": "Blue Diamond 8-Inch Ceramic Frying Pan: Size and Care Checks",
+      "description": "Considering a compact ceramic frying pan? See what an 8-inch Blue Diamond skillet is suited for, which cooktops to check, and how heat and care can affect nonstick performance before choosing a pan. #ad As an Amazon Associate I earn from qualifying purchases.",
+      "destination": "https://kitchenfindsfavorites.com/picks/blue-diamond-8-inch-ceramic-frying-pan/",
+      "destinationStatus": "pending_page_not_confirmed",
+      "board": "Cookware & Pans Worth Comparing",
+      "imageBrief": "Create original KFF photography only from an owned exact pan: top-down 8-inch scale reference beside a standard dinner plate, close-up of cooking surface, and a simple egg/one-person portion setup. Do not use competitor imagery."
+    },
+    "videoAngle": {
+      "title": "Is an 8-Inch Ceramic Frying Pan Big Enough?",
+      "runtime": "3:00",
+      "beats": [
+        "0:00-0:25 identify the 8-inch size and intended use",
+        "0:25-0:55 compare its cooking area with a dinner plate and a 10-inch pan",
+        "0:55-1:30 demonstrate a single-portion egg or side dish using an owned exact unit",
+        "1:30-2:00 explain cooktop compatibility and manufacturer heat limits",
+        "2:00-2:30 show manufacturer-recommended cleaning and care",
+        "2:30-3:00 explain who should buy an 8-inch pan and who needs a larger skillet"
+      ],
+      "productionCondition": "Requires owned exact variant; do not imply KFF hands-on testing before production."
+    }
+  }
+}
