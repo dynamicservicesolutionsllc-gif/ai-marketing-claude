@@ -1,0 +1,93 @@
+{
+  "batch": "2026-12-29-afternoon",
+  "accessed": "2026-12-29",
+  "market": "Amazon US",
+  "status": "research_only_hold",
+  "candidates": [
+    {
+      "name": "Homaxy 100% Cotton Waffle Weave Kitchen Dish Cloths 6-Pack, Dark Grey | 12 x 12 Inches",
+      "asin": "B07WMQP4SF",
+      "variant": "Dark Grey; 12 x 12 inch; 6-pack; public retailer cross-reference lists model/MPN XWJ001 and EAN 6919602631021. Exact Amazon selected variation and live offer not confirmed through an authorized Amazon source.",
+      "category": "Kitchen textiles / cotton dish cloths",
+      "amazon_status": "needs_amazon_verification",
+      "public_sources": [
+        {
+          "url": "https://parseshelf.com/best-sellers/asin/B07WMQP4SF/",
+          "updated": "2026-12-29",
+          "evidence": "Exact-ASIN US rank history: #2 in Kitchen & Table Linens and #3 in Dining & Entertaining on 2026-12-29; observed in Kitchen & Table Linens on 8/8 recent recorded dates; Kitchen & Dining rank #93 on 2026-11-29 to #22 on 2026-12-29 (+71 positions). The page reports an Amazon 20,000+ bought-in-past-month badge; this is a public threshold badge, not exact units. Category ranks are positions, not sales."
+        },
+        {
+          "url": "https://www.thekitchn.com/best-dish-cloths-23520916",
+          "updated": "2026-02-18",
+          "evidence": "The Kitchn updated its independent editorial dish-cloth guide on 2026-02-18 and included the Homaxy 100% cotton waffle-weave 6-pack, 12 x 12 inch, as its small dish-towel selection. It notes absorbency and care considerations, including possible shrinkage. Editorial inclusion is not a laboratory test."
+        },
+        {
+          "url": "https://bazar.earth/products/B07WMQP4SF",
+          "updated": "not stated; accessed 2026-12-29",
+          "evidence": "Independent retailer product record cross-references ASIN B07WMQP4SF to Homaxy model/MPN XWJ001, EAN 6919602631021, Dark Grey, 12 x 12 inch, six-pack. Retailer record is a secondary identity source, not Amazon verification."
+        },
+        {
+          "url": "https://img.team/products/B07WMQP4SF",
+          "updated": "2026-10-23 capture",
+          "evidence": "Independent product-data record separately identifies ASIN B07WMQP4SF as Homaxy 100% Cotton Waffle Weave Kitchen Dish Cloths 6-Pack, Dark Grey, 12 x 12 inches."
+        }
+      ],
+      "audience_fit": "Home cooks who want reusable small cloths for wiping counters, drying hands, handling dishes and reducing reliance on disposable paper towels; especially households that prefer compact cloths and can launder them frequently.",
+      "objections": "12 x 12 inches may be too small for drying large cookware or broad counters; cotton can shrink if care instructions are ignored; absorbency and drying speed may change with laundering; buyers may prefer microfiber or larger terry towels for different tasks; color and pack-count variation must be checked.",
+      "score": {
+        "demand": {
+          "weight": 0.25,
+          "score": 4.8
+        },
+        "audience_fit": {
+          "weight": 0.25,
+          "score": 4.5
+        },
+        "purchase_intent": {
+          "weight": 0.2,
+          "score": 4.2
+        },
+        "content_gap": {
+          "weight": 0.15,
+          "score": null,
+          "reason": "Dated US Google organic top-ten audit not completed."
+        },
+        "affiliate_editorial_suitability": {
+          "weight": 0.15,
+          "score": 4.2
+        },
+        "known_weighted_contribution": 3.795,
+        "evidence_coverage": 0.85,
+        "maximum_if_unknown_content_gap_scores_5": 4.545,
+        "final_normalized_score": "deferred"
+      },
+      "confidence": "Medium",
+      "research_decision": "Private research hold. Strong dated category-rank evidence and dated editorial inclusion; exact Amazon variation/offer not authorized-confirmed and Google content-gap audit incomplete.",
+      "pinterest": {
+        "title": "Homaxy 12x12 Cotton Dish Cloths: Size, Care & Use Checks",
+        "description": "Considering reusable cotton dish cloths? Compare the 12 x 12-inch size, waffle-weave format, everyday kitchen uses and washing-care considerations before choosing a six-pack. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/homaxy-12x12-cotton-waffle-weave-dish-cloths/",
+        "destination_status": "pending_until_matching_site_page_exists",
+        "board": "Small Kitchen Gadgets We Love",
+        "image_brief": "Original KFF photography of an owned exact dark-grey six-pack: show one cloth beside a ruler, a folded stack, and separate real-use frames for wiping a counter and drying a glass. Photograph only KFF-owned sample; no competitor imagery."
+      },
+      "three_minute_video": {
+        "title": "Are 12 x 12 Cotton Dish Cloths Big Enough for Everyday Kitchen Jobs?",
+        "beats": [
+          "0:00–0:25 — Identify the exact dark-grey six-pack and confirm the package contents.",
+          "0:25–0:55 — Measure one cloth and compare its usable area with a larger dish towel.",
+          "0:55–1:30 — Demonstrate controlled water pickup and wringing using the owned sample; report observed results only.",
+          "1:30–2:00 — Test real jobs: drying a glass, wiping a small spill and cleaning a counter.",
+          "2:00–2:30 — Show the label care instructions and document dimensional change after laundering if tested.",
+          "2:30–3:00 — Explain who benefits from compact cloths and who should choose larger towels."
+        ],
+        "production_condition": "Requires an owned exact-model sample and actual tests. No hands-on results are claimed in this research record."
+      }
+    }
+  ],
+  "workflow": {
+    "github": "one draft PR per batch; no merge",
+    "workflow_desk": "not submitted; Hostinger Sites get_site returned non-interactive user-input requirement",
+    "publishing": "no Pins, website pages, or SiteStripe records published or changed"
+  }
+}
