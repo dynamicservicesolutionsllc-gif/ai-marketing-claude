@@ -1,0 +1,108 @@
+{
+  "research_date": "2026-12-29",
+  "access_date": "2026-12-29",
+  "status": "HOLD",
+  "amazon_verification": "needs_amazon_verification",
+  "product": {
+    "name": "CAROTE Non Stick Frying Pan, 10 Inch Classic Granite Skillet with Glass Lid",
+    "asin": "B08CS95K8L",
+    "variant": "10-inch Classic Granite skillet with glass lid; exact Amazon selected variant and offer not authorized-confirmed",
+    "category": "Cookware / 10-inch nonstick frying pans",
+    "public_sources": [
+      {
+        "url": "https://parseshelf.com/best-sellers/kitchen/289814-cookware/",
+        "updated": "2026-12-29",
+        "type": "US Amazon category rank snapshot"
+      },
+      {
+        "url": "https://carote.world/",
+        "updated": "accessed 2026-12-29; page update date not stated",
+        "type": "manufacturer product-family specifications and care"
+      },
+      {
+        "url": "https://theskillfulcook.com/carote-cookware-review/",
+        "updated": "page published approximately 2025; page says 2026 test context",
+        "type": "independent cookware-family hands-on review"
+      },
+      {
+        "url": "https://parseshelf.com/best-sellers/asin/B08CS95K8L/",
+        "updated": "2026-11-04",
+        "type": "historical exact-ASIN rank snapshot"
+      }
+    ],
+    "evidence": {
+      "rank": "ParseShelf records B08CS95K8L at #42 in US Cookware on 2026-12-29, up from #98 on 2026-12-22 (+56 positions). This is a third-party category rank, not unit sales.",
+      "historical_rank": "ParseShelf exact-ASIN history records #16 in Cookware on 2026-11-04, observed on 14 of 14 visible dates at that time. This is historical rank evidence, not a current rank series.",
+      "sales_estimate": "Unknown; no sales estimate used.",
+      "rating_review_count": "Current exact-ASIN rating/review count not used; any public third-party counts are not treated as verified current Amazon fields.",
+      "manufacturer": "CAROTE describes granite-style nonstick cookware, induction-compatible lines, glass-lid options and recommends low-to-medium heat and gentle utensils. The site describes a product family, not an exact ASIN crosswalk.",
+      "editorial": "The Skillful Cook's CAROTE cookware hands-on review discusses a related cookware family and a 10-inch skillet, but exact B08CS95K8L variant identity is not established. No exact-ASIN lab test found.",
+      "identity": "Public non-Amazon product records associate ASIN B08CS95K8L with the 10-inch Classic Granite skillet with glass lid. Manufacturer SKU/GTIN-to-ASIN crosswalk remains unconfirmed."
+    },
+    "audience_fit": "Home cooks needing a general-purpose 10-inch skillet for eggs, omelets, quick sautés and everyday portions; particularly buyers who want a glass lid and induction-compatible base.",
+    "objections": [
+      "Exact coating chemistry and durability are not independently established for this ASIN.",
+      "Confirm the lid is included in the selected 10-inch variation; related size/no-lid options exist.",
+      "Confirm cooktop compatibility for the exact pan base.",
+      "Nonstick lifespan and dishwasher-care trade-offs need clearer model-specific evidence.",
+      "A 10-inch pan may be too small for larger family portions."
+    ],
+    "score": {
+      "framework": {
+        "demand": 0.25,
+        "audience_fit": 0.25,
+        "purchase_intent": 0.2,
+        "content_gap": 0.15,
+        "affiliate_editorial_suitability": 0.15
+      },
+      "ratings": {
+        "demand": 4.5,
+        "audience_fit": 4.1,
+        "purchase_intent": 4.4,
+        "content_gap": null,
+        "affiliate_editorial_suitability": 4
+      },
+      "known_weighted_contribution": 3.63,
+      "evidence_coverage": 0.85,
+      "maximum_if_unknown_gap_were_5": 4.38,
+      "final_normalized_score": null,
+      "confidence": "Low",
+      "reason": "Recent exact-ASIN category rank is strong, but Amazon offer/variation verification, manufacturer ASIN crosswalk, exact-model testing and US organic top-ten content-gap audit remain incomplete."
+    },
+    "pinterest": {
+      "title": "CAROTE 10-Inch Nonstick Skillet: Glass Lid & Fit Checks",
+      "description": "Considering the CAROTE 10-inch nonstick skillet? Check the glass-lid configuration, cooktop compatibility, coating-care needs and pan size before choosing an everyday frying pan. #ad As an Amazon Associate I earn from qualifying purchases.",
+      "destination": "https://kitchenfindsfavorites.com/picks/carote-10-inch-classic-granite-skillet-glass-lid/",
+      "destination_status": "pending_matching_site_page",
+      "board": "Cookware & Pans Worth Comparing",
+      "image_brief": "Original KFF photography of an owned exact 10-inch CAROTE pan and matching glass lid. Show the base, cooking surface, handle and actual diameter beside a measuring tape. Do not use competitor imagery."
+    },
+    "video_angle": {
+      "title": "CAROTE 10-Inch Skillet: Is It the Right Everyday Pan?",
+      "runtime_seconds": 180,
+      "scenes": [
+        "0:00–0:25 identify exact pan and included lid",
+        "0:25–0:55 measure cooking surface and explain 10-inch capacity",
+        "0:55–1:30 demonstrate a controlled egg or omelet preparation with owned sample",
+        "1:30–2:00 inspect base and verify cooktop compatibility",
+        "2:00–2:30 show care and cleaning routine",
+        "2:30–3:00 explain who benefits and who needs a larger or different pan"
+      ],
+      "production_gate": "Requires owned exact ASIN-matched pan and lid; no hands-on claims before filming."
+    }
+  },
+  "deduplication": {
+    "site/products.json": "ASIN not present",
+    "site/imports/sitestripe.json": "ASIN not present",
+    "site/imports/competitor-candidates.json": "Checked at PR #62 branch; ASIN not present",
+    "site/imports/pinterest-research-batch-50.json": "Checked at PR #63 branch; ASIN not present",
+    "open_product_prs": "Exact-ASIN search returned zero matches; CAROTE 26-piece set PR #189 is a different product and ASIN."
+  },
+  "next_gates": [
+    "authorized Amazon page/variation/offer confirmation",
+    "manufacturer SKU or GTIN crosswalk to ASIN",
+    "US Google organic top-ten audit for buyer-intent keyword",
+    "exact-model independent testing or explicitly label editorial family context",
+    "confirm matching KFF microsite and page registry"
+  ]
+}
