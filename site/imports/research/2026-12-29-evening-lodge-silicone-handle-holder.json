@@ -1,0 +1,95 @@
+{
+  "batch": "2026-12-29-evening",
+  "accessed_at": "2026-12-29",
+  "status": "research_hold",
+  "verification_status": "needs_amazon_verification",
+  "asin": "B004QM8W5S",
+  "name": "Lodge Silicone Hot Handle Holder for 9 Inch and Larger Skillets, Red",
+  "variant": "Red, manufacturer model ASHH41; single holder. Official manufacturer confirms red ASHH41; authorized Amazon ASIN crosswalk unavailable.",
+  "category": "Cookware accessories / cast-iron handle protection",
+  "sources": [
+    {
+      "url": "https://parseshelf.com/best-sellers/kitchen/1063916-kitchen-and-table-linens/",
+      "updated": "2026-12-29",
+      "evidence": "Amazon US Kitchen & Table Linens rank #23 on 2026-12-29; observed #83 on 2026-11-30 and #23 on 2026-12-29; seven consecutive snapshots. Rank is not units sold."
+    },
+    {
+      "url": "https://www.lodgecastiron.com/products/silicone-handle-holder?variant=51685758534004",
+      "updated": "accessed 2026-12-29",
+      "evidence": "Official Lodge page identifies red ASHH41; fits traditional Lodge handles on skillets 9 inches and larger; up to 500°F material rating; not for oven, direct flame, cooking, grilling or baking; dishwasher safe."
+    },
+    {
+      "url": "https://www.techgearlab.com/topics/kitchen/best-pot-holders",
+      "updated": "approximately 2023",
+      "evidence": "Independent comparative testing discusses Lodge Silicone Handle Holder fit, insulation duration, grip and not-oven-safe limitation; exact ASIN mapping not established."
+    },
+    {
+      "url": "https://www.asinsight.com/report/US/silicone-pan-handle-covers",
+      "updated": "2026-08",
+      "evidence": "Historical third-party estimate approximately 2,000 units/month for red Lodge handle-holder ASIN in August 2026; not current actual sales and not treated as rank."
+    }
+  ],
+  "evidence": "Current public category position #23 in Amazon US Kitchen & Table Linens on 2026-12-29, with recorded movement #83 on 2026-11-30 to #23 on 2026-12-29. Separate historical estimated monthly sales about 2,000 in August 2026. Independent comparative testing identifies fit and grip trade-offs; official Lodge documentation supplies specifications and use limitations.",
+  "audience_fit": "Cast-iron owners who move or serve hot Lodge skillets with traditional keyhole handles and want a compact removable grip.",
+  "buying_objections": [
+    "Only fits traditional-style handles on skillets 9 inches and larger; not universal.",
+    "Not intended to remain on cookware during cooking, grilling or baking; remove before oven use.",
+    "Independent testing reports relatively thin silicone and shorter insulation duration than some alternatives.",
+    "Grip may not suit every pan shape or greasy handle."
+  ],
+  "keyword": "Lodge silicone hot handle holder review",
+  "related_keywords": [
+    "cast iron skillet handle cover",
+    "Lodge ASHH41 red handle holder",
+    "silicone handle cover for Lodge skillet"
+  ],
+  "weighted_score": {
+    "demand": {
+      "weight": 0.25,
+      "score": 4.7
+    },
+    "audience_fit": {
+      "weight": 0.25,
+      "score": 4.5
+    },
+    "purchase_intent": {
+      "weight": 0.2,
+      "score": 4.3
+    },
+    "content_gap": {
+      "weight": 0.15,
+      "score": null
+    },
+    "affiliate_editorial_suitability": {
+      "weight": 0.15,
+      "score": 4.2
+    },
+    "known_weighted_contribution": 3.74,
+    "evidence_coverage_percent": 85,
+    "maximum_if_unknown_content_gap_is_5": 4.49,
+    "confidence": "Medium"
+  },
+  "content_gap_status": "Unknown; dated US Google organic top-ten review not completed. Candidate cannot advance until a specific unanswered buyer question is documented.",
+  "amazonUrl": "https://www.amazon.com/dp/B004QM8W5S",
+  "pinterest": {
+    "title": "Lodge Silicone Handle Holder: Fit and Heat-Safety Checks",
+    "description": "Own a cast-iron skillet? Check whether the Lodge silicone handle holder fits your pan, when to remove it, and the grip and heat-protection trade-offs before choosing a handle cover. #ad As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "/picks/lodge-silicone-hot-handle-holder-red/",
+    "destination_status": "pending_matching_site_page",
+    "board": "Cast Iron Cooking Essentials",
+    "image_brief": "Original KFF photography of an owned red ASHH41 fitted to a compatible Lodge skillet while cool; show the keyhole handle fit and a visible reminder to remove the holder before oven use. No competitor imagery."
+  },
+  "three_minute_video": {
+    "title": "Lodge Silicone Handle Holder: Does It Fit and When Should You Remove It?",
+    "beats": [
+      "0:00–0:25 identify ASHH41 and compatible traditional Lodge keyhole handle",
+      "0:25–0:55 demonstrate fit on a cool compatible skillet",
+      "0:55–1:30 explain the 500°F material rating and why it is not permission to leave it on during cooking or put it in the oven",
+      "1:30–2:05 demonstrate grip and handling limitations without unsafe heat exposure",
+      "2:05–2:35 compare sleeve with a full oven mitt or pot holder",
+      "2:35–3:00 summarize ideal buyer and alternatives"
+    ],
+    "production_requirement": "Owned exact model sample; no hands-on or heat-test claims until safely performed and documented."
+  },
+  "next_action": "Verify exact ASIN-to-ASHH41 identity through an already-authorized Amazon source if available, then complete dated US Google organic top-ten gap review. Keep private until both pass."
+}
