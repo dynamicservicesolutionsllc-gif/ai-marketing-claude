@@ -64,9 +64,9 @@
       "weight": 0.15,
       "score": 4.2
     },
-    "known_weighted_contribution": 3.74,
+    "known_weighted_contribution": 3.79,
     "evidence_coverage_percent": 85,
-    "maximum_if_unknown_content_gap_is_5": 4.49,
+    "maximum_if_unknown_content_gap_is_5": 4.54,
     "confidence": "Medium"
   },
   "content_gap_status": "Unknown; dated US Google organic top-ten review not completed. Candidate cannot advance until a specific unanswered buyer question is documented.",
