@@ -1,0 +1,97 @@
+{
+  "batch": "2026-12-31-morning",
+  "accessed_at": "2026-12-31",
+  "status": "research_hold",
+  "verification_status": "needs_amazon_verification",
+  "asin": "B0GWCGDW49",
+  "name": "Astercook Cooking Spoon, 2 Pack, Nonstick Safe Silicone Spoonula Spatula | Long Wooden Handles, Heat Resistant, BPA-Free, Built-in Spoon Rest",
+  "variant": "Black & Gray, 12.2 inches, 2-piece set; public secondary product records associate this ASIN with model A60.CS02WS01S-BG. Amazon selected variation and current offer not directly verified.",
+  "category": "Kitchen utensils / silicone spoonula cooking tools",
+  "sources": [
+    {
+      "url": "https://parseshelf.com/best-sellers/kitchen/289754-kitchen-utensils-and-gadgets/",
+      "updated": "2026-12-31",
+      "evidence": "ParseShelf's dated Amazon US Kitchen Utensils & Gadgets snapshot records this exact ASIN at category rank #1 on 2026-12-31, with 4.8/5 and 1,318 reviews displayed. Rank and review count are third-party observations, not unit sales or a verified current Amazon offer."
+    },
+    {
+      "url": "https://www.astercooks.com/product/astercook-cooking-spoon-2-pack-nonstick-safe-silicone-spatula/",
+      "updated": "accessed 2026-12-31; page crawl approximately 2026-09",
+      "evidence": "Manufacturer product page describes a two-piece silicone spoonula set with long wooden handles, flexible nonstick-safe silicone heads and uses including stirring, scooping, scraping, mixing and serving. It is manufacturer-family evidence; exact Amazon ASIN mapping is not stated on this page."
+    },
+    {
+      "url": "https://www.outletpicks.com/deals/astercook-cooking-spoon-2-pack-nonstick-safe-silicone-spoonula-s-b0gwcgdw49",
+      "updated": "2026-12-24",
+      "evidence": "Secondary public ASIN cross-reference identifies B0GWCGDW49 with model A60.CS02WS01S-BG, Black & Gray, 12.2 inches, two-piece set and long wooden handles. This is not authorized Amazon verification."
+    },
+    {
+      "url": "https://www.xydc.com/opendata/search-term-analysis/US/top%20kitchen%20gadgets%202026",
+      "updated": "2026-12-29",
+      "evidence": "Public ASIN-level natural-search snapshot lists B0GWCGDW49 in the first visibility tier and at natural search position 1 on page 1 on 2026-12-30. The snapshot separately displays a 20,000+ bought badge; this is a rounded threshold badge, not exact units, and is not used as a sales estimate."
+    }
+  ],
+  "evidence": "Current public category-rank evidence: ParseShelf records exact ASIN B0GWCGDW49 at #1 in Amazon US Kitchen Utensils & Gadgets on 2026-12-31, displaying 4.8/5 and 1,318 reviews. Separately, an ASIN-level natural-search snapshot dated 2026-12-29 shows first-tier organic visibility and a page-1 natural position of #1 on 2026-12-30. A 20,000+ bought badge appears in that snapshot but is a rounded threshold badge, not audited or exact unit sales. Manufacturer product-family documentation describes the 2-piece spoonula design; a secondary record cross-references the ASIN to model A60.CS02WS01S-BG, Black & Gray, 12.2 inches. No actual unit sales or monthly sales estimate is asserted.",
+  "audience_fit": "Home cooks using nonstick, ceramic or enamel cookware who want one utensil to stir, scoop, scrape and serve; especially apartment cooks and households trying to reduce the number of tools in a drawer.",
+  "buying_objections": [
+    "Wooden handles require hand washing and careful drying rather than routine dishwasher cleaning.",
+    "The flexible silicone edge may not scrape every pan or bowl shape equally well.",
+    "A spoonula is a compromise tool; buyers who need a rigid turner or a narrow jar scraper may still need separate utensils.",
+    "The 12.2-inch length and handle bulk may be awkward in shallow drawers or small utensil crocks.",
+    "The heat-resistance claim and exact model/variant need confirmation against the authorized Amazon listing before being repeated as a listing-specific claim."
+  ],
+  "keyword": "Astercook silicone spoonula 2 pack review",
+  "related_keywords": [
+    "silicone spoonula for nonstick cookware",
+    "silicone cooking spoon with wooden handle",
+    "spoonula versus spatula",
+    "kitchen utensil set for nonstick pans"
+  ],
+  "weighted_score": {
+    "demand": {
+      "weight": 0.25,
+      "score": 4.8
+    },
+    "audience_fit": {
+      "weight": 0.25,
+      "score": 4.5
+    },
+    "purchase_intent": {
+      "weight": 0.2,
+      "score": 4.2
+    },
+    "content_gap": {
+      "weight": 0.15,
+      "score": null
+    },
+    "affiliate_editorial_suitability": {
+      "weight": 0.15,
+      "score": 4
+    },
+    "known_weighted_contribution": 3.765,
+    "evidence_coverage_percent": 85,
+    "maximum_if_unknown_content_gap_is_5": 4.515,
+    "confidence": "Medium"
+  },
+  "content_gap_status": "Unknown. A dated US Google organic top-ten review for the purchase-intent keyword has not been completed; do not infer a gap from the bestseller rank or general editorial coverage. Candidate cannot advance until a specific unanswered buyer question is documented.",
+  "amazonUrl": "https://www.amazon.com/dp/B0GWCGDW49",
+  "pinterest": {
+    "title": "Astercook Silicone Spoonula Set: What to Check Before Buying",
+    "description": "Need a flexible utensil for nonstick cookware? Compare the Astercook 2-piece silicone spoonula set's wooden-handle care, reach, scraping shape and everyday uses before deciding whether it can replace a separate spoon and spatula. #ad As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "/picks/astercook-silicone-spoonula-set/",
+    "destination_status": "pending_matching_site_page",
+    "board": "Small Kitchen Gadgets We Love",
+    "image_brief": "Original KFF photography of an owned exact-model Black & Gray two-piece set beside a nonstick skillet and mixing bowl. Show the spoon-shaped head, flexible edge and 12.2-inch handle with neutral kitchen styling. No competitor images or copied product photography."
+  },
+  "three_minute_video": {
+    "title": "Astercook Spoonula Set: Can Two Tools Replace a Spoon and Spatula?",
+    "beats": [
+      "0:00–0:25 introduce the two-piece spoonula concept and the drawer-clutter problem",
+      "0:25–0:55 show the exact Black & Gray set, handle length and head shape",
+      "0:55–1:25 demonstrate stirring and scooping in a saucepan",
+      "1:25–1:55 demonstrate scraping a mixing bowl and discuss where a flexible edge helps or falls short",
+      "1:55–2:25 cover wooden-handle care, hand-washing and storage trade-offs",
+      "2:25–3:00 identify the buyer who benefits and the buyer who should keep separate rigid and narrow tools"
+    ],
+    "production_requirement": "Use an owned exact-model sample. Do not claim hands-on testing, heat performance or nonstick safety unless the exact sample is tested under documented, safe conditions."
+  },
+  "next_action": "Complete dated US Google organic top-ten review for the purchase-intent keyword, document one concrete content gap, and verify the exact ASIN/variant through an already-authorized Amazon source if available. Keep private until both checks pass."
+}
