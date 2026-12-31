@@ -1,0 +1,97 @@
+{
+  "batch": "2026-12-31-afternoon",
+  "accessed_at": "2026-12-31",
+  "status": "research_hold",
+  "verification_status": "needs_amazon_verification",
+  "asin": "B0CQY78HV6",
+  "name": "Maestri House S2 Espresso Coffee Scale with Timer, 0.1g Precision Shot Scale",
+  "variant": "Manufacturer's S2 / model K112 family; manufacturer lists multiple colors. The Amazon ASIN-to-color selection and current offer were not directly confirmed; exact selected color unknown.",
+  "category": "Coffee preparation / espresso and pour-over scales",
+  "sources": [
+    {
+      "url": "https://parseshelf.com/best-sellers/kitchen/289754-kitchen-utensils-and-gadgets/",
+      "updated": "2026-12-31",
+      "evidence": "ParseShelf's 2026-12-31 US Kitchen Utensils & Gadgets snapshot lists this exact ASIN at category position #28 with a displayed 4.3 rating and 4,893 reviews. Rank and displayed review count are third-party observations, not unit sales or verified current Amazon offer."
+    },
+    {
+      "url": "https://www.maestrihouse.com/products/s2-glass-espresso-scale-with-timer?variant=45133243941046",
+      "updated": "accessed 2026-12-31; page update date not stated",
+      "evidence": "Manufacturer's S2 product-family page identifies model K112, 4.13 × 4.13 inch platform, 0.1 g display increments, 2 kg stated capacity, auto/manual timer modes and USB-C charging. Manufacturer specifications are not independent accuracy testing; the selected Amazon color/variation is not established."
+    },
+    {
+      "url": "https://simply-reviewed.com/maestri-house-s2-coffee-scale-review/",
+      "updated": "2026-10-31",
+      "evidence": "Independent hands-on review of Maestri House S2, based on a reviewer-purchased sample. It discusses compact single-cup fit, small platform limitations with larger carafes, removable rubber mat cleaning, USB-C cable length and overall usability. The article's Amazon shortlink was inaccessible during this run, so its exact ASIN mapping is not claimed as confirmed."
+    },
+    {
+      "url": "https://counterandcup.com/products/B0CQY78HV6/",
+      "updated": "document review 2026-11-11",
+      "evidence": "A separate public product research page cross-references ASIN B0CQY78HV6 to the Maestri House S2 and summarizes manufacturer dimensions, range and timer features. It explicitly states that it did not test the product hands-on and that seller/version remain to be confirmed."
+    }
+  ],
+  "evidence": "ParseShelf's dated 2026-12-31 Amazon US Kitchen Utensils & Gadgets snapshot records ASIN B0CQY78HV6 at #28 and displays 4.3/5 with 4,893 reviews. This is category-rank evidence and a third-party snapshot of review metadata, not sales volume. No audited unit sales or monthly sales estimate was found. The manufacturer documents S2 model K112 family specifications. Simply Reviewed published an independent hands-on S2 review updated 2026-10-31 and describes practical fit and care limitations; its Amazon redirect did not expose a directly verifiable ASIN in this run. Counter & Cup separately maps B0CQY78HV6 to the S2, but does not claim hands-on testing. Exact Amazon variant, color, seller and offer remain unverified.",
+  "audience_fit": "Home espresso and pour-over hobbyists making one cup at a time who need a compact scale with a built-in timer and limited counter space. Less suitable for buyers routinely weighing large servers or multi-cup carafes.",
+  "buying_objections": [
+    "The small weighing platform may not comfortably support larger carafes even though the stated capacity is 2 kg.",
+    "The removable protective mat can collect cup rings and watermarks and may need extra cleaning.",
+    "Buyers should not treat 0.1 g display increments as independently verified measurement accuracy.",
+    "The included USB-C cable may be short; charging and battery expectations need hands-on confirmation.",
+    "Exact Amazon-selected color, seller, included accessories and current offer are not verified."
+  ],
+  "keyword": "Maestri House S2 espresso scale review",
+  "related_keywords": [
+    "compact espresso scale with timer",
+    "coffee scale for small espresso drip tray",
+    "espresso scale vs pour over scale",
+    "Maestri House S2 scale dimensions"
+  ],
+  "weighted_score": {
+    "demand": {
+      "weight": 0.25,
+      "score": 4
+    },
+    "audience_fit": {
+      "weight": 0.25,
+      "score": 4
+    },
+    "purchase_intent": {
+      "weight": 0.2,
+      "score": 4.2
+    },
+    "content_gap": {
+      "weight": 0.15,
+      "score": null
+    },
+    "affiliate_editorial_suitability": {
+      "weight": 0.15,
+      "score": 4.2
+    },
+    "known_weighted_contribution": 3.47,
+    "evidence_coverage_percent": 85,
+    "maximum_if_unknown_content_gap_is_5": 4.22,
+    "confidence": "Medium"
+  },
+  "content_gap_status": "Unknown. A dated, ordered US Google organic top-ten review for the primary purchase-intent keyword was not completed. The independent review surfaces fit and care objections, but that alone does not prove a search-result gap. Do not advance until the top-ten review documents an unanswered buyer question.",
+  "amazonUrl": "https://www.amazon.com/dp/B0CQY78HV6",
+  "pinterest": {
+    "title": "Maestri House S2 Espresso Scale Review: Fit, Timer & Trade-Offs",
+    "description": "Considering a compact espresso scale with a timer? See what matters before choosing the Maestri House S2: drip-tray and cup clearance, small-platform limits, removable-mat cleaning and everyday brewing fit. #ad As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "/picks/maestri-house-s2-espresso-scale/",
+    "destination_status": "pending_matching_site_page",
+    "board": "Coffee & Espresso Bar Essentials",
+    "image_brief": "Original KFF photography of an owned exact-model S2 beside a single espresso cup and compact espresso machine. Show the platform footprint and display clearly; use original images only. Add dimensions only after confirming the exact sample against the maker's specification."
+  },
+  "three_minute_video": {
+    "title": "Is the Maestri House S2 Big Enough for Your Espresso Setup?",
+    "beats": [
+      "0:00–0:25 introduce the small-scale-versus-large-carafe fit question",
+      "0:25–0:55 show the exact sample, platform footprint and control layout",
+      "0:55–1:25 demonstrate a single-cup espresso weighing and timer workflow",
+      "1:25–1:55 test cup and carafe clearance on two setups; show any display obstruction",
+      "1:55–2:25 examine the removable mat, wipe-down and USB-C charging details",
+      "2:25–3:00 summarize who benefits from the compact footprint and who should choose a larger platform"
+    ],
+    "production_requirement": "Use an owned exact-model sample. If checking accuracy, compare against a traceable reference weight and report measured results; do not present 0.1 g display increments as verified accuracy. No hands-on claims until the test is actually performed."
+  },
+  "next_action": "Verify exact ASIN-to-K112/color mapping through an already-authorized Amazon source if available; complete the dated US organic top-ten review and record a specific content gap. Keep private until both checks pass."
+}
