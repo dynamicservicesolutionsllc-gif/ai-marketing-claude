@@ -1,0 +1,50 @@
+{
+  "research_date": "2027-01-01",
+  "access_date": "2027-01-01",
+  "market": "US",
+  "status": "research_hold",
+  "amazon_verification": "needs_amazon_verification",
+  "asin": "B0D3ZBFMW6",
+  "exact_product_name": "Chef Preserve Compact Vacuum Sealer for Food (Vacuum Sealer Machine + 30 Reusable Vacuum Bags) Powerful Handheld Vacuum Sealer Machine, Seal Meal Saver, Portable Food Sealer",
+  "variant": "CP.V1.1; white cordless handheld vacuum pump; bundle with 30 reusable bags (15 one-quart and 15 two-quart per manufacturer description). Exact Amazon selected variation and current offer not confirmed.",
+  "category": "Food storage / handheld vacuum sealer",
+  "sources": [
+    {
+      "url": "https://www.webotee.com/product-lookup?asin=B0D3ZBFMW6",
+      "updated": "2026-12-28 chart; page accessed 2027-01-01",
+      "evidence": "Webotee lookup maps ASIN B0D3ZBFMW6 to the exact 30-bag Chef Preserve Compact Vacuum Sealer title. Its Kitchen & Dining best-seller chart records rank #9 on 2026-12-28, up 2 places in 7 days and up 29 places in 30 days. Rank is category position, not unit sales."
+    },
+    {
+      "url": "https://chefpreserve.com/products/chef-preserve-vacuum-sealer",
+      "updated": "Accessed 2027-01-01",
+      "evidence": "Manufacturer page identifies the compact rechargeable handheld pump, 1200mAh battery, USB charging, approximately 8 x 1.8 inch dimensions, 8.3 oz stated weight, reusable bags and bundle sizes. Manufacturer claims are not independent performance verification."
+    },
+    {
+      "url": "https://www.vacuumsealinglab.com/chef-preserve-review/",
+      "updated": "2026-12-22",
+      "evidence": "Independent editorial review explicitly says it is based on published specs, manual, listing and warranty rather than hands-on testing. It explains no heat-seal bar, proprietary valve bags, unclear suction pressure, battery claim range, and better fit for fridge leftovers/snacks than long-term bulk-meat freezing."
+    },
+    {
+      "url": "https://www.trendosaur.co/trends/vacuum-sealer/",
+      "updated": "Data through 2026-09",
+      "evidence": "US vacuum-sealer keyword demand snapshot reports 1,653,700 searches over the 12 months to September 2026, with December the busiest month at 188,600 searches. Category keyword demand is not product-level sales."
+    },
+    {
+      "url": "https://www.merchantwords.com/search/us/chef%20preserve%20vacuum%20sealer",
+      "updated": "Accessed 2027-01-01; snapshot date not stated",
+      "evidence": "Third-party US Amazon keyword tool labels branded vacuum-sealer phrases upward-trending and shows 3-month averages above 12-month averages for some phrases. Its volumes are estimates and are not actual searches or product sales."
+    }
+  ],
+  "evidence": "Independent demand: Webotee dated US Kitchen & Dining rank #9 on 2026-12-28, +29 positions over 30 days; separate US category keyword snapshot records 1,653,700 vacuum-sealer searches over Oct 2025–Sep 2026, peaking in Dec 2025 at 188,600. No actual units verified; no sales estimate treated as fact. Product identity: Webotee associates ASIN B0D3ZBFMW6 with the 30 reusable-bag listing; secondary device/manual references identify CP.V1.1. Amazon page/selected variation/current offer remain unverified. Audience: small-kitchen cooks, meal-preppers and households resealing cheese, produce, snacks and leftovers who want a compact cordless alternative to a countertop heat sealer. Objections: proprietary valve bags and refill costs; no heat-seal bar; unclear suction pressure; liquid handling; freezer-storage limits; battery-life claims not independently tested. Weighted framework (0–5): demand 4.3 x 25%, audience fit 4.1 x 25%, purchase intent 4.3 x 20%, content gap UNKNOWN x 15%, affiliate/editorial suitability 3.8 x 15%. Known weighted contribution 3.53/5; final score withheld pending Google US organic top-ten review. Confidence Medium for research, Low for Amazon variant/offer verification.",
+  "keyword": "Chef Preserve compact vacuum sealer review",
+  "angle": "Three-minute evidence-led demo: 0:00–0:25 show the small-kitchen leftover problem; 0:25–0:55 identify CP.V1.1 and the 30-bag bundle; 0:55–1:25 demonstrate sealing a dry snack and a cheese/produce bag; 1:25–1:55 show the valve, zipper closure and re-opening; 1:55–2:25 explain refill dependence, no heat-seal bar, suction-pressure unknown and why wet foods need care; 2:25–3:00 state who should choose a compact reusable-bag pump versus a countertop heat sealer. Use an owned exact-model sample; do not repeat freshness-duration or savings claims without controlled testing.",
+  "pinterest": {
+    "title": "Chef Preserve Vacuum Sealer Review: Bags, Limits & Best Uses",
+    "description": "Considering the Chef Preserve compact vacuum sealer? See how its cordless pump and reusable valve bags fit everyday leftovers, cheese, produce and snack storage—and why it is not a replacement for every countertop heat sealer. #ad As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "https://kitchenfindsfavorites.com/picks/chef-preserve-compact-vacuum-sealer/",
+    "destination_status": "pending_matching_site_page",
+    "board": "Food Storage & Meal Prep",
+    "image_brief": "Create an original KFF overhead photo with an owned exact-model white CP.V1.1 pump, its 30-bag bundle, and a few everyday leftover/snack examples on a clean small-kitchen counter. No competitor images; use only original photography or commercially licensed assets."
+  },
+  "confidence": "Medium"
+}
