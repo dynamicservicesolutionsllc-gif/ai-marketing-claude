@@ -1,0 +1,85 @@
+{
+  "research_date": "2026-12-31",
+  "access_date": "2026-12-31",
+  "asin": "B0DCKCK326",
+  "name": "Mueller Vegetable Chopper Mandoline Slicer, Food, Cook's Tool, Veggie Chopper Onion Vegetable Cutter with Container, Dicer, Kitchen Gadgets & Essentials, White Sand/Grey",
+  "variant": "White Sand/Grey, 6-blade configuration; model MC-920 DG. Secondary listing/model evidence supports this mapping; exact Amazon variation and current offer are not confirmed.",
+  "category": "Kitchen gadgets / vegetable choppers",
+  "amazon_url": "https://www.amazon.com/dp/B0DCKCK326",
+  "status": "needs_amazon_verification",
+  "source_records": [
+    {
+      "url": "https://www.webotee.com/product-lookup?asin=B0DCKCK326",
+      "updated": "2026-12-28",
+      "type": "independent Amazon category-rank snapshot",
+      "evidence": "Records ASIN B0DCKCK326 at #86 in Kitchen & Dining on 2026-12-28, up 241 places over 30 days; this is list position, not units."
+    },
+    {
+      "url": "https://www.asinsight.com/report/US/handheld-mandoline-slicer",
+      "updated": "2026-08 (page snapshot accessed 2026-12-31)",
+      "type": "third-party estimated sales snapshot",
+      "evidence": "Reports an estimated 10K monthly units in its August 2026 category snapshot. This is an estimate from a third-party model, not actual Amazon unit data and not current demand."
+    },
+    {
+      "url": "https://www.muellerhome.us/collections/vegetable-choppers/products/6-blade-compact-vegetable-chopper",
+      "updated": "accessed 2026-12-31",
+      "type": "manufacturer product documentation",
+      "evidence": "Manufacturer describes a 6-blade compact chopper with two dicing grids and slicing, julienne and grating blades; container and food holder; cleaning fork. Manufacturer product family is not direct Amazon ASIN verification."
+    },
+    {
+      "url": "https://shopping.yahoo.com/home-garden/kitchen/article/best-vegetable-choppers-200819590.html",
+      "updated": "2026-09-01",
+      "type": "independent editorial testing",
+      "evidence": "Editorial comparison identifies a Mueller press-style chopper with six additional blades and a larger bin than the tested Fullstar alternative. Exact Amazon ASIN mapping is not established by the editorial source."
+    },
+    {
+      "url": "https://device.report/mueller/mc-920-dg",
+      "updated": "accessed 2026-12-31",
+      "type": "secondary model/specification cross-reference",
+      "evidence": "Associates ASIN B0DCKCK326 with Mueller MC-920 DG, White Sand/Grey, six-blade model. Secondary catalog record; not an authorized Amazon source."
+    }
+  ],
+  "research_evidence": {
+    "rank": "#86 in Kitchen & Dining on 2026-12-28 per Webotee; rank is a list position, not sales.",
+    "estimated_sales": "Third-party ASINSight August 2026 estimate: 10K units/month; stale modeled estimate, separate from observed rank and not actual sales.",
+    "verified_specs": "Manufacturer source documents six-blade family, dicing/slicing/julienne/grating functions and cleaning fork. ASIN/model association supported only by secondary catalog cross-reference.",
+    "actual_units": "Unknown.",
+    "amazon_offer": "Not verified; needs_amazon_verification."
+  },
+  "audience_fit": "Home cooks and meal-preppers who regularly dice onions, peppers and other vegetables, want repeatable cuts and prefer a manual tool over an electric processor. Potential fit for small kitchens if the stored container and blade set fit available cabinet space.",
+  "buying_objections": "Sharp blade handling and storage; cleaning food from dicing grids; hinge/lid seating and stability; container capacity; bulky parts versus a chef's knife; whether all six blades are included in the selected Amazon variation; whether the tool saves time for the buyer's actual prep volume.",
+  "scoring": {
+    "framework": "Demand 25%, audience fit 25%, purchase intent 20%, content gap 15%, affiliate/editorial suitability 15%.",
+    "demand": 4,
+    "audience_fit": 4.1,
+    "purchase_intent": 4.2,
+    "content_gap": "unknown — dated US organic Google top-ten review not completed",
+    "affiliate_editorial_suitability": 4,
+    "known_weighted_contribution": 3.465,
+    "coverage": "85%; final normalized score withheld",
+    "confidence": "Medium research confidence; Low Amazon identity confidence"
+  },
+  "needs_amazon_verification": true,
+  "pinterest": {
+    "title": "Mueller Vegetable Chopper Review: Blade Uses, Cleanup & Fit",
+    "description": "Thinking about a manual vegetable chopper for meal prep? Compare the Mueller six-blade design, dicing sizes, container capacity, blade handling and cleanup steps before deciding whether it fits your kitchen routine. #ad As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "https://kitchenfindsfavorites.com/picks/mueller-mc920-vegetable-chopper/",
+    "destination_status": "pending — matching site page not confirmed",
+    "board": "Small Kitchen Gadgets We Love",
+    "image_brief": "Original KFF photograph of an owned exact-model White Sand/Grey chopper, with the container, one dicing grid and one slicing blade arranged beside chopped vegetables. Show scale and blade storage safely. Do not use competitor images."
+  },
+  "video_angle": {
+    "title": "Does the Mueller 6-Blade Chopper Actually Save Prep Time?",
+    "duration_seconds": 180,
+    "beats": [
+      "0:00–0:25 — Define the buyer problem: repeated vegetable prep and inconsistent dice.",
+      "0:25–0:55 — Identify the exact model, included blades and container; do not assume Amazon bundle contents.",
+      "0:55–1:25 — Demonstrate large and small dicing with an owned sample, showing setup and stability.",
+      "1:25–1:55 — Demonstrate slicing/julienne use and compare cleanup time with a knife-and-board workflow.",
+      "1:55–2:25 — Show blade removal, cleaning fork, drying and safe storage.",
+      "2:25–3:00 — Explain best-fit meal-prep audience, cabinet-space trade-off and who should skip it."
+    ],
+    "production_gate": "Use an owned exact-model sample. Do not state time savings, durability or safety performance until directly tested."
+  },
+  "release_gate": "Private research hold only. Do not merge, publish, approve to SiteStripe or create a public queue until exact Amazon variation/offer verification and dated US organic top-ten content-gap assessment are complete."
+}
