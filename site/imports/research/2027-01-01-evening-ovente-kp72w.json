@@ -1,0 +1,129 @@
+{
+  "batch": "2027-01-01 evening",
+  "accessDate": "2027-01-01",
+  "market": "US",
+  "status": "research_hold",
+  "candidates": [
+    {
+      "name": "OVENTE 1.7L Electric Tea Kettle, Fast Boiling Water Heater, White KP72W | BPA-Free, Auto Shut-Off, Boil-Dry Protection, 360° Swivel Base, Cordless Serving, Clear-View Window, Removable Filter, 1100W",
+      "asin": "B00DEQDEZA",
+      "variant": "White, 1.7L, model KP72W; manufacturer and retailer cross-check support the variant. Amazon selected variation, seller and current offer remain unverified.",
+      "category": "Small kitchen appliances / electric kettles",
+      "sources": [
+        {
+          "url": "https://parseshelf.com/best-sellers/kitchen/289742-coffee-tea-and-espresso-appliances/",
+          "source": "ParseShelf US Amazon Coffee, Tea & Espresso Appliances snapshot",
+          "updateDate": "2027-01-01",
+          "evidence": "Exact ASIN B00DEQDEZA appears at #6 on the 2027-01-01 US category snapshot, with the same listing in the seven-day observation window. Rank is category position, not units sold."
+        },
+        {
+          "url": "https://app.parseshelf.com/best-sellers/asin/B00DEQDEZA/",
+          "source": "ParseShelf exact-ASIN history",
+          "updateDate": "2026-11-05",
+          "evidence": "Exact ASIN record maps to OVENTE 1.7L Electric Tea Kettle, White KP72W; #5 on 2026-11-05 and present on 14/14 observed dates from 2026-10-23 through 2026-11-05. This is historical rank evidence, separate from current Jan 1 position."
+        },
+        {
+          "url": "https://ovente.com/products/ovente-1-7l-electric-tea",
+          "source": "OVENTE manufacturer product page",
+          "updateDate": "Accessed 2027-01-01; publication/update date not stated",
+          "evidence": "Manufacturer identifies model KP72W, 1.7L capacity, 1100W, BPA-free plastic body, stainless-steel heating element, removable spout filter, auto shut-off, boil-dry protection and two-year warranty."
+        },
+        {
+          "url": "https://shouldit.com/kettles/reviews/ovente/ovente-electric-kettle-kp72w/",
+          "source": "Shouldit independent model-specific testing",
+          "updateDate": "2025-12-19",
+          "evidence": "Tested using the publisher's methodology; identifies White KP72W and reports measured 1.5L boil time, energy/noise/performance findings, plastic-carafe construction and heat-loss trade-offs. This is model-specific editorial testing, not Amazon offer verification."
+        },
+        {
+          "url": "https://www.bjs.com/product/ovente-17l-lighted-cordless-electric-kettle---white/3000000000006099287",
+          "source": "BJ's Wholesale Club model/UPC cross-check",
+          "updateDate": "Accessed 2027-01-01; page date not stated",
+          "evidence": "Retailer record identifies white KP72W, UPC 045635600362, 1.7L, 1100W and white finish. Retailer corroboration, not authorized Amazon confirmation."
+        }
+      ],
+      "evidence": "Demand: ParseShelf's 2027-01-01 US Coffee, Tea & Espresso Appliances snapshot records this ASIN at #6; its same-ASIN history records #5 on 2026-11-05 and 14/14 observed dates in the Oct 23–Nov 5 window. Rank is not unit sales. No actual units or current monthly sales estimate established. Product identity/specifications: OVENTE official page confirms model KP72W, white 1.7L family, 1100W and safety/care features; BJ's UPC/model record corroborates the white variant; exact Amazon selected variation and offer remain unverified. Independent testing: Shouldit model-specific review updated 2025-12-19 identifies White KP72W and reports tested performance, including slower boiling and heat loss; do not transfer any performance claim beyond the review's stated test conditions.",
+      "audienceFit": "Households, dorms and small kitchens that want a straightforward cordless kettle for tea, instant meals and general hot water, and prioritize a simple boil-only workflow over temperature presets.",
+      "objections": "BPA-free plastic body still contacts the water; body can become hot during operation; no adjustable temperature or keep-warm setting; model-specific independent testing reports slow boiling and heat loss; descaling and removable-filter cleaning add maintenance; exact Amazon variation and offer are unverified.",
+      "score": {
+        "demand": {
+          "weight": 0.25,
+          "rating": 4.5,
+          "basis": "Current dated exact-ASIN category rank #6 and historical #5 with 14/14 recent observations; rank is not sales."
+        },
+        "audienceFit": {
+          "weight": 0.25,
+          "rating": 4,
+          "basis": "Clear fit for simple high-volume boiling in ordinary kitchens; plastic body and no temperature control narrow appeal."
+        },
+        "purchaseIntent": {
+          "weight": 0.2,
+          "rating": 4.2,
+          "basis": "Exact ASIN exposed in dated category snapshot, model KP72W supported by manufacturer and retailer cross-checks; Amazon offer not verified."
+        },
+        "contentGap": {
+          "weight": 0.15,
+          "rating": null,
+          "basis": "Unknown; no dated Google US organic top-ten content-gap audit completed."
+        },
+        "affiliateEditorialSuitability": {
+          "weight": 0.15,
+          "rating": 3.8,
+          "basis": "Model-specific independent testing supplies useful decision trade-offs; avoid implying it is best for tea precision or plastic-avoidance buyers."
+        },
+        "knownWeightedContribution": 3.535,
+        "coverage": 0.85,
+        "maximumPossible": 4.285,
+        "normalizedFinalScore": null
+      },
+      "confidence": "Medium research confidence; Low Amazon listing/offer confidence.",
+      "verificationStatus": "needs_amazon_verification",
+      "pin": {
+        "title": "OVENTE KP72W Electric Kettle Review: Speed, Fit & Trade-Offs",
+        "description": "Need a simple electric kettle for tea, oatmeal and everyday hot water? Compare the OVENTE KP72W's 1.7L capacity, boil-only controls, plastic body, filter cleaning and independent test findings before choosing a kettle for your kitchen. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/ovente-kp72w-electric-kettle/",
+        "destinationStatus": "pending_matching_site_page",
+        "board": "Small Kitchen Appliances Worth the Counter Space",
+        "imageBrief": "Original KFF photography of an owned exact white KP72W beside a mug and kettle-cleaning brush. Show the water gauge, removable spout filter and base footprint. Do not use competitor or retailer images."
+      },
+      "threeMinuteVideoAngle": {
+        "title": "Is the OVENTE KP72W a Practical Everyday Kettle?",
+        "beats": [
+          {
+            "time": "0:00–0:25",
+            "segment": "Set up the everyday hot-water use case and the difference between a basic kettle and a temperature-control model."
+          },
+          {
+            "time": "0:25–0:55",
+            "segment": "Identify the white KP72W and confirm its 1.7L capacity and 1100W manufacturer specifications."
+          },
+          {
+            "time": "0:55–1:25",
+            "segment": "Demonstrate filling, water-level visibility, the removable filter and the cordless base."
+          },
+          {
+            "time": "1:25–1:55",
+            "segment": "Show an independently informed boil-time comparison only if tested with a documented starting volume and water temperature."
+          },
+          {
+            "time": "1:55–2:25",
+            "segment": "Explain the plastic body, hot exterior caution, descaling and filter-cleaning routine."
+          },
+          {
+            "time": "2:25–3:00",
+            "segment": "State who should choose a simple boil-only kettle and who should choose a temperature-control or stainless-steel model."
+          }
+        ],
+        "productionCondition": "Use an owned exact-model sample for hands-on demonstrations. Do not imply independent testing by KFF or transfer third-party test results as KFF results."
+      }
+    }
+  ],
+  "workflow": {
+    "site_products_json": "checked; exact ASIN absent",
+    "sitestripe_json": "checked; exact ASIN absent",
+    "competitor_candidates_pr62_head": "checked; exact ASIN absent",
+    "pinterest_research_batch_50_pr63_head": "checked; exact ASIN absent",
+    "open_product_prs": "100 most recent open PRs checked; no exact ASIN or OVENTE match",
+    "workflow_desk": "not written; Hostinger Sites get_site returned User input required but current turn is running in a non-interactive mode.",
+    "publication": "research only; no Pin/site/ledger publication"
+  }
+}
