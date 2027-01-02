@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "batch": "2027-01-02-morning",
+  "access_date": "2027-01-02",
+  "candidates": [
+    {
+      "asin": "B0C5Z8VCHX",
+      "name": "Chefman Electric Kettle, 1.8L 1500W, Hot Water Boiler, Removable Lid for Easy Cleaning, Auto Shut Off, Boil-Dry Protection, Stainless Steel Filter, BPA Free, Borosilicate Glass Electric Tea Kettle",
+      "category": "small kitchen appliances",
+      "variant": "Black, 1.8 L, model RJ11-18-PL; single kettle, no tea infuser. Exact Amazon variation not directly authorizedly verified.",
+      "amazonUrl": "https://www.amazon.com/dp/B0C5Z8VCHX",
+      "sources": [
+        "https://parseshelf.com/best-sellers/kitchen/289742-coffee-tea-and-espresso-appliances/",
+        "https://chefman.com/products/fast-boil-1-8l-electric-kettle",
+        "https://www.youtube.com/watch?v=RVbzc95XRl4",
+        "https://pricehistory.app/p/chefman-electric-kettle-1-8l-1500w-hot-Oq8uWBSj",
+        "https://www.bestbuy.com/product/chefman-rapid-boil-1-8l-electric-kettle-w-removable-lid-and-led-indicator-lights-black/J3GWCV5XWJ"
+      ],
+      "sourceDates": {
+        "ParseShelf US Coffee, Tea & Espresso Appliances snapshot": "2027-01-02",
+        "Chefman official product page": "accessed 2027-01-02; page publication date not stated",
+        "Things Very Good hands-on boil-test video": "2025-03-12",
+        "PriceHistory product identity record": "accessed 2027-01-02; update date not stated",
+        "Best Buy exact-model retail record": "accessed 2027-01-02; review timestamps include recent and older entries"
+      },
+      "accessDate": "2027-01-02",
+      "researchEvidence": {
+        "rank": "ParseShelf's 2027-01-02 US Coffee, Tea & Espresso Appliances top-100 snapshot lists the exact ASIN at #3; category rank is a position, not units sold.",
+        "salesEstimate": "No unit estimate adopted. Separate seller-network 20,000+ bought/mo signal not used as verified sales.",
+        "ratingReview": "ParseShelf snapshot displays rating/review fields, treated as third-party listing observations only; not independently verified or used as sales.",
+        "manufacturer": "Chefman official page confirms Fast-Boil RJ11-18-PL, 1.8 L, 1500 W/120 V, borosilicate glass, stainless accents, removable lid, blue heating LED, 360-degree base, boil-dry protection and hand-wash care.",
+        "independentTest": "Things Very Good's 2025-03-12 video demonstrates a real boil comparison on the Fast-Boil 1.8 L kettle; creator reports roughly seven minutes for 1.8 L under their conditions and easier cleaning due to removable lid. Creator result is not a universal performance guarantee.",
+        "exactIdentity": "Secondary retailer/price-history pages associate ASIN B0C5Z8VCHX with model RJ11-18-PL and black 1.8 L configuration. Amazon's current selected variation, seller and offer were not directly confirmed through an authorized source.",
+        "accessStatus": "needs_amazon_verification"
+      },
+      "audienceFit": "Households, tea and coffee drinkers, shared kitchens and meal-prep users who regularly boil larger batches of water and prefer simple one-switch operation over temperature presets.",
+      "objections": "No selectable temperature or keep-warm mode; minimum fill is 0.5 L; glass body needs careful handling; hand-wash only; removable lid helps cleaning but is a separate step; exact Amazon seller/offer and included accessories remain unverified.",
+      "score": {
+        "demand": {
+          "weight": 0.25,
+          "rating": 4.3
+        },
+        "audienceFit": {
+          "weight": 0.25,
+          "rating": 4.2
+        },
+        "purchaseIntent": {
+          "weight": 0.2,
+          "rating": 4.1
+        },
+        "contentGap": {
+          "weight": 0.15,
+          "rating": null,
+          "status": "unknown"
+        },
+        "affiliateEditorialSuitability": {
+          "weight": 0.15,
+          "rating": 4
+        },
+        "knownWeightedContribution": 3.545,
+        "evidenceCoverage": 0.85,
+        "maximumPossibleScore": 4.22,
+        "finalNormalizedScore": null
+      },
+      "confidence": "Medium",
+      "status": "needs_amazon_verification",
+      "pinterest": {
+        "title": "Chefman 1.8L Fast-Boil Kettle Review: Cleaning, Speed & Fit",
+        "description": "Need a larger electric kettle for tea, coffee or quick kitchen prep? See what the Chefman Fast-Boil 1.8L offers, including its removable lid, glass body, simple boil-only controls and cleaning trade-offs before choosing a kettle. #ad As an Amazon Associate I earn from qualifying purchases.",
+        "destination": "https://kitchenfindsfavorites.com/picks/chefman-fast-boil-18l-kettle/",
+        "destinationStatus": "pending_matching_site_page",
+        "board": "Small Kitchen Appliances Worth the Counter Space",
+        "imageBrief": "Original KFF photography of an owned exact RJ11-18-PL black kettle: show the 1.8L fill markings, removable lid, base footprint and a clean pour. Do not use competitor images."
+      },
+      "videoAngle": {
+        "title": "Does the Chefman 1.8L Fast-Boil Kettle Make Everyday Hot Water Easier?",
+        "durationSeconds": 180,
+        "beats": [
+          "0:00-0:25 — Define the everyday larger-batch boiling problem.",
+          "0:25-0:55 — Identify RJ11-18-PL and distinguish it from the PL-TI infuser variant.",
+          "0:55-1:25 — Show fill markings, removable lid and opening access.",
+          "1:25-1:55 — Conduct a controlled timed boil with a stated water volume and starting temperature.",
+          "1:55-2:25 — Demonstrate pouring, filter area and hand-cleaning requirements.",
+          "2:25-3:00 — Explain who benefits from simple boil-only controls and who needs temperature presets or keep-warm."
+        ],
+        "sampleRequired": true
+      }
+    }
+  ],
+  "pin_drafts": [
+    {
+      "title": "Chefman 1.8L Fast-Boil Kettle Review: Cleaning, Speed & Fit",
+      "description": "Need a larger electric kettle for tea, coffee or quick kitchen prep? See what the Chefman Fast-Boil 1.8L offers, including its removable lid, glass body, simple boil-only controls and cleaning trade-offs before choosing a kettle. #ad As an Amazon Associate I earn from qualifying purchases.",
+      "destination": "https://kitchenfindsfavorites.com/picks/chefman-fast-boil-18l-kettle/",
+      "destinationStatus": "pending_matching_site_page",
+      "board": "Small Kitchen Appliances Worth the Counter Space",
+      "imageBrief": "Original KFF photography of an owned exact RJ11-18-PL black kettle: show the 1.8L fill markings, removable lid, base footprint and a clean pour. Do not use competitor images."
+    }
+  ],
+  "publication_status": "private research hold; not approved for publication",
+  "workflow_notes": {
+    "dedupe": "Checked main site/products.json and site/imports/sitestripe.json; PR #62 competitor candidates and PR #63 50-item research intake; searched open PRs for exact ASIN. No exact-ASIN match.",
+    "desk": "Hostinger Sites get_site lookup failed in non-interactive connector mode; no Workflow Desk GET or POST performed.",
+    "restrictions": "No Amazon scraping, purchases, paid credits, automatic Special Link clicks, Pin publication, live catalog edits, or SiteStripe approval."
+  }
+}
